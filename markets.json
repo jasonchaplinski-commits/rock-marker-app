@@ -1,46 +1,46 @@
 {
- "updated": "2026-11-27T14:50:00-05:00",
- "note": "Wed closes shown · Fri short session ended noon CT (closes not yet published)",
+ "updated": "2026-11-30T08:50:00-05:00",
+ "note": "Fri Nov 27 closes · Mon overnight trade noted in summary",
  "futures": [
   {
    "name": "Spring wheat",
    "short": "Spr wheat",
    "month": "Dec",
    "exch": "MGEX",
-   "last": 6.415,
-   "chg": 0.0475
+   "last": 6.4575,
+   "chg": 0.0425
   },
   {
    "name": "Soybeans",
    "short": "Soybeans",
    "month": "Jan",
    "exch": "CBOT",
-   "last": 12.44,
-   "chg": 0.1
+   "last": 12.6625,
+   "chg": 0.2225
   },
   {
    "name": "Corn",
    "short": "Corn",
    "month": "Dec",
    "exch": "CBOT",
-   "last": 4.3975,
-   "chg": 0.0575
+   "last": 4.4675,
+   "chg": 0.07
   },
   {
    "name": "Chicago wheat",
    "short": "Chi wheat",
    "month": "Dec",
    "exch": "CBOT",
-   "last": 5.655,
-   "chg": -0.0425
+   "last": 5.665,
+   "chg": 0.01
   },
   {
    "name": "Canola (C$/tonne)",
    "short": "Canola",
    "month": "Jan",
    "exch": "ICE",
-   "last": 771.3,
-   "chg": -1.9
+   "last": 778.6,
+   "chg": 10.2
   }
  ],
  "cash": [
@@ -70,8 +70,8 @@
  },
  "cropPriceNote": "Minneapolis terminal bids — your local elevator will be lower",
  "fx": {
-  "cadPerUsd": 1.4219,
-  "date": "2026-11-25",
+  "cadPerUsd": 1.4247,
+  "date": "2026-11-27",
   "source": "Bank of Canada"
  },
  "reports": [
@@ -82,6 +82,10 @@
   {
    "name": "December futures first notice day",
    "when": "Mon Nov 30"
+  },
+  {
+   "name": "CFTC Commitments of Traders (delayed by holiday)",
+   "when": "Mon Nov 30 · afternoon"
   },
   {
    "name": "USDA Crop Progress",
@@ -98,35 +102,39 @@
   {
    "name": "USDA Grain Export Inspections",
    "when": "Mon Dec 7 · 10 am CT"
+  },
+  {
+   "name": "USDA WASDE",
+   "when": "Thu Dec 10 · 11 am CT"
   }
  ],
- "outlook": "Grain futures rallied in Friday's holiday-shortened session after Thanksgiving, led by soybeans, which were roughly 25 cents higher at midday along with gains in soybean meal; corn was up about 7–10 cents and wheat traded higher on all three exchanges, with Kansas City leading. USDA confirmed a private export sale of 132,000 tonnes of soybeans for 2026/27 delivery, adding to steady export demand. Friday settlement prices were not yet available from free sources at update time, so the futures and cash figures shown are still Wednesday's closes (Dec spring wheat $6.41½, Jan soybeans $12.44, Dec corn $4.39¾). Traders are rolling out of December contracts ahead of Monday's first notice day, and Statistics Canada's crop production report follows on Dec 4.",
+ "outlook": "Grains closed higher in Friday's holiday-shortened session: January soybeans gained 22¼ cents to $12.66¼ on strong export demand, including a USDA-confirmed 132,000-tonne soybean sale, and December corn rose 7 cents to $4.46¾ after weekly export sales of about 1.93 million tonnes. Wheat was firmer on all three exchanges, with Minneapolis December spring wheat up 4¼ cents to $6.45¾, and ICE January canola climbed C$10.20 to C$778.60. In overnight trade Monday, corn was 1–2 cents lower, soybeans 2–3 cents higher and wheat 7–10 cents higher, with canola up about C$7–8 early. December contracts reach first notice day today, and the USDA WASDE report follows on Dec 10.",
  "news": [
   {
-   "title": "Grain, Soybean and Cattle Futures Open Higher After Thanksgiving Break",
-   "source": "SSBCrack News",
-   "url": "https://news.ssbcrack.com/grain-soybean-and-cattle-futures-open-higher-after-thanksgiving-break/"
+   "title": "Wheat, corn and soybean prices rose in Chicago on Friday",
+   "source": "UkrAgroConsult",
+   "url": "https://ukragroconsult.com/en/news/wheat-corn-and-soybean-prices-rose-in-chicago-on-friday/"
   },
   {
-   "title": "Corn Prices Stall as Exports Hit Record",
-   "source": "WiseVoter",
-   "url": "https://wisevoter.com/world/us/2026/11/27/corn-prices-stall-record-exports"
+   "title": "AgMarket Early Morning Market Analysis 11/30/26",
+   "source": "AgMarket",
+   "url": "https://www.agmarket.net/agmarket-early-morning-market-analysis-11-30-26/"
   },
   {
-   "title": "Analysts say grain prices have stalled",
-   "source": "High Plains Journal",
-   "url": "https://hpj.com/2026/11/27/analysts-say-grain-prices-have-stalled"
+   "title": "November 27 Closing Commodity Prices",
+   "source": "GX94 Radio",
+   "url": "https://www.gx94radio.com/2026/11/27/november-27-closing-commodity-prices-3/"
   },
   {
-   "title": "Corn, Soybeans and Meal Rally Pre-Holiday on Technical Buying; Cattle Crash",
-   "source": "AgWeb",
-   "url": "https://www.agweb.com/markets/corn-soybeans-and-meal-rally-pre-holiday-technical-buying-cattle-crash"
+   "title": "Canola Futures (ICE RS)",
+   "source": "Farmbucks",
+   "url": "https://farmbucks.com/futures/grain-oilseeds/canola"
   },
   {
-   "title": "Closing Grain and Livestock Futures: November 25, 2026",
-   "source": "Brownfield Ag News",
-   "url": "https://brownfieldagnews.com/news/closing-grain-and-livestock-futures-november-25-2026/"
+   "title": "WASDE & USDA Report Dates 2026",
+   "source": "AgSist",
+   "url": "https://agsist.com/usda-calendar"
   }
  ],
- "sources": "Futures: Wed Nov 25 closes kept (Fri Nov 27 settlements not yet published on free sources at update time) — spring wheat and canola from Farmbucks; soybeans, corn and Chicago wheat from UkrAgroConsult/USDA AMS settlements. Friday market direction: Barchart midday commentary (via Farmers Cooperative Elevator site) and SSBCrack. Cash bids: USDA AMS Minneapolis Daily Grain Report, Nov 25 final (middle of bid ranges; no report Nov 26–27). Exchange rate: Bank of Canada daily rate, Nov 25 (latest kept). Report dates: TFM, Farmbucks and USDA calendars."
+ "sources": "Futures: Fri Nov 27 closes from GX94 Radio closing prices and UkrAgroConsult (CBOT/MGEX); canola from GX94 and Farmbucks (prev. settlement). Overnight direction: AgMarket early-morning analysis and Farmbucks, Nov 30. Cash bids: USDA AMS Minneapolis Daily Grain Report, Nov 25 final kept (newer report could not be retrieved this run; middle of bid ranges). Exchange rate: Bank of Canada daily rate, Nov 27. Report dates: USDA/AgSist calendars and prior TFM/Farmbucks calendars."
 }
