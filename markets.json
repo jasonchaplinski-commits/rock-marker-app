@@ -1,46 +1,46 @@
 {
- "updated": "2026-11-30T14:45:00-05:00",
- "note": "Mon Nov 30 near close · March contracts after Dec first notice day",
+ "updated": "2026-12-01T07:30:00-05:00",
+ "note": "Tue Dec 1 overnight trade · March contracts (Jan soybeans & canola)",
  "futures": [
   {
    "name": "Spring wheat",
    "short": "Spr wheat",
    "month": "Mar",
    "exch": "MGEX",
-   "last": 6.5625,
-   "chg": 0.0275
+   "last": 6.555,
+   "chg": 0.0675
   },
   {
    "name": "Soybeans",
    "short": "Soybeans",
    "month": "Jan",
    "exch": "CBOT",
-   "last": 12.595,
-   "chg": -0.0675
+   "last": 12.615,
+   "chg": 0.005
   },
   {
    "name": "Corn",
    "short": "Corn",
    "month": "Mar",
    "exch": "CBOT",
-   "last": 4.5625,
-   "chg": -0.0675
+   "last": 4.595,
+   "chg": 0.0275
   },
   {
    "name": "Chicago wheat",
    "short": "Chi wheat",
    "month": "Mar",
    "exch": "CBOT",
-   "last": 5.88,
-   "chg": -0.03
+   "last": 5.955,
+   "chg": 0.065
   },
   {
    "name": "Canola (C$/tonne)",
    "short": "Canola",
    "month": "Jan",
    "exch": "ICE",
-   "last": 771.9,
-   "chg": -6.7
+   "last": 776.1,
+   "chg": 4.2
   }
  ],
  "cash": [
@@ -76,10 +76,6 @@
  },
  "reports": [
   {
-   "name": "USDA Crop Progress",
-   "when": "Mon Nov 30 · 3 pm CT"
-  },
-  {
    "name": "USDA Weekly Export Sales",
    "when": "Thu Dec 3 · 7:30 am CT"
   },
@@ -94,24 +90,28 @@
   {
    "name": "USDA WASDE",
    "when": "Thu Dec 10 · 11 am CT"
+  },
+  {
+   "name": "USDA Weekly Export Sales",
+   "when": "Thu Dec 10 · 7:30 am CT"
   }
  ],
- "outlook": "Corn and soybeans gave back part of Friday's rally on Monday: March corn fell about 6¾ cents to $4.56¼ and January soybeans about 6¾ cents to $12.59½, even as USDA confirmed a 38-million-bushel soybean sale to China and unknown destinations and China's purchases neared 90% of its 25 MMT pledge. Wheat started the week higher on weekend Russia–Ukraine escalation and Black Sea shipping risk, but Chicago March wheat slipped to about $5.88 (down 3 cents) late in the session; Minneapolis March spring wheat was last seen near $6.56, up about 2¾ cents. Holiday-shortened export inspections were light, with corn about 27.8 million bushels, soybeans 41.3 million and wheat 4.7 million. ICE January canola fell C$6.70 to C$771.90; December grain contracts reached first notice day, and the USDA WASDE follows on Dec 10.",
+ "outlook": "Grains finished Monday lower after giving up early gains: December corn closed at $4.40½ (down 6¼ cents), January soybeans at $12.61 (down 5¼ cents, about 15 cents off the day's high), March Chicago wheat at $5.89 (down 2 cents) and March Minneapolis spring wheat at $6.49¾ (down 4¾ cents), with expiring December spring wheat down 14 cents. Wheat export inspections were light at 4.75 million bushels, down 63% from the prior week, while the final national Crop Progress report put winter wheat at 57% good/excellent, up 3 points. Overnight, wheat bounced, with March Chicago up about 6½ cents and March Minneapolis up about 6¾ cents, March corn up about 2¾ cents and soybeans flat; Pakistan enlarged its wheat import tender to 1.5 million tonnes, due Dec 3. ICE January canola was up C$4.20 at C$776.10 early Tuesday; the USDA WASDE follows on Dec 10.",
  "news": [
   {
-   "title": "TFM Midday Update 11-30-2026",
-   "source": "Total Farm Marketing",
-   "url": "https://www.totalfarmmarketing.com/tfm-midday-update-11-30-2026/"
+   "title": "Closing Grain and Livestock Futures: November 30, 2026",
+   "source": "Brownfield Ag News",
+   "url": "https://brownfieldagnews.com/news/closing-grain-and-livestock-futures-november-30-2026/"
   },
   {
-   "title": "Weekly Grain Export Inspections Fall Despite Strong Soybeans",
-   "source": "All Ag News",
-   "url": "https://www.allagnews.com/weekly-grain-export-inspections-fall-despite-strong-soybeans/"
+   "title": "Wheat Retreat with Weaker Exports on Monday",
+   "source": "Barchart via Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/commodities/articles/wheat-retreat-weaker-exports-monday-225526019.html"
   },
   {
-   "title": "Wheat gains as fresh attacks in Black Sea raise shipping risks",
-   "source": "Bloomberg",
-   "url": "https://bloomberg.com/news/articles/2026-11-30/wheat-gains-as-fresh-attacks-in-black-sea-raise-shipping-risks"
+   "title": "Tuesday AM Update",
+   "source": "Kluis Commodity Advisors",
+   "url": "https://www.kluiscommodities.com/tuesday-am-update-376/"
   },
   {
    "title": "Weekly Ag Markets Update - 11/30/2026",
@@ -119,10 +119,10 @@
    "url": "https://blog.pricegroup.com/2026/11/30/weekly-ag-markets-update-11-30-2026/"
   },
   {
-   "title": "Minneapolis Spring Wheat (HRS) Futures",
+   "title": "Canola Futures (ICE RS)",
    "source": "Farmbucks",
-   "url": "https://farmbucks.com/futures/grain-oilseeds/wheat-hrw"
+   "url": "https://farmbucks.com/futures/grain-oilseeds/canola"
   }
  ],
- "sources": "Futures: ADM Investor Services 10-minute delayed snapshot at 1:41 pm CT Nov 30 (CBOT soybeans, corn, wheat; ICE canola), effectively at the close; MGEX March spring wheat from Farmbucks intraday quote (closing figure not available this run). Market drivers: TFM midday update, All Ag News, Price Futures Group. Cash bids: USDA AMS Minneapolis Daily Grain Report, Nov 25 final kept (newer report could not be retrieved this run; middle of bid ranges). Exchange rate: Bank of Canada daily rate, Nov 27 (latest published). Report dates: USDA/Farmbucks/AgSist calendars."
+ "sources": "Futures: Farmbucks delayed quotes, early Tue Dec 1 overnight session (~6:30 am CT for CBOT/MGEX, 7:25 am ET for ICE canola); Monday closes from Brownfield Ag News and Barchart. Market drivers: Barchart, Brownfield, Kluis Commodity Advisors. Cash bids: USDA AMS Minneapolis Daily Grain Report, Nov 25 values kept (newer report could not be retrieved this run; middle of bid ranges). Exchange rate: Bank of Canada daily rate, Nov 27 (latest shown on the Bank's page). Report dates: USDA/StatCan calendars."
 }
