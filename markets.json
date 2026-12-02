@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T08:50:00-05:00",
- "note": "Wed Dec 2 early morning · futures are Tue Dec 1 settlements · March contracts (Jan soybeans & canola)",
+ "updated": "2026-12-02T14:47:00-05:00",
+ "note": "Wed Dec 2 afternoon · futures still Tue Dec 1 settlements (Wed closes not yet posted on free sources) · March contracts (Jan soybeans & canola)",
  "futures": [
   {
    "name": "Spring wheat",
@@ -70,8 +70,8 @@
  },
  "cropPriceNote": "Minneapolis terminal bids — your local elevator will be lower",
  "fx": {
-  "cadPerUsd": 1.4275,
-  "date": "2026-11-30",
+  "cadPerUsd": 1.4265,
+  "date": "2026-12-01",
   "source": "Bank of Canada"
  },
  "reports": [
@@ -124,5 +124,5 @@
    "url": "https://www.brecorder.com/news/40451645/wheat-rises-on-lower-supply-outlook-soybeans-corn-firm"
   }
  ],
- "sources": "Futures: official Tue Dec 1 settlements from USDA AMS Minneapolis Daily Grain Report, Brownfield, Barchart and UkrAgroConsult (overnight Wed trade not yet captured); ICE canola close from Syngenta/MarketsFarm. Cash bids: USDA AMS Minneapolis Daily Grain Report, Dec 1 final (middle of bid ranges); the Dec 1 report had no current-delivery corn bid, so corn is kept from Nov 30. Exchange rate: Bank of Canada daily rate, Nov 30 (Dec 1 not yet posted when checked). Report dates: USDA/StatCan calendars."
+ "sources": "Futures: official Tue Dec 1 settlements from USDA AMS Minneapolis Daily Grain Report, Brownfield, Barchart and UkrAgroConsult; Wed Dec 2 settlements were not yet available from free sources at this update, so Dec 1 values are kept (ICE Jan canola was trading near C$786, up about C$7, Wednesday morning — not a close, so not used). Cash bids: USDA AMS Minneapolis Daily Grain Report, Dec 1 final (middle of bid ranges); corn kept from Nov 30. Exchange rate: Bank of Canada daily rate, Dec 1. Report dates: USDA/StatCan calendars."
 }
