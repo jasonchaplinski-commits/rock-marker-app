@@ -1,38 +1,38 @@
 {
- "updated": "2026-12-02T14:47:00-05:00",
- "note": "Wed Dec 2 afternoon · futures still Tue Dec 1 settlements (Wed closes not yet posted on free sources) · March contracts (Jan soybeans & canola)",
+ "updated": "2026-12-03T08:47:21-05:00",
+ "note": "Thu Dec 3 morning · Wed Dec 2 settlements · March contracts (Jan soybeans & canola)",
  "futures": [
   {
    "name": "Spring wheat",
    "short": "Spr wheat",
    "month": "Mar",
    "exch": "MGEX",
-   "last": 6.5025,
-   "chg": 0.015
+   "last": 6.495,
+   "chg": -0.0075
   },
   {
    "name": "Soybeans",
    "short": "Soybeans",
    "month": "Jan",
    "exch": "CBOT",
-   "last": 12.71,
-   "chg": 0.1
+   "last": 12.7325,
+   "chg": 0.0225
   },
   {
    "name": "Corn",
    "short": "Corn",
    "month": "Mar",
    "exch": "CBOT",
-   "last": 4.605,
-   "chg": 0.0375
+   "last": 4.6475,
+   "chg": 0.0425
   },
   {
    "name": "Chicago wheat",
    "short": "Chi wheat",
    "month": "Mar",
    "exch": "CBOT",
-   "last": 5.9175,
-   "chg": 0.0275
+   "last": 5.93,
+   "chg": 0.0125
   },
   {
    "name": "Canola (C$/tonne)",
@@ -40,20 +40,20 @@
    "month": "Jan",
    "exch": "ICE",
    "last": 779.0,
-   "chg": 7.1
+   "chg": 0.0
   }
  ],
  "cash": [
   {
    "crop": "Spring wheat 13%",
-   "where": "Minneapolis terminal · Dec 1",
-   "price": 6.37,
+   "where": "Minneapolis terminal · Dec 2",
+   "price": 6.3625,
    "basis": 0.0
   },
   {
    "crop": "Soybeans",
-   "where": "Minneapolis terminal · Dec 1",
-   "price": 12.17,
+   "where": "Minneapolis terminal · Dec 2",
+   "price": 12.1925,
    "basis": -0.54
   },
   {
@@ -64,21 +64,17 @@
   }
  ],
  "cropPrice": {
-  "Wheat": 6.37,
-  "Soybeans": 12.17,
+  "Wheat": 6.3625,
+  "Soybeans": 12.1925,
   "Corn": 3.82
  },
  "cropPriceNote": "Minneapolis terminal bids — your local elevator will be lower",
  "fx": {
-  "cadPerUsd": 1.4265,
-  "date": "2026-12-01",
+  "cadPerUsd": 1.4235,
+  "date": "2026-12-02",
   "source": "Bank of Canada"
  },
  "reports": [
-  {
-   "name": "USDA Weekly Export Sales",
-   "when": "Thu Dec 3 · 7:30 am CT"
-  },
   {
    "name": "Statistics Canada Production of Principal Field Crops",
    "when": "Fri Dec 4 · 7:30 am CT"
@@ -88,41 +84,41 @@
    "when": "Mon Dec 7 · 10 am CT"
   },
   {
-   "name": "USDA WASDE",
-   "when": "Thu Dec 10 · 11 am CT"
-  },
-  {
    "name": "USDA Weekly Export Sales",
    "when": "Thu Dec 10 · 7:30 am CT"
+  },
+  {
+   "name": "USDA WASDE",
+   "when": "Thu Dec 10 · 11 am CT"
   }
  ],
- "outlook": "Grains closed higher Tuesday: January soybeans settled at $12.71 (up 10 cents), March corn at $4.60½ (up 3¾ cents), March Chicago wheat at $5.91¾ (up 2¾ cents) and March Minneapolis spring wheat at $6.50¼ (up 1½ cents, with December up 5¼). Soybeans were helped by USDA-reported sales to China and a record October U.S. soybean crush, while corn drew support from record October ethanol use and a smaller Brazil first-crop corn estimate from StoneX. Wheat was supported by ongoing Black Sea shipping risks and strikes in Ukraine, though USDA's final Crop Progress showed U.S. winter wheat condition improving to 57% good/excellent. Crude oil jumped about $4 a barrel, lifting soyoil and helping ICE January canola gain C$7.10 to C$779 a tonne; Statistics Canada's production report is Friday and USDA's WASDE is Dec 10.",
+ "outlook": "Grains were mostly a little higher Wednesday: March corn settled at $4.64¾ (up 4¼ cents), January soybeans at $12.73¼ (up 2¼), and March Chicago wheat at $5.93 (up 1¼), while March Minneapolis spring wheat slipped ¾ cent to $6.49½ (December spring wheat gained 4½ cents). Soybeans were supported by export demand after USDA confirmed another 738,000 tonnes of sales to China, and corn firmed ahead of weekly ethanol and export sales data. Wheat got a small lift after SovEcon cut its Russian wheat export forecast by 1.6 million tonnes. ICE January canola traded higher midday on stronger crude oil and vegetable oils but finished unchanged at C$779 a tonne; Statistics Canada's production report is Friday and USDA's WASDE is Dec 10.",
  "news": [
   {
-   "title": "Wheat Pops Higher on Tuesday",
-   "source": "Barchart via Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/commodities/articles/wheat-pops-higher-tuesday-225041414.html"
-  },
-  {
-   "title": "Wheat, corn and soybean prices rose in Chicago on Tuesday",
+   "title": "Wheat, corn and soybean prices rose in Chicago on Wednesday",
    "source": "UkrAgroConsult",
-   "url": "https://ukragroconsult.com/en/news/wheat-corn-and-soybean-prices-rose-in-chicago-on-tuesday/"
+   "url": "https://ukragroconsult.com/en/news/wheat-corn-and-soybean-prices-rose-in-chicago-on-wednesday-2/"
   },
   {
-   "title": "ICE Close: Crude rally bolsters canola",
-   "source": "Syngenta Canada / MarketsFarm",
-   "url": "https://www.syngenta.ca/market-news/ice-close--crude-rally-bolsters-canola"
-  },
-  {
-   "title": "Closing Grain and Livestock Futures: December 1, 2026",
+   "title": "Closing Grain and Livestock Futures: December 2, 2026",
    "source": "Brownfield Ag News",
-   "url": "https://brownfieldagnews.com/news/closing-grain-and-livestock-futures-december-1-2026/"
+   "url": "https://brownfieldagnews.com/news/closing-grain-and-livestock-futures-december-2-2026/"
   },
   {
-   "title": "Wheat rises on lower supply outlook; soybeans, corn firm",
-   "source": "Reuters via Business Recorder",
-   "url": "https://www.brecorder.com/news/40451645/wheat-rises-on-lower-supply-outlook-soybeans-corn-firm"
+   "title": "Canola Futures Rise With Crude Oil Strength",
+   "source": "Wisevoter (Morningstar)",
+   "url": "https://wisevoter.com/world/2026/12/02/canola-futures-rise-crude-oil-strength"
+  },
+  {
+   "title": "December 2 Closing Commodity Prices",
+   "source": "GX94 Radio",
+   "url": "https://www.gx94radio.com/2026/12/02/december-2-closing-commodity-prices-4/"
+  },
+  {
+   "title": "Closing Markets for Wednesday, December 2",
+   "source": "Sarnia News Today",
+   "url": "https://sarnianewstoday.ca/midwestern/agriculture/2026/12/02/closing-markets-for-wednesday-december-2"
   }
  ],
- "sources": "Futures: official Tue Dec 1 settlements from USDA AMS Minneapolis Daily Grain Report, Brownfield, Barchart and UkrAgroConsult; Wed Dec 2 settlements were not yet available from free sources at this update, so Dec 1 values are kept (ICE Jan canola was trading near C$786, up about C$7, Wednesday morning — not a close, so not used). Cash bids: USDA AMS Minneapolis Daily Grain Report, Dec 1 final (middle of bid ranges); corn kept from Nov 30. Exchange rate: Bank of Canada daily rate, Dec 1. Report dates: USDA/StatCan calendars."
+ "sources": "Futures: Wed Dec 2 settlements from USDA AMS Minneapolis Daily Grain Report (CBOT/MGEX), cross-checked with GX94 Radio and UkrAgroConsult; ICE canola close from GX94 Radio. Cash bids: USDA AMS Minneapolis Daily Grain Report, Dec 2 final (middle of bid ranges); that report listed no current-delivery corn bid, so corn is kept from Nov 30. Exchange rate: Bank of Canada daily rate, Dec 2. Report dates: USDA/StatCan calendars."
 }
