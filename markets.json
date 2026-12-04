@@ -1,64 +1,64 @@
 {
- "updated": "2026-12-04T07:00:00-05:00",
- "note": "Fri Dec 4 overnight trade (6 am CT) · spring wheat & canola = Thu close",
+ "updated": "2026-12-04T14:50:00-05:00",
+ "note": "Fri Dec 4 close",
  "futures": [
   {
    "name": "Spring wheat",
    "short": "Spr wheat",
    "month": "Mar",
    "exch": "MGEX",
-   "last": 6.4975,
-   "chg": 0.0025
+   "last": 6.435,
+   "chg": -0.0625
   },
   {
    "name": "Soybeans",
    "short": "Soybeans",
    "month": "Jan",
    "exch": "CBOT",
-   "last": 12.5225,
-   "chg": -0.08
+   "last": 12.58,
+   "chg": -0.04
   },
   {
    "name": "Corn",
    "short": "Corn",
    "month": "Mar",
    "exch": "CBOT",
-   "last": 4.6375,
-   "chg": -0.01
+   "last": 4.6025,
+   "chg": -0.0475
   },
   {
    "name": "Chicago wheat",
    "short": "Chi wheat",
    "month": "Mar",
    "exch": "CBOT",
-   "last": 5.9275,
-   "chg": 0.0325
+   "last": 5.845,
+   "chg": -0.05
   },
   {
    "name": "Canola (C$/tonne)",
    "short": "Canola",
    "month": "Jan",
    "exch": "ICE",
-   "last": 768.2,
-   "chg": -10.8
+   "last": 772.9,
+   "chg": 4.7
   }
  ],
  "cash": [
   {
    "crop": "Spring wheat 13%",
-   "where": "Minneapolis terminal · Dec 2",
+   "where": "Minneapolis terminal \u00b7 Dec 2",
    "price": 6.3625,
    "basis": 0.0
   },
   {
    "crop": "Soybeans",
-   "where": "Minneapolis terminal · Dec 2",
+   "where": "Minneapolis terminal \u00b7 Dec 2",
    "price": 12.1925,
    "basis": -0.54
   },
   {
    "crop": "Corn",
-   "where": "Minneapolis terminal · Nov 30",
+   "where": "Minneapolis terminal \u00b7 Nov 30",
    "price": 3.82,
    "basis": -0.585
   }
@@ -68,7 +68,7 @@
   "Soybeans": 12.1925,
   "Corn": 3.82
  },
- "cropPriceNote": "Minneapolis terminal bids — your local elevator will be lower",
+ "cropPriceNote": "Minneapolis terminal bids \u2014 your local elevator will be lower",
  "fx": {
   "cadPerUsd": 1.4266,
   "date": "2026-12-03",
@@ -77,48 +77,48 @@
  "reports": [
   {
    "name": "USDA Grain Export Inspections",
-   "when": "Mon Dec 7 · 10 am CT"
+   "when": "Mon Dec 7 \u00b7 10 am CT"
   },
   {
    "name": "USDA Weekly Export Sales",
-   "when": "Thu Dec 10 · 7:30 am CT"
+   "when": "Thu Dec 10 \u00b7 7:30 am CT"
   },
   {
    "name": "USDA WASDE",
-   "when": "Thu Dec 10 · 11 am CT"
+   "when": "Thu Dec 10 \u00b7 11 am CT"
   },
   {
    "name": "USDA Grain Export Inspections",
-   "when": "Mon Dec 14 · 10 am CT"
+   "when": "Mon Dec 14 \u00b7 10 am CT"
   }
  ],
- "outlook": "Selling in the soybean complex carried into Friday's overnight session: as of 6 a.m. CT January soybeans were down 8 cents near $12.52, with soybean meal and oil also lower. March corn was off a penny near $4.64, while March Chicago wheat rose 3¼ cents and Kansas City wheat 4¼ cents. A U.S. dollar index at another 21-month high and a 2.4% drop in crude oil to about $82 a barrel weighed on grains and oilseeds; the November U.S. jobs report is due at 7:30 a.m. CT. Statistics Canada's crop production report came out this morning, and USDA's WASDE is Dec 10. Spring wheat and canola show Thursday's close (no overnight quote found); cash bids are from the Dec 2 USDA Minneapolis report.",
+ "outlook": "Grains finished Friday mostly lower: March spring wheat fell about 6 cents to $6.43, January soybeans slipped 4 cents to $12.58, March corn lost almost 5 cents to $4.60 and March Chicago wheat gave up 5 cents after trading higher early. January canola was the exception, gaining C$4.70 to about C$773 a tonne. Pressure carried over from overnight, when a U.S. dollar at 21-month highs and lower crude oil weighed on the soy complex, while USDA flash sales showed China buying more U.S. soybeans. Next week's focus is the USDA WASDE on Thursday, Dec 10; cash bids are still from the Dec 2 USDA Minneapolis report.",
  "news": [
+  {
+   "title": "Wheat Fading Lower into Friday's Close",
+   "source": "Barchart",
+   "url": "https://www.barchart.com/story/news/9145398/wheat-fading-lower-into-fridays-close"
+  },
+  {
+   "title": "Corn Slipping Back to Start Friday",
+   "source": "Barchart",
+   "url": "https://www.barchart.com/story/news/9140244/corn-slipping-back-to-start-friday"
+  },
+  {
+   "title": "USDA Exports: China buys more soybeans",
+   "source": "Farm Progress",
+   "url": "https://www.farmprogress.com/marketing/flash-sales"
+  },
   {
    "title": "First Thing Today: Strong dollar and crude retreat pressure grains overnight",
    "source": "Pro Farmer",
    "url": "https://www.profarmer.com/news/first-thing-today/first-thing-today-strong-dollar-and-crude-retreat-pressure-grains-overnight"
   },
   {
-   "title": "TFM Morning Update 12-04-2026",
-   "source": "Total Farm Marketing",
-   "url": "https://www.totalfarmmarketing.com/tfm-morning-update-12-04-2026/"
-  },
-  {
-   "title": "Ahead of the Open: Grains consolidate overnight",
-   "source": "Pro Farmer",
-   "url": "https://www.profarmer.com/news/ahead-open/ahead-open-grains-consolidate-overnight-1"
-  },
-  {
-   "title": "TFM Midday Update 12-3-2026",
-   "source": "Total Farm Marketing",
-   "url": "https://www.totalfarmmarketing.com/tfm-midday-update-12-3-2026/"
-  },
-  {
-   "title": "Closing Grain and Livestock Futures: December 2, 2026",
-   "source": "Brownfield Ag News",
-   "url": "https://brownfieldagnews.com/news/closing-grain-and-livestock-futures-december-2-2026/"
+   "title": "Can grain markets deliver a Santa Claus rally?",
+   "source": "AgWeek",
+   "url": "https://www.agweek.com/business/markets/can-grain-markets-deliver-a-santa-claus-rally"
   }
  ],
- "sources": "Futures: CBOT corn, soybeans and Chicago wheat = Thu Dec 3 settlements plus overnight changes as of 6 a.m. CT Fri from Pro Farmer; MIAX (Minneapolis) spring wheat and ICE canola kept at Thu Dec 3 close (no current quote reachable). Cash bids: USDA AMS Minneapolis Daily Grain Report, Dec 2 (newer report not reachable this run); corn from Nov 30. Exchange rate: Bank of Canada daily rate, Dec 3. Report dates: USDA calendar. Commentary: Pro Farmer."
+ "sources": "Futures: Farmbucks delayed quotes after Friday Dec 4 close (spring wheat last trade 1:19 p.m. CT; CBOT and ICE from Farmbucks grain & oilseeds summary, prior settles match Thursday closes). Cash bids: USDA AMS Minneapolis Daily Grain Report, Dec 2 (newer report not reachable this run); corn from Nov 30. Exchange rate: Bank of Canada daily rate, Dec 3 (latest published). Report dates: USDA calendar. Commentary: Pro Farmer, Barchart, Farm Progress."
 }
