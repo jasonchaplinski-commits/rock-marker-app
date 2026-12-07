@@ -1,5 +1,5 @@
 {
-  "checked": "2026-11-30",
+  "checked": "2026-12-07",
   "items": [
     {
       "id": "mn-weight-2026",
@@ -51,19 +51,19 @@
       "tab": "alert",
       "icon": "🗓",
       "title": "ARC / PLC sign-up for 2026",
-      "tag": "DEADLINE · DEC 11",
+      "tag": "DEADLINE · DEC 18",
       "sub": "USDA Farm Service Agency · sign every year",
-      "end": "2026-12-11",
+      "end": "2026-12-18",
       "color": "y",
       "owner": true,
       "bullets": [
         "Pick ARC or PLC for each crop and sign the contract at your FSA office.",
-        "If you don't sign by Dec 11, your 2025 choice carries over and the farm can't get 2026 payments.",
+        "USDA extended the deadline from Dec 11 to Dec 18, 2026. If you don't sign by Dec 18, your 2025 choice carries over and the farm can't get 2026 payments. Check with your FSA office.",
         "Marshall County USDA Service Center (FSA and NRCS share the office)."
       ],
       "links": [
         {"t": "USDA deadlines", "u": "https://www.farmers.gov/working-with-us/program-deadlines"},
-        {"t": "FSA reminder (Nov 25)", "u": "https://www.fsa.usda.gov/news-events/news/11-25-2026/usda-reminds-producers-fast-approaching-december-deadlines-enroll-crop"}
+        {"t": "FSA: deadline now Dec 18 (Dec 2)", "u": "https://www.fsa.usda.gov/news-events/news/12-02-2026/agricultural-producers-now-december-18-enroll-usda-safety-net-programs"}
       ]
     },
     {
