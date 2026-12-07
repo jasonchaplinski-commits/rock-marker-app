@@ -1,46 +1,46 @@
 {
- "updated": "2026-12-07T07:50:00-05:00",
- "note": "overnight trade",
+ "updated": "2026-12-07T13:07:00-05:00",
+ "note": "midday",
  "futures": [
   {
    "name": "Spring wheat",
    "short": "Spr wheat",
    "month": "Mar",
    "exch": "MGEX",
-   "last": 6.435,
-   "chg": -0.0625
+   "last": 6.3675,
+   "chg": -0.0675
   },
   {
    "name": "Soybeans",
    "short": "Soybeans",
    "month": "Jan",
    "exch": "CBOT",
-   "last": 12.5425,
-   "chg": -0.0375
+   "last": 12.5875,
+   "chg": 0.0075
   },
   {
    "name": "Corn",
    "short": "Corn",
    "month": "Mar",
    "exch": "CBOT",
-   "last": 4.6075,
-   "chg": 0.005
+   "last": 4.6025,
+   "chg": 0.0
   },
   {
    "name": "Chicago wheat",
    "short": "Chi wheat",
    "month": "Mar",
    "exch": "CBOT",
-   "last": 5.83,
-   "chg": -0.015
+   "last": 5.815,
+   "chg": -0.03
   },
   {
    "name": "Canola (C$/tonne)",
    "short": "Canola",
    "month": "Jan",
    "exch": "ICE",
-   "last": 772.9,
-   "chg": 4.7
+   "last": 760.4,
+   "chg": -12.5
   }
  ],
  "cash": [
@@ -76,10 +76,6 @@
  },
  "reports": [
   {
-   "name": "USDA Grain Export Inspections",
-   "when": "Mon Dec 7 \u00b7 10 am CT"
-  },
-  {
    "name": "USDA Weekly Export Sales",
    "when": "Thu Dec 10 \u00b7 7:30 am CT"
   },
@@ -96,28 +92,33 @@
    "when": "Thu Dec 17 \u00b7 7:30 am CT"
   }
  ],
- "outlook": "Early Monday trade was quiet: as of 5:30 a.m. CT March corn was up half a cent, January soybeans were down almost 4 cents and March Chicago wheat was down 1\u00bd cents, with crude oil slightly higher and the dollar index a bit lower after hitting 21-month highs last week. Over the weekend Senate and House ag leaders reached a farm bill deal that includes year-round E15 sales and mandatory country-of-origin labeling for beef, though it still needs to pass both chambers. Funds are holding large net short positions in corn and wheat and a net long in soybeans heading into a busy week, with a Federal Reserve rate decision Wednesday and USDA's December WASDE on Thursday, Dec 10. Spring wheat and canola figures are still Friday's closes; Friday cash bids at Minneapolis eased with futures while basis held steady.",
+ "outlook": "At midday Monday March corn was unchanged at $4.60\u00bc while January soybeans were up \u00be cent at $12.58\u00be, with weekly export inspections showing a bounce in corn shipments and steady soybean export business. Wheat was weaker on slow exports: March Chicago wheat was down 3 cents and March Minneapolis spring wheat was down 6\u00be cents at $6.36\u00be, with December spring wheat off 12\u00bc cents. January canola fell about C$12.50 to C$760.40 a tonne on sharp losses in Chicago soybean oil, even though Statistics Canada cut its 2026 canola crop estimate to 20.3 million tonnes, below trade expectations. Traders are looking ahead to Wednesday's Federal Reserve decision and USDA's December WASDE on Thursday, Dec 10.",
  "news": [
   {
-   "title": "First Thing Today | Farm bill compromise includes year-round E15, MCOOL",
-   "source": "Pro Farmer",
-   "url": "https://profarmer.com/news/first-thing-today/first-thing-today-farm-bill-compromise-includes-year-round-e15-mcool"
-  },
-  {
-   "title": "Wheat Slumps to Near Two-Week Low on Stronger Supply Outlook",
-   "source": "Bloomberg",
-   "url": "https://bloomberg.com/news/articles/2026-12-07/wheat-slumps-to-near-two-week-low-on-stronger-supply-outlook"
-  },
-  {
-   "title": "AgMarket Early Morning Market Analysis 12/07/26",
-   "source": "AgMarket",
-   "url": "https://www.agmarket.net/agmarket-early-morning-market-analysis-12-07-26/"
-  },
-  {
-   "title": "Wheat Fading Lower into Friday's Close",
+   "title": "Wheat Showing Mixed Monday Trade, as Exports Remain Slow",
    "source": "Barchart",
-   "url": "https://www.barchart.com/story/news/9145398/wheat-fading-lower-into-fridays-close"
+   "url": "https://www.turnerseedinc.com/news/story/9173222/wheat-showing-mixed-monday-trade-as-exports-remain-slow"
+  },
+  {
+   "title": "Corn Holding Steady on Monday with a Bounce in Exports",
+   "source": "Barchart",
+   "url": "https://www.turnerseedinc.com/news/story/9173202/corn-holding-steady-on-monday-with-a-bounce-in-exports"
+  },
+  {
+   "title": "Soybeans Holding onto Modest Monday Weakness, Despite Export Business",
+   "source": "Barchart",
+   "url": "https://www.turnerseedinc.com/news/story/9173212/soybeans-holding-onto-modest-monday-weakness-despite-export-business"
+  },
+  {
+   "title": "Canola Futures Slip on Chicago Soyoil Losses",
+   "source": "Wisevoter",
+   "url": "https://wisevoter.com/world/2026/12/07/canola-futures-slip-chicago-soyoil-losses"
+  },
+  {
+   "title": "Canada harvested less canola and more durum wheat than the market expected",
+   "source": "UkrAgroConsult",
+   "url": "https://ukragroconsult.com/en/news/canada-harvested-less-canola-and-more-durum-wheat-than-the-market-expected/"
   }
  ],
- "sources": "Futures: Friday Dec 4 settlements from the USDA AMS Minneapolis Daily Grain Report, with Monday overnight changes as of 5:30 a.m. CT from Pro Farmer applied to corn, soybeans and Chicago wheat. Spring wheat (MGEX) and canola (ICE) show Friday Dec 4 closes and changes \u2014 no Monday quote found this run. Cash bids: USDA AMS Minneapolis Daily Grain Report, Dec 4 (soybean = middle of current bid range); corn kept from Nov 30 because the Dec 4 report had only deferred (April\u2013June) corn bids. Exchange rate: Bank of Canada daily rate, Dec 4. Report dates: USDA calendar. Commentary: Pro Farmer, AgMarket, Bloomberg, Barchart."
+ "sources": "Futures: Monday Dec 7 midday quotes (12:07 p.m. CT) from Barchart for corn, soybeans, Chicago wheat and Minneapolis spring wheat; ICE canola late-morning quote via Wisevoter (12:09 p.m. ET). Changes are from Friday Dec 4 settlements in the USDA AMS Minneapolis Daily Grain Report. Cash bids: USDA AMS Minneapolis Daily Grain Report, Dec 4 (latest available; soybean = middle of current bid range); corn kept from Nov 30 because the Dec 4 report had only deferred (April\u2013June) corn bids. Exchange rate: Bank of Canada daily rate, Dec 4 (latest published). Report dates: USDA calendar. Commentary: Barchart, Wisevoter, UkrAgroConsult."
 }
