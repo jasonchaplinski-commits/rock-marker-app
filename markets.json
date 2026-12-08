@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-08T08:47:00-05:00",
- "note": "Monday close",
+ "updated": "2026-12-08T14:55:00-05:00",
+ "note": "Tuesday close",
  "futures": [
   {
    "name": "Spring wheat",
    "short": "Spr wheat",
    "month": "Mar",
    "exch": "MGEX",
-   "last": 6.34,
-   "chg": -0.095
+   "last": 6.2675,
+   "chg": -0.0725
   },
   {
    "name": "Soybeans",
    "short": "Soybeans",
    "month": "Jan",
    "exch": "CBOT",
-   "last": 12.5475,
-   "chg": -0.0325
+   "last": 12.645,
+   "chg": 0.0975
   },
   {
    "name": "Corn",
    "short": "Corn",
    "month": "Mar",
    "exch": "CBOT",
-   "last": 4.5825,
-   "chg": -0.02
+   "last": 4.535,
+   "chg": -0.0475
   },
   {
    "name": "Chicago wheat",
@@ -32,28 +32,28 @@
    "month": "Mar",
    "exch": "CBOT",
    "last": 5.7975,
-   "chg": -0.0475
+   "chg": 0.0
   },
   {
    "name": "Canola (C$/tonne)",
    "short": "Canola",
    "month": "Jan",
    "exch": "ICE",
-   "last": 760.4,
-   "chg": -12.5
+   "last": 768.7,
+   "chg": 7.7
   }
  ],
  "cash": [
   {
    "crop": "Spring wheat 13%",
-   "where": "Minneapolis terminal \u00b7 Dec 7",
-   "price": 6.34,
+   "where": "Minneapolis terminal \u00b7 Dec 8",
+   "price": 6.2675,
    "basis": 0.0
   },
   {
    "crop": "Soybeans",
-   "where": "Minneapolis terminal \u00b7 Dec 7",
-   "price": 12.0075,
+   "where": "Minneapolis terminal \u00b7 Dec 8",
+   "price": 12.105,
    "basis": -0.54
   },
   {
@@ -64,8 +64,8 @@
   }
  ],
  "cropPrice": {
-  "Wheat": 6.34,
-  "Soybeans": 12.0075,
+  "Wheat": 6.2675,
+  "Soybeans": 12.105,
   "Corn": 3.82
  },
  "cropPriceNote": "Minneapolis terminal bids \u2014 your local elevator will be lower",
@@ -92,17 +92,22 @@
    "when": "Thu Dec 17 \u00b7 7:30 am CT"
   }
  ],
- "outlook": "Grains closed lower Monday: March corn fell 2 cents to $4.58\u00bc, January soybeans fell 3\u00bc cents to $12.54\u00be, March Chicago wheat fell 4\u00be cents to $5.79\u00be and March Minneapolis spring wheat fell 9\u00bd cents to $6.34. Wheat was pressured by bigger crop forecasts from Australia (ABARES raised it to 32 million tonnes) and Argentina (25 million tonnes), and Chicago wheat hit a 5\u00bd-month low. Canola fell Monday on sharp losses in Chicago soybean oil and fund selling, despite Statistics Canada's smaller 20.3 million tonne crop estimate. In early Tuesday trade Chicago wheat bounced off that low on a weaker US dollar, and corn and soybeans were slightly higher; traders are watching the Fed decision Wednesday and USDA's WASDE on Thursday, Dec 10.",
+ "outlook": "Grains were mixed Tuesday: January soybeans gained 9\u00be cents to $12.64\u00bd, March corn fell 4\u00be cents to $4.53\u00bd, March Minneapolis spring wheat fell 7\u00bc cents to $6.26\u00be and March Chicago wheat finished unchanged at $5.79\u00be. Spring wheat kept sliding after Monday's drop on bigger crop forecasts from Australia and Argentina, while Chicago wheat held near its 5\u00bd-month low. Canola bounced about C$7.70 by midday after Monday's sharp losses, helped by gains in Chicago soybeans and Statistics Canada's smaller crop estimate, with the Canadian dollar a little softer. Traders are watching Wednesday's Fed decision and USDA's WASDE report on Thursday, Dec 10.",
  "news": [
   {
-   "title": "Wheat, corn and soybeans fell in Chicago on Monday",
-   "source": "UkrAgroConsult",
-   "url": "https://ukragroconsult.com/en/news/wheat-corn-and-soybeans-fell-in-chicago-on-monday-2/"
+   "title": "Minneapolis Daily Grain Report, Dec 8, 2026 (final)",
+   "source": "USDA AMS",
+   "url": "https://www.ams.usda.gov/mnreports/ams_3046.pdf"
   },
   {
-   "title": "Closing Grain and Livestock Futures: December 7, 2026",
-   "source": "Brownfield Ag News",
-   "url": "https://brownfieldagnews.com/news/closing-grain-and-livestock-futures-december-7-2026/"
+   "title": "ICE Canola Midday: A turnaround Tuesday",
+   "source": "Grainews",
+   "url": "https://www.grainews.ca/market-update/ice-canola-midday-a-turnaround-tuesday/"
+  },
+  {
+   "title": "ICE Canola Futures Correcting Higher",
+   "source": "Dow Jones via MarketScreener",
+   "url": "https://www.marketscreener.com/news/ice-canola-futures-correcting-higher-ce7850dada8bf62c"
   },
   {
    "title": "Wheat rises from 5-1/2-month lows as US dollar rally falters",
@@ -110,15 +115,10 @@
    "url": "https://www.brecorder.com/news/40452586/wheat-rises-from-5-12-month-lows-as-us-dollar-rally-falters"
   },
   {
-   "title": "Closing Market Update: Canola, U.S. markets down",
-   "source": "AgCanada",
-   "url": "https://www.agcanada.com/video/closing-market-update-canola-u-s-markets-down-dec-7-2026"
-  },
-  {
-   "title": "Rapeseed Price Canada, 8 Dec 2026: Tighter Supply Risk",
-   "source": "CMB News",
-   "url": "https://commodity-board.com/canada-s-smaller-canola-harvest-tightens-rapeseed-balance"
+   "title": "Wheat Futures Close Lower Across U.S. Exchanges",
+   "source": "Barchart via Wisevoter",
+   "url": "https://wisevoter.com/world/us/2026/12/08/wheat-futures-close-lower-us-exchanges"
   }
  ],
- "sources": "Futures: Monday Dec 7 settlements from the USDA AMS Minneapolis Daily Grain Report (12/7 final), confirmed by Brownfield and UkrAgroConsult; changes from Friday Dec 4 settlements. Canola kept from the Dec 7 midday quote (no Monday settlement found). Cash bids: USDA AMS Minneapolis Daily Grain Report, Dec 7 (soybean = middle of current bid range); corn kept from Nov 30 because the Dec 7 report had only deferred (April\u2013June) corn bids. Exchange rate: Bank of Canada daily rate, Dec 7. Report dates: USDA calendar. Commentary: Brownfield, UkrAgroConsult, Reuters/Business Recorder, AgCanada, CMB News."
+ "sources": "Futures: Tuesday Dec 8 settlements from the USDA AMS Minneapolis Daily Grain Report (12/8 final); changes from Monday Dec 7 settlements. Canola: Dec 8 midday quote (Grainews, about 11 am CT) \u2014 no Tuesday settlement found yet. Cash bids: USDA AMS Minneapolis Daily Grain Report, Dec 8 (soybean = middle of current bid range); corn kept from Nov 30 because the Dec 8 report had only deferred (April\u2013June) corn bids. Exchange rate: Bank of Canada daily rate, Dec 7 (Dec 8 rate not yet published). Report dates: USDA calendar. Commentary: USDA AMS, Grainews, Dow Jones/MarketScreener, Reuters/Business Recorder, Barchart."
 }
