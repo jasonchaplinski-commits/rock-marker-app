@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08T14:55:00-05:00",
- "note": "Tuesday close",
+ "updated": "2026-12-09T07:55:00-05:00",
+ "note": "Tuesday close \u00b7 early Wed",
  "futures": [
   {
    "name": "Spring wheat",
@@ -70,8 +70,8 @@
  },
  "cropPriceNote": "Minneapolis terminal bids \u2014 your local elevator will be lower",
  "fx": {
-  "cadPerUsd": 1.4239,
-  "date": "2026-12-07",
+  "cadPerUsd": 1.4256,
+  "date": "2026-12-08",
   "source": "Bank of Canada"
  },
  "reports": [
@@ -92,33 +92,33 @@
    "when": "Thu Dec 17 \u00b7 7:30 am CT"
   }
  ],
- "outlook": "Grains were mixed Tuesday: January soybeans gained 9\u00be cents to $12.64\u00bd, March corn fell 4\u00be cents to $4.53\u00bd, March Minneapolis spring wheat fell 7\u00bc cents to $6.26\u00be and March Chicago wheat finished unchanged at $5.79\u00be. Spring wheat kept sliding after Monday's drop on bigger crop forecasts from Australia and Argentina, while Chicago wheat held near its 5\u00bd-month low. Canola bounced about C$7.70 by midday after Monday's sharp losses, helped by gains in Chicago soybeans and Statistics Canada's smaller crop estimate, with the Canadian dollar a little softer. Traders are watching Wednesday's Fed decision and USDA's WASDE report on Thursday, Dec 10.",
+ "outlook": "Futures shown are Tuesday's settlements: January soybeans $12.64\u00bd (+9\u00be), March corn $4.53\u00bd (\u22124\u00be), March Minneapolis spring wheat $6.26\u00be (\u22127\u00bc) and March Chicago wheat $5.79\u00be (unchanged). Early Wednesday, soybeans were up about 3\u20134 cents on strong US export demand and wet, disease-prone weather in southeast Brazil, corn was down 1\u20132 cents for a fourth day on good South American crop weather, and wheat was down about 7\u20138 cents as funds keep adding to a large net short amid ample world supply. Chicago wheat touched $5.74\u00bc Tuesday, its lowest since June 30. The Fed and Bank of Canada both announce rate decisions today, and USDA's December WASDE comes out Thursday at 11 am CT; the Canadian dollar eased to 1.4256 per US dollar on Tuesday.",
  "news": [
   {
-   "title": "Minneapolis Daily Grain Report, Dec 8, 2026 (final)",
-   "source": "USDA AMS",
-   "url": "https://www.ams.usda.gov/mnreports/ams_3046.pdf"
-  },
-  {
-   "title": "ICE Canola Midday: A turnaround Tuesday",
-   "source": "Grainews",
-   "url": "https://www.grainews.ca/market-update/ice-canola-midday-a-turnaround-tuesday/"
-  },
-  {
-   "title": "ICE Canola Futures Correcting Higher",
-   "source": "Dow Jones via MarketScreener",
-   "url": "https://www.marketscreener.com/news/ice-canola-futures-correcting-higher-ce7850dada8bf62c"
-  },
-  {
-   "title": "Wheat rises from 5-1/2-month lows as US dollar rally falters",
+   "title": "Wheat stuck near 5-1/2-month lows as ample supply feeds bearish mood",
    "source": "Reuters via Business Recorder",
-   "url": "https://www.brecorder.com/news/40452586/wheat-rises-from-5-12-month-lows-as-us-dollar-rally-falters"
+   "url": "https://www.brecorder.com/news/40452785/wheat-stuck-near-5-12-month-lows-as-ample-supply-feeds-bearish-mood"
   },
   {
-   "title": "Wheat Futures Close Lower Across U.S. Exchanges",
-   "source": "Barchart via Wisevoter",
-   "url": "https://wisevoter.com/world/us/2026/12/08/wheat-futures-close-lower-us-exchanges"
+   "title": "AgMarket Early Morning Market Analysis 12/09/26",
+   "source": "American Ag Network",
+   "url": "https://www.americanagnetwork.com/2026/12/09/agmarket-early-morning-market-analysis-12-09-26"
+  },
+  {
+   "title": "ICE Closing Review (Dec 8)",
+   "source": "Western Producer",
+   "url": "https://www.producer.com/market-update/ice-closing-review-canola-bounces-back/"
+  },
+  {
+   "title": "Canadian Dollar loses ground as twin rate hikes loom",
+   "source": "FXStreet via Mitrade",
+   "url": "https://www.mitrade.com/insights/news/live-news/article-1-2300785-20261208"
+  },
+  {
+   "title": "Wednesday AM Update",
+   "source": "Kluis Commodity Advisors",
+   "url": "https://www.kluiscommodities.com/wednesday-am-update-366/"
   }
  ],
- "sources": "Futures: Tuesday Dec 8 settlements from the USDA AMS Minneapolis Daily Grain Report (12/8 final); changes from Monday Dec 7 settlements. Canola: Dec 8 midday quote (Grainews, about 11 am CT) \u2014 no Tuesday settlement found yet. Cash bids: USDA AMS Minneapolis Daily Grain Report, Dec 8 (soybean = middle of current bid range); corn kept from Nov 30 because the Dec 8 report had only deferred (April\u2013June) corn bids. Exchange rate: Bank of Canada daily rate, Dec 7 (Dec 8 rate not yet published). Report dates: USDA calendar. Commentary: USDA AMS, Grainews, Dow Jones/MarketScreener, Reuters/Business Recorder, Barchart."
+ "sources": "Futures: Tuesday Dec 8 settlements (Western Producer closing table; matches USDA AMS 12/8 report); changes from Monday. Wednesday overnight direction: AgMarket and Reuters (no firm overnight quotes, so prices not changed). Canola: Dec 8 midday quote (Grainews) kept \u2014 no reliable Tuesday settlement found. Cash bids: kept from USDA AMS Minneapolis Daily Grain Report Dec 8 (corn from Nov 30); today's report could not be retrieved. Exchange rate: Bank of Canada daily rate, Dec 8. Report dates: USDA calendar."
 }
