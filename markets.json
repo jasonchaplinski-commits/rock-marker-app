@@ -1,46 +1,46 @@
 {
- "updated": "2026-12-09T07:55:00-05:00",
- "note": "Tuesday close \u00b7 early Wed",
+ "updated": "2026-12-09T14:55:00-05:00",
+ "note": "Wednesday close",
  "futures": [
   {
    "name": "Spring wheat",
    "short": "Spr wheat",
    "month": "Mar",
    "exch": "MGEX",
-   "last": 6.2675,
-   "chg": -0.0725
+   "last": 6.2,
+   "chg": -0.0675
   },
   {
    "name": "Soybeans",
    "short": "Soybeans",
    "month": "Jan",
    "exch": "CBOT",
-   "last": 12.645,
-   "chg": 0.0975
+   "last": 12.695,
+   "chg": 0.05
   },
   {
    "name": "Corn",
    "short": "Corn",
    "month": "Mar",
    "exch": "CBOT",
-   "last": 4.535,
-   "chg": -0.0475
+   "last": 4.555,
+   "chg": 0.02
   },
   {
    "name": "Chicago wheat",
    "short": "Chi wheat",
    "month": "Mar",
    "exch": "CBOT",
-   "last": 5.7975,
-   "chg": 0.0
+   "last": 5.655,
+   "chg": -0.1425
   },
   {
    "name": "Canola (C$/tonne)",
    "short": "Canola",
    "month": "Jan",
    "exch": "ICE",
-   "last": 768.7,
-   "chg": 7.7
+   "last": 778.5,
+   "chg": 0.8
   }
  ],
  "cash": [
@@ -92,12 +92,17 @@
    "when": "Thu Dec 17 \u00b7 7:30 am CT"
   }
  ],
- "outlook": "Futures shown are Tuesday's settlements: January soybeans $12.64\u00bd (+9\u00be), March corn $4.53\u00bd (\u22124\u00be), March Minneapolis spring wheat $6.26\u00be (\u22127\u00bc) and March Chicago wheat $5.79\u00be (unchanged). Early Wednesday, soybeans were up about 3\u20134 cents on strong US export demand and wet, disease-prone weather in southeast Brazil, corn was down 1\u20132 cents for a fourth day on good South American crop weather, and wheat was down about 7\u20138 cents as funds keep adding to a large net short amid ample world supply. Chicago wheat touched $5.74\u00bc Tuesday, its lowest since June 30. The Fed and Bank of Canada both announce rate decisions today, and USDA's December WASDE comes out Thursday at 11 am CT; the Canadian dollar eased to 1.4256 per US dollar on Tuesday.",
+ "outlook": "Wednesday's closing quotes: January soybeans $12.69\u00bd (+5), March corn $4.55\u00bd (+2), March Minneapolis spring wheat $6.20 (\u22126\u00be), March Chicago wheat $5.65\u00bd (\u221214\u00bc) and January canola C$778.50/tonne (+0.80). Soybeans gained on export demand, including a USDA flash sale of 132,000 tonnes to China, while wheat fell to new lows since mid-year as funds keep selling amid ample world supply. Canola extended Tuesday's gains with firmer crude oil and vegetable oils. The Bank of Canada raised its policy rate a quarter point to 2.75% today, the Federal Reserve announces its decision this afternoon, and USDA's December WASDE comes out Thursday at 11 am CT.",
  "news": [
   {
-   "title": "Wheat stuck near 5-1/2-month lows as ample supply feeds bearish mood",
-   "source": "Reuters via Business Recorder",
-   "url": "https://www.brecorder.com/news/40452785/wheat-stuck-near-5-12-month-lows-as-ample-supply-feeds-bearish-mood"
+   "title": "Ahead of the Open | Soybeans continue charge higher",
+   "source": "Pro Farmer",
+   "url": "https://www.profarmer.com/news/ahead-open/ahead-open-soybeans-continue-charge-higher"
+  },
+  {
+   "title": "Canola Futures Extend Gains Ahead of USDA Supply and Demand Report",
+   "source": "Dow Jones via Wisevoter",
+   "url": "https://wisevoter.com/world/ca/2026/12/09/canola-futures-extend-gains-ahead-usda-report"
   },
   {
    "title": "AgMarket Early Morning Market Analysis 12/09/26",
@@ -105,20 +110,15 @@
    "url": "https://www.americanagnetwork.com/2026/12/09/agmarket-early-morning-market-analysis-12-09-26"
   },
   {
-   "title": "ICE Closing Review (Dec 8)",
-   "source": "Western Producer",
-   "url": "https://www.producer.com/market-update/ice-closing-review-canola-bounces-back/"
+   "title": "Wheat stuck near 5-1/2-month lows as ample supply feeds bearish mood",
+   "source": "Reuters via Business Recorder",
+   "url": "https://www.brecorder.com/news/40452785/wheat-stuck-near-5-12-month-lows-as-ample-supply-feeds-bearish-mood"
   },
   {
-   "title": "Canadian Dollar loses ground as twin rate hikes loom",
-   "source": "FXStreet via Mitrade",
-   "url": "https://www.mitrade.com/insights/news/live-news/article-1-2300785-20261208"
-  },
-  {
-   "title": "Wednesday AM Update",
-   "source": "Kluis Commodity Advisors",
-   "url": "https://www.kluiscommodities.com/wednesday-am-update-366/"
+   "title": "Bank of Canada to raise interest rates on December 9 and again next year",
+   "source": "Reuters via Kitco",
+   "url": "https://www.kitco.com/news/off-the-wire/2026-12-04/bank-canada-raise-interest-rates-december-9-and-again-next-year"
   }
  ],
- "sources": "Futures: Tuesday Dec 8 settlements (Western Producer closing table; matches USDA AMS 12/8 report); changes from Monday. Wednesday overnight direction: AgMarket and Reuters (no firm overnight quotes, so prices not changed). Canola: Dec 8 midday quote (Grainews) kept \u2014 no reliable Tuesday settlement found. Cash bids: kept from USDA AMS Minneapolis Daily Grain Report Dec 8 (corn from Nov 30); today's report could not be retrieved. Exchange rate: Bank of Canada daily rate, Dec 8. Report dates: USDA calendar."
+ "sources": "Futures: Wednesday Dec 9 closing quotes from Farmbucks (spring wheat 1:16 pm CT final quote; others from its grain & oilseed board after the close); changes from Tuesday settlements. Cash bids: kept from USDA AMS Minneapolis Daily Grain Report Dec 8 (corn from Nov 30); today's report could not be retrieved. Exchange rate: Bank of Canada daily rate, Dec 8 (Dec 9 rate not yet published). Report dates: USDA calendar."
 }
