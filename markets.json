@@ -1,38 +1,38 @@
 {
- "updated": "2026-12-09T14:55:00-05:00",
- "note": "Wednesday close",
+ "updated": "2026-12-10T08:00:00-05:00",
+ "note": "overnight trade",
  "futures": [
   {
    "name": "Spring wheat",
    "short": "Spr wheat",
    "month": "Mar",
    "exch": "MGEX",
-   "last": 6.2,
-   "chg": -0.0675
+   "last": 6.255,
+   "chg": 0.0575
   },
   {
    "name": "Soybeans",
    "short": "Soybeans",
    "month": "Jan",
    "exch": "CBOT",
-   "last": 12.695,
-   "chg": 0.05
+   "last": 12.7675,
+   "chg": 0.0725
   },
   {
    "name": "Corn",
    "short": "Corn",
    "month": "Mar",
    "exch": "CBOT",
-   "last": 4.555,
-   "chg": 0.02
+   "last": 4.5475,
+   "chg": -0.0075
   },
   {
    "name": "Chicago wheat",
    "short": "Chi wheat",
    "month": "Mar",
    "exch": "CBOT",
-   "last": 5.655,
-   "chg": -0.1425
+   "last": 5.7325,
+   "chg": 0.0775
   },
   {
    "name": "Canola (C$/tonne)",
@@ -46,39 +46,35 @@
  "cash": [
   {
    "crop": "Spring wheat 13%",
-   "where": "Minneapolis terminal \u00b7 Dec 8",
-   "price": 6.2675,
+   "where": "Minneapolis terminal \u00b7 Dec 9",
+   "price": 6.1975,
    "basis": 0.0
   },
   {
    "crop": "Soybeans",
-   "where": "Minneapolis terminal \u00b7 Dec 8",
-   "price": 12.105,
+   "where": "Minneapolis terminal \u00b7 Dec 9",
+   "price": 12.155,
    "basis": -0.54
   },
   {
    "crop": "Corn",
-   "where": "Minneapolis terminal \u00b7 Nov 30",
-   "price": 3.82,
-   "basis": -0.585
+   "where": "Minneapolis terminal \u00b7 Dec 9 (Apr delivery)",
+   "price": 4.2825,
+   "basis": -0.365
   }
  ],
  "cropPrice": {
-  "Wheat": 6.2675,
-  "Soybeans": 12.105,
-  "Corn": 3.82
+  "Wheat": 6.1975,
+  "Soybeans": 12.155,
+  "Corn": 4.2825
  },
  "cropPriceNote": "Minneapolis terminal bids \u2014 your local elevator will be lower",
  "fx": {
-  "cadPerUsd": 1.4256,
-  "date": "2026-12-08",
+  "cadPerUsd": 1.4288,
+  "date": "2026-12-09",
   "source": "Bank of Canada"
  },
  "reports": [
-  {
-   "name": "USDA Weekly Export Sales",
-   "when": "Thu Dec 10 \u00b7 7:30 am CT"
-  },
   {
    "name": "USDA WASDE & Crop Production",
    "when": "Thu Dec 10 \u00b7 11 am CT"
@@ -92,12 +88,22 @@
    "when": "Thu Dec 17 \u00b7 7:30 am CT"
   }
  ],
- "outlook": "Wednesday's closing quotes: January soybeans $12.69\u00bd (+5), March corn $4.55\u00bd (+2), March Minneapolis spring wheat $6.20 (\u22126\u00be), March Chicago wheat $5.65\u00bd (\u221214\u00bc) and January canola C$778.50/tonne (+0.80). Soybeans gained on export demand, including a USDA flash sale of 132,000 tonnes to China, while wheat fell to new lows since mid-year as funds keep selling amid ample world supply. Canola extended Tuesday's gains with firmer crude oil and vegetable oils. The Bank of Canada raised its policy rate a quarter point to 2.75% today, the Federal Reserve announces its decision this afternoon, and USDA's December WASDE comes out Thursday at 11 am CT.",
+ "outlook": "Early Thursday trade: January soybeans $12.76\u00be (+7\u00bc), March corn $4.54\u00be (\u2212\u00be), March Minneapolis spring wheat $6.25\u00bd (+5\u00be) and March Chicago wheat $5.73\u00bc (+7\u00be); canola is shown at Wednesday's close. Wheat is taking back part of Wednesday's drop to multi-month lows, helped by Ukraine's farm minister forecasting a much smaller 2027 grain harvest, while soybeans are building on Wednesday's 132,000-tonne flash sale to China. The Federal Reserve raised rates a quarter point Wednesday. USDA's December WASDE is out today at 11 am CT, with the trade expecting slightly higher U.S. corn stocks (about 1.779 billion bu) and slightly lower soybean stocks (about 297 million bu).",
  "news": [
   {
-   "title": "Ahead of the Open | Soybeans continue charge higher",
-   "source": "Pro Farmer",
-   "url": "https://www.profarmer.com/news/ahead-open/ahead-open-soybeans-continue-charge-higher"
+   "title": "TFM Morning Update 12-10-2026",
+   "source": "Total Farm Marketing",
+   "url": "https://www.totalfarmmarketing.com/tfm-morning-update-12-10-2026/"
+  },
+  {
+   "title": "AgMarket Early Morning Market Analysis 12/10/26",
+   "source": "American Ag Network",
+   "url": "https://www.americanagnetwork.com/2026/12/10/agmarket-early-morning-market-analysis-12-10-26"
+  },
+  {
+   "title": "Closing Grain and Livestock Futures: December 9, 2026",
+   "source": "Brownfield Ag News",
+   "url": "https://brownfieldagnews.com/news/closing-grain-and-livestock-futures-december-9-2026/"
   },
   {
    "title": "Canola Futures Extend Gains Ahead of USDA Supply and Demand Report",
@@ -105,20 +111,10 @@
    "url": "https://wisevoter.com/world/ca/2026/12/09/canola-futures-extend-gains-ahead-usda-report"
   },
   {
-   "title": "AgMarket Early Morning Market Analysis 12/09/26",
-   "source": "American Ag Network",
-   "url": "https://www.americanagnetwork.com/2026/12/09/agmarket-early-morning-market-analysis-12-09-26"
-  },
-  {
-   "title": "Wheat stuck near 5-1/2-month lows as ample supply feeds bearish mood",
-   "source": "Reuters via Business Recorder",
-   "url": "https://www.brecorder.com/news/40452785/wheat-stuck-near-5-12-month-lows-as-ample-supply-feeds-bearish-mood"
-  },
-  {
-   "title": "Bank of Canada to raise interest rates on December 9 and again next year",
-   "source": "Reuters via Kitco",
-   "url": "https://www.kitco.com/news/off-the-wire/2026-12-04/bank-canada-raise-interest-rates-december-9-and-again-next-year"
+   "title": "Wheat Hits Six-Month Low | Grains, Dec 9",
+   "source": "Rio Times",
+   "url": "https://www.riotimesonline.com/grains-soy-corn-latam-wednesday-december-9-2026/"
   }
  ],
- "sources": "Futures: Wednesday Dec 9 closing quotes from Farmbucks (spring wheat 1:16 pm CT final quote; others from its grain & oilseed board after the close); changes from Tuesday settlements. Cash bids: kept from USDA AMS Minneapolis Daily Grain Report Dec 8 (corn from Nov 30); today's report could not be retrieved. Exchange rate: Bank of Canada daily rate, Dec 8 (Dec 9 rate not yet published). Report dates: USDA calendar."
+ "sources": "Futures: TFM Morning Update Dec 10 (early overnight quotes); changes from Wednesday Dec 9 settlements in the USDA AMS Minneapolis report. Canola: kept Wednesday Dec 9 close (no newer quote found). Cash bids: USDA AMS Minneapolis Daily Grain Report Dec 9 (final), middle of bid ranges; corn has no current-delivery bid, so the April bid is shown. Exchange rate: Bank of Canada daily rate, Dec 9. Report dates: USDA calendar."
 }
