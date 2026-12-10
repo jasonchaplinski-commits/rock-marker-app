@@ -1,46 +1,46 @@
 {
- "updated": "2026-12-10T08:00:00-05:00",
- "note": "overnight trade",
+ "updated": "2026-12-10T14:50:00-05:00",
+ "note": "midday",
  "futures": [
   {
    "name": "Spring wheat",
    "short": "Spr wheat",
    "month": "Mar",
    "exch": "MGEX",
-   "last": 6.255,
-   "chg": 0.0575
+   "last": 6.3075,
+   "chg": 0.11
   },
   {
    "name": "Soybeans",
    "short": "Soybeans",
    "month": "Jan",
    "exch": "CBOT",
-   "last": 12.7675,
-   "chg": 0.0725
+   "last": 12.7875,
+   "chg": 0.0925
   },
   {
    "name": "Corn",
    "short": "Corn",
    "month": "Mar",
    "exch": "CBOT",
-   "last": 4.5475,
-   "chg": -0.0075
+   "last": 4.4675,
+   "chg": -0.0875
   },
   {
    "name": "Chicago wheat",
    "short": "Chi wheat",
    "month": "Mar",
    "exch": "CBOT",
-   "last": 5.7325,
-   "chg": 0.0775
+   "last": 5.695,
+   "chg": 0.04
   },
   {
    "name": "Canola (C$/tonne)",
    "short": "Canola",
    "month": "Jan",
    "exch": "ICE",
-   "last": 778.5,
-   "chg": 0.8
+   "last": 784.8,
+   "chg": 6.3
   }
  ],
  "cash": [
@@ -76,45 +76,45 @@
  },
  "reports": [
   {
-   "name": "USDA WASDE & Crop Production",
-   "when": "Thu Dec 10 \u00b7 11 am CT"
-  },
-  {
    "name": "USDA Grain Export Inspections",
    "when": "Mon Dec 14 \u00b7 10 am CT"
   },
   {
    "name": "USDA Weekly Export Sales",
    "when": "Thu Dec 17 \u00b7 7:30 am CT"
+  },
+  {
+   "name": "USDA Grain Export Inspections",
+   "when": "Mon Dec 21 \u00b7 10 am CT"
   }
  ],
- "outlook": "Early Thursday trade: January soybeans $12.76\u00be (+7\u00bc), March corn $4.54\u00be (\u2212\u00be), March Minneapolis spring wheat $6.25\u00bd (+5\u00be) and March Chicago wheat $5.73\u00bc (+7\u00be); canola is shown at Wednesday's close. Wheat is taking back part of Wednesday's drop to multi-month lows, helped by Ukraine's farm minister forecasting a much smaller 2027 grain harvest, while soybeans are building on Wednesday's 132,000-tonne flash sale to China. The Federal Reserve raised rates a quarter point Wednesday. USDA's December WASDE is out today at 11 am CT, with the trade expecting slightly higher U.S. corn stocks (about 1.779 billion bu) and slightly lower soybean stocks (about 297 million bu).",
+ "outlook": "USDA's December WASDE cut U.S. corn exports 100 million bushels to 3.175 billion, raising corn ending stocks to 1.858 billion bushels, and March corn fell to a two-week low around $4.46\u00be (\u22128\u00be) by early afternoon. Soybean ending stocks were left at 300 million bushels (exports up 20 million on stepped-up Chinese buying, crush down 20 million), and January soybeans held gains near $12.78\u00be (+9\u00bc) at midday. Wheat bounced off recent multi-month lows even though USDA raised U.S. wheat stocks 5 million bushels to 748 million (hard red spring stocks up 10 million to 208 million): March Minneapolis spring wheat finished near $6.30\u00be (+11) and March Chicago wheat was $5.69\u00bd (+4) at midday. ICE canola was firmer at C$784.80 (+6.30) in the morning after Statistics Canada cut its canola crop estimate to 20.29 million tonnes last week.",
  "news": [
   {
-   "title": "TFM Morning Update 12-10-2026",
-   "source": "Total Farm Marketing",
-   "url": "https://www.totalfarmmarketing.com/tfm-morning-update-12-10-2026/"
+   "title": "Corn sinks to 2-week low after USDA slashes exports",
+   "source": "Farm Progress",
+   "url": "https://www.farmprogress.com/crops/corn-sinks-to-2-week-low-after-usda-slashes-exports"
   },
   {
-   "title": "AgMarket Early Morning Market Analysis 12/10/26",
+   "title": "December WASDE: Corn Stocks Climb as Exports Trimmed, Cotton Tightens",
    "source": "American Ag Network",
-   "url": "https://www.americanagnetwork.com/2026/12/10/agmarket-early-morning-market-analysis-12-10-26"
+   "url": "https://www.americanagnetwork.com/2026/12/10/december-wasde-corn-stocks-climb-as-exports-trimmed-cotton-tightens"
   },
   {
-   "title": "Closing Grain and Livestock Futures: December 9, 2026",
-   "source": "Brownfield Ag News",
-   "url": "https://brownfieldagnews.com/news/closing-grain-and-livestock-futures-december-9-2026/"
-  },
-  {
-   "title": "Canola Futures Extend Gains Ahead of USDA Supply and Demand Report",
+   "title": "Canola Futures Climb in Winnipeg as Statistics Canada Cuts Output Estimate to 20.29 Million Tons",
    "source": "Dow Jones via Wisevoter",
-   "url": "https://wisevoter.com/world/ca/2026/12/09/canola-futures-extend-gains-ahead-usda-report"
+   "url": "https://wisevoter.com/world/2026/12/10/canola-futures-climb-canada-output-cut"
   },
   {
-   "title": "Wheat Hits Six-Month Low | Grains, Dec 9",
-   "source": "Rio Times",
-   "url": "https://www.riotimesonline.com/grains-soy-corn-latam-wednesday-december-9-2026/"
+   "title": "TFM Midday Update 12-10-2026",
+   "source": "Total Farm Marketing",
+   "url": "https://www.totalfarmmarketing.com/tfm-midday-update-12-10-2026/"
+  },
+  {
+   "title": "Minneapolis Spring Wheat (HRS) Futures",
+   "source": "Farmbucks",
+   "url": "https://farmbucks.com/futures/grain-oilseeds/wheat-hrw"
   }
  ],
- "sources": "Futures: TFM Morning Update Dec 10 (early overnight quotes); changes from Wednesday Dec 9 settlements in the USDA AMS Minneapolis report. Canola: kept Wednesday Dec 9 close (no newer quote found). Cash bids: USDA AMS Minneapolis Daily Grain Report Dec 9 (final), middle of bid ranges; corn has no current-delivery bid, so the April bid is shown. Exchange rate: Bank of Canada daily rate, Dec 9. Report dates: USDA calendar."
+ "sources": "Futures Dec 10: spring wheat from Farmbucks (1:25 pm CT, after close); corn from Farmbucks (12:38 pm CT); soybeans and Chicago wheat from Farm Progress midday; canola from Farmbucks (8:01 am CT). Changes are from Wednesday Dec 9 settlements (USDA AMS Minneapolis report). Cash bids: USDA AMS Minneapolis Daily Grain Report Dec 9 (final, latest available), middle of bid ranges; corn has no current-delivery bid, so the April bid is shown. Exchange rate: Bank of Canada daily rate, Dec 9 (Dec 10 rate not yet found). WASDE figures: USDA Dec 10 via American Ag Network and Farm Progress. Report dates: USDA calendar."
 }
