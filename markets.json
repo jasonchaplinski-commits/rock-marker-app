@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-10T14:50:00-05:00",
- "note": "midday",
+ "updated": "2026-12-11T08:46:00-05:00",
+ "note": "Thursday close",
  "futures": [
   {
    "name": "Spring wheat",
@@ -15,24 +15,24 @@
    "short": "Soybeans",
    "month": "Jan",
    "exch": "CBOT",
-   "last": 12.7875,
-   "chg": 0.0925
+   "last": 12.72,
+   "chg": 0.025
   },
   {
    "name": "Corn",
    "short": "Corn",
    "month": "Mar",
    "exch": "CBOT",
-   "last": 4.4675,
-   "chg": -0.0875
+   "last": 4.465,
+   "chg": -0.09
   },
   {
    "name": "Chicago wheat",
    "short": "Chi wheat",
    "month": "Mar",
    "exch": "CBOT",
-   "last": 5.695,
-   "chg": 0.04
+   "last": 5.6675,
+   "chg": 0.0125
   },
   {
    "name": "Canola (C$/tonne)",
@@ -70,8 +70,8 @@
  },
  "cropPriceNote": "Minneapolis terminal bids \u2014 your local elevator will be lower",
  "fx": {
-  "cadPerUsd": 1.4288,
-  "date": "2026-12-09",
+  "cadPerUsd": 1.4378,
+  "date": "2026-12-10",
   "source": "Bank of Canada"
  },
  "reports": [
@@ -88,33 +88,33 @@
    "when": "Mon Dec 21 \u00b7 10 am CT"
   }
  ],
- "outlook": "USDA's December WASDE cut U.S. corn exports 100 million bushels to 3.175 billion, raising corn ending stocks to 1.858 billion bushels, and March corn fell to a two-week low around $4.46\u00be (\u22128\u00be) by early afternoon. Soybean ending stocks were left at 300 million bushels (exports up 20 million on stepped-up Chinese buying, crush down 20 million), and January soybeans held gains near $12.78\u00be (+9\u00bc) at midday. Wheat bounced off recent multi-month lows even though USDA raised U.S. wheat stocks 5 million bushels to 748 million (hard red spring stocks up 10 million to 208 million): March Minneapolis spring wheat finished near $6.30\u00be (+11) and March Chicago wheat was $5.69\u00bd (+4) at midday. ICE canola was firmer at C$784.80 (+6.30) in the morning after Statistics Canada cut its canola crop estimate to 20.29 million tonnes last week.",
+ "outlook": "Grains ended mixed Thursday after USDA's December WASDE, which left crop sizes unchanged and adjusted only demand. USDA cut U.S. corn exports 100 million bushels to 3.175 billion, lifting corn ending stocks to 1.858 billion bushels, and March corn fell 9 cents to $4.46\u00bd, a 5\u00bd-month low. Soybean stocks held at 300 million bushels (exports up 20 million, crush down 20 million), and January soybeans gained 2\u00bd cents to $12.72 helped by a 135,000-tonne flash sale to China. March Minneapolis spring wheat rose 11 cents to $6.30\u00be and March Chicago wheat added 1\u00bc cents to $5.66\u00be, while a stronger U.S. dollar, weaker stocks and a 3.7% CPI reading weighed on markets late in the day.",
  "news": [
+  {
+   "title": "After the Bell | Corn futures under pressure after USDA raises ending stocks",
+   "source": "Pro Farmer",
+   "url": "https://www.profarmer.com/news/after-bell/after-bell-corn-futures-under-pressure-after-usda-raises-ending-stocks"
+  },
+  {
+   "title": "December WASDE Delivers a 'Snoozer' for Grain Futures, but Soybean Crush Cut Raises Red Flags",
+   "source": "WWBL",
+   "url": "https://www.wwbl.com/2026/12/10/december-wasde-delivers-a-snoozer-for-grain-futures-but-soybean-crush-cut-raises-red-flags/"
+  },
+  {
+   "title": "Grains End Mixed After USDA Report, Cattle Close Higher | Thursday, Dec. 10, 2026",
+   "source": "Successful Farming via NewsBreak",
+   "url": "https://www.newsbreak.com/news/5061213187889-grains-end-mixed-after-usda-report-cattle-close-higher-thursday-dec-10-2026"
+  },
   {
    "title": "Corn sinks to 2-week low after USDA slashes exports",
    "source": "Farm Progress",
    "url": "https://www.farmprogress.com/crops/corn-sinks-to-2-week-low-after-usda-slashes-exports"
   },
   {
-   "title": "December WASDE: Corn Stocks Climb as Exports Trimmed, Cotton Tightens",
-   "source": "American Ag Network",
-   "url": "https://www.americanagnetwork.com/2026/12/10/december-wasde-corn-stocks-climb-as-exports-trimmed-cotton-tightens"
-  },
-  {
-   "title": "Canola Futures Climb in Winnipeg as Statistics Canada Cuts Output Estimate to 20.29 Million Tons",
-   "source": "Dow Jones via Wisevoter",
-   "url": "https://wisevoter.com/world/2026/12/10/canola-futures-climb-canada-output-cut"
-  },
-  {
-   "title": "TFM Midday Update 12-10-2026",
-   "source": "Total Farm Marketing",
-   "url": "https://www.totalfarmmarketing.com/tfm-midday-update-12-10-2026/"
-  },
-  {
-   "title": "Minneapolis Spring Wheat (HRS) Futures",
-   "source": "Farmbucks",
-   "url": "https://farmbucks.com/futures/grain-oilseeds/wheat-hrw"
+   "title": "Grains Report 12/10/2026",
+   "source": "PRICE Futures Group",
+   "url": "https://blog.pricegroup.com/2026/12/10/grains-report-12-10-2026/"
   }
  ],
- "sources": "Futures Dec 10: spring wheat from Farmbucks (1:25 pm CT, after close); corn from Farmbucks (12:38 pm CT); soybeans and Chicago wheat from Farm Progress midday; canola from Farmbucks (8:01 am CT). Changes are from Wednesday Dec 9 settlements (USDA AMS Minneapolis report). Cash bids: USDA AMS Minneapolis Daily Grain Report Dec 9 (final, latest available), middle of bid ranges; corn has no current-delivery bid, so the April bid is shown. Exchange rate: Bank of Canada daily rate, Dec 9 (Dec 10 rate not yet found). WASDE figures: USDA Dec 10 via American Ag Network and Farm Progress. Report dates: USDA calendar."
+ "sources": "Futures: Thursday Dec 10 settlements for corn, soybeans, Chicago wheat and spring wheat from Pro Farmer After the Bell and WWBL; changes are from Wednesday Dec 9 settlements. Friday overnight quotes not yet available at update time. Canola: Dec 10 close not found, so the Dec 10 morning quote (Farmbucks) is kept. Cash bids: USDA AMS Minneapolis Daily Grain Report Dec 9 (newer report could not be read), middle of bid ranges; corn shows the April bid. Exchange rate: Bank of Canada daily rate, Dec 10. Report dates: USDA calendar."
 }
