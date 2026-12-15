@@ -1,46 +1,46 @@
 {
- "updated": "2026-12-14T14:55:00-05:00",
- "note": "midday",
+ "updated": "2026-12-15T08:45:00-05:00",
+ "note": "Monday close",
  "futures": [
   {
    "name": "Spring wheat",
    "short": "Spr wheat",
    "month": "Mar",
    "exch": "MGEX",
-   "last": 6.195,
-   "chg": -0.05
+   "last": 6.1425,
+   "chg": -0.1025
   },
   {
    "name": "Soybeans",
    "short": "Soybeans",
    "month": "Mar",
    "exch": "CBOT",
-   "last": 12.53,
-   "chg": -0.08
+   "last": 12.505,
+   "chg": -0.105
   },
   {
    "name": "Corn",
    "short": "Corn",
    "month": "Mar",
    "exch": "CBOT",
-   "last": 4.445,
-   "chg": 0.005
+   "last": 4.45,
+   "chg": 0.01
   },
   {
    "name": "Chicago wheat",
    "short": "Chi wheat",
    "month": "Mar",
    "exch": "CBOT",
-   "last": 5.5575,
-   "chg": -0.045
+   "last": 5.565,
+   "chg": -0.0375
   },
   {
    "name": "Canola (C$/tonne)",
    "short": "Canola",
    "month": "Jan",
    "exch": "ICE",
-   "last": 755.3,
-   "chg": -8.0
+   "last": 750.5,
+   "chg": -12.8
   }
  ],
  "cash": [
@@ -70,8 +70,8 @@
  },
  "cropPriceNote": "Minneapolis terminal bids \u2014 your local elevator will be lower",
  "fx": {
-  "cadPerUsd": 1.4371,
-  "date": "2026-12-11",
+  "cadPerUsd": 1.4428,
+  "date": "2026-12-14",
   "source": "Bank of Canada"
  },
  "reports": [
@@ -84,33 +84,33 @@
    "when": "Mon Dec 21 \u00b7 10 am CT"
   }
  ],
- "outlook": "Grains were mostly lower at midday Monday, Dec 14. March Minneapolis spring wheat was down 5 cents at $6.19\u00bd and March Chicago wheat down 4\u00bd cents at $5.55\u00be, setting fresh contract lows on ample world supply and a larger Argentine crop outlook, even as U.S. wheat became more competitive for export. March soybeans fell 8 cents to $12.53 on weaker crush margins, with soybean oil at its lowest since February, while March corn held near recent lows, up \u00bd cent at $4.44\u00bd, as December corn expired. ICE January canola dropped C$8 to C$755.30 in morning trade, its lowest in more than a month, following soyoil lower. Traders are also watching the farm bill, which passed the House Friday with year-round E15 sales and faces a Senate vote this week, and the U.S.\u2013China trade truce that expires Jan. 10.",
+ "outlook": "Grains mostly closed lower Monday, Dec 14. March Minneapolis spring wheat settled at $6.14\u00bc and March Chicago wheat fell 3\u00be cents to $5.56\u00bd, near contract lows, as the U.S. dollar index hit a 21-month high and weekly U.S. wheat export inspections stayed well behind last year. January soybeans dropped 10\u00bc cents to $12.54 and March to $12.50\u00bd, with soybean oil down 100 points, as traders waited on U.S.\u2013China talks and Brazil's soybean planting neared completion toward a record crop. March corn edged up 1 cent to $4.45 on solid export inspections of about 1.08 million tonnes. ICE January canola fell about C$12.80 to C$750.50 by midday on follow-through selling, weaker Chicago soyoil and palm oil, and funds turning net short.",
  "news": [
   {
-   "title": "TFM Midday Update 12-14-2026",
-   "source": "Total Farm Marketing",
-   "url": "https://www.totalfarmmarketing.com/tfm-midday-update-12-14-2026/"
+   "title": "Closing Grain and Livestock Futures: December 14, 2026",
+   "source": "Brownfield Ag News",
+   "url": "https://brownfieldagnews.com/news/closing-grain-and-livestock-futures-december-14-2026/"
+  },
+  {
+   "title": "ICE canola continues lower Monday",
+   "source": "Western Producer",
+   "url": "https://www.producer.com/market-update/ice-canola-continues-lower-monday/"
+  },
+  {
+   "title": "Wheat and soybean futures fall, while corn rises in Chicago on Monday",
+   "source": "UkrAgroConsult",
+   "url": "https://ukragroconsult.com/en/news/wheat-and-soybean-futures-fall-while-corn-rises-in-chicago-on-monday/"
+  },
+  {
+   "title": "Grains Report 12/14/2026",
+   "source": "Price Futures Group",
+   "url": "https://blog.pricegroup.com/2026/12/14/grains-report-12-14-2026/"
   },
   {
    "title": "Ahead of the Open: Grains slide to fresh lows",
    "source": "Pro Farmer",
    "url": "https://www.profarmer.com/news/ahead-open/ahead-open-grains-slide-fresh-lows"
-  },
-  {
-   "title": "Canola Futures Slide to Lowest Level in More Than a Month",
-   "source": "Dow Jones via Wisevoter",
-   "url": "https://wisevoter.com/world/2026/12/14/canola-futures-lowest-level-month"
-  },
-  {
-   "title": "Chicago Wheat Futures Hover Near 10-Month Low as Weak Demand Weighs on Prices",
-   "source": "Wisevoter",
-   "url": "https://wisevoter.com/world/2026/12/14/chicago-wheat-futures-near-10-month-low"
-  },
-  {
-   "title": "Weekly Ag Markets Update - 12/14/2026",
-   "source": "Price Futures Group",
-   "url": "https://blog.pricegroup.com/2026/12/14/weekly-ag-markets-update-12-14-2026/"
   }
  ],
- "sources": "Futures: Monday Dec 14 midday quotes from Total Farm Marketing (spring wheat, soybeans, corn, Chicago wheat); soybeans now shown as the March contract because no current January quote was found. Canola: Dow Jones morning quote via Wisevoter. Closing settlements were not yet published. Cash bids: no newer USDA AMS Minneapolis report could be reached, so the Dec 10 bids are kept. Exchange rate: Bank of Canada daily rate, Dec 11 (latest found). Report dates: USDA weekly schedule."
+ "sources": "Futures: Monday Dec 14 settlements from Brownfield (corn, January soybeans, Chicago wheat) and USDA settlement tables via IndexBox (March spring wheat, March soybeans); spring wheat and March soybean changes are figured from Friday's close implied by Monday's midday quotes. Canola: Monday midday quote (11:19 am) from the Western Producer, since no closing figure was found. No Tuesday overnight quotes could be reached. Cash bids: no newer USDA AMS Minneapolis report could be reached, so the Dec 10 bids are kept. Exchange rate: Bank of Canada daily rate, Dec 14. Report dates: USDA weekly schedule."
 }
