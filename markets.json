@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16T07:00:00-05:00",
- "note": "overnight trade",
+ "updated": "2026-12-16T14:50:00-05:00",
+ "note": "midday",
  "futures": [
   {
    "name": "Spring wheat",
@@ -31,8 +31,8 @@
    "short": "Chi wheat",
    "month": "Mar",
    "exch": "CBOT",
-   "last": 5.5475,
-   "chg": -0.08
+   "last": 5.5425,
+   "chg": -0.085
   },
   {
    "name": "Canola (C$/tonne)",
@@ -84,12 +84,22 @@
    "when": "Mon Dec 21 \u00b7 10 am CT"
   }
  ],
- "outlook": "Grains were mostly lower in overnight trade early Wednesday, Dec 16. As of 6 a.m. CT, March corn was down 4 cents near $4.39\u00be after setting a new contract low, and March Chicago wheat was down 8 cents near $5.54\u00be, drifting back toward Tuesday's 10-month low despite big purchases by Saudi Arabia and Algeria. The U.S. dollar index hit another 21-month high above 106, weighing on export demand. Soybeans steadied after Tuesday's 15-cent drop (January up about 1 cent), as the November NOPA crush came in at 226.3 million bushels, down 3.4% from October's record and slightly below expectations. Spring wheat and canola show Tuesday's closes because no overnight quotes were found.",
+ "outlook": "Grains were mixed Wednesday, Dec 16. March corn set a fresh contract low overnight, though USDA announced a private sale of 500,000 tonnes of corn to Mexico. March Chicago wheat was down 8\u00bd cents at $5.54\u00bc by mid-morning, staying near its 10-month low on ample world supplies, while soybeans firmed after Tuesday's 13\u00bd-cent drop. Trade news was in focus: U.S. Trade Representative Greer signaled the U.S.-China trade truce, which expires early next month, is likely to be extended, and Sen. Hoeven said lawmakers are eyeing $20\u201325 billion in farm and disaster aid. Crude oil rose more than 2% on tanker attacks near the Strait of Hormuz and a surprise U.S. inventory draw.",
  "news": [
   {
-   "title": "First Thing Today: Corn hits new low overnight as dollar rally resumes",
+   "title": "Ahead of the Open: Corn hits fresh contract low",
    "source": "Pro Farmer",
-   "url": "https://www.profarmer.com/news/first-thing-today/first-thing-today-corn-hits-new-low-overnight-dollar-rally-resumes"
+   "url": "https://www.profarmer.com/news/ahead-open/ahead-open-corn-hits-fresh-contract-low"
+  },
+  {
+   "title": "BC-Wheat Futures (Dec 16 morning quotes)",
+   "source": "AP via Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/commodities/articles/bc-wheat-futures-150318185.html"
+  },
+  {
+   "title": "Closing Grain and Livestock Futures: December 15, 2026",
+   "source": "Brownfield Ag News",
+   "url": "https://brownfieldagnews.com/news/closing-grain-and-livestock-futures-december-15-2026/"
   },
   {
    "title": "Wheat drifts back towards 10-month low amid plentiful supply",
@@ -97,20 +107,10 @@
    "url": "https://www.brecorder.com/news/40453900/wheat-drifts-back-towards-10-month-low-amid-plentiful-supply"
   },
   {
-   "title": "TFM Daily Market Summary 12-15-2026",
-   "source": "Total Farm Marketing",
-   "url": "https://www.totalfarmmarketing.com/tfm-daily-market-summary-12-15-2026/"
-  },
-  {
-   "title": "USDA Daily Canola Bids and Grain Futures Settlements (Dec 15)",
-   "source": "IndexBox",
-   "url": "https://www.indexbox.io/blog/usda-reports-mixed-oilseed-bids-and-grain-futures-on-december-15-2026/"
-  },
-  {
-   "title": "Closing Markets for Tuesday, December 15",
-   "source": "CK News Today",
-   "url": "https://cknewstoday.ca/midwestern/agriculture/2026/12/15/closing-markets-for-tuesday-december-15"
+   "title": "Opening grain prices Wednesday, December 16",
+   "source": "620 CKRM",
+   "url": "https://620ckrm.com/2026/12/16/opening-grain-prices-wednesday-december-16"
   }
  ],
- "sources": "Futures: March 2027 corn and Chicago wheat are 6 a.m. CT Wednesday Dec 16 overnight levels, computed from Tuesday's settlements (443.75 and 562.75, confirmed via IndexBox/USDA) plus the overnight changes in Pro Farmer's First Thing Today. Spring wheat, soybeans and canola show Tuesday Dec 15 settlements and changes (MGEX March 621.75 confirmed), because no Wednesday overnight quote was found for them. Cash bids: no current USDA AMS Minneapolis report could be reached (only an October copy), so the Dec 10 bids are kept. Exchange rate: Bank of Canada daily rate, Dec 15. Report dates: USDA weekly schedule."
+ "sources": "Futures: March Chicago wheat is the 10 a.m. Wednesday Dec 16 quote from AP/Yahoo Finance. March corn is the 6 a.m. CT overnight level from this morning's update (no later quote found). Spring wheat, soybeans and canola show Tuesday Dec 15 settlements (Brownfield confirmed Tuesday's corn, soybean and wheat closes), because no Wednesday quotes could be reached. Cash bids: the USDA AMS Minneapolis report could not be reached, so the Dec 10 bids are kept. Exchange rate: Bank of Canada daily rate, Dec 15 (Dec 16 not yet published). Report dates: USDA weekly schedule."
 }
