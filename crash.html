@@ -11,5 +11,6 @@ function show(key, title){ var o = null; try{ o = JSON.parse(localStorage.getIte
  var ev = o.ev || [], h = "<p class='b'>" + title + "</p><p>Version " + (o.v || "?") + " · ran " + Math.round((o.alive || 0) / 100) / 10 + " s · " + (o.nodes || 0) + " page parts · " + new Date(o.at).toLocaleString() + "</p><p class='ft'>" + String(o.ua || "").replace(/</g, "") + "</p><ol>";
  ev.slice(-40).forEach(function(e){ h += "<li>" + (Math.round(e[0] / 100) / 10) + "s " + String(e[1]).replace(/</g, "") + "</li>"; });
  d.innerHTML = h + "</ol>"; document.getElementById("out").appendChild(d); }
+(function(){ var o = null; try{ o = JSON.parse(localStorage.getItem("rmFaCrumb") || "null"); }catch(e){} var d = document.createElement("div"); d.className = "box"; d.innerHTML = "<p class='b'>Last Farm AI question</p><p>" + (o && o.s ? o.s.join(" → ").replace(/</g, "") + " · " + new Date(o.at).toLocaleString() : "None yet") + "</p>"; document.getElementById("out").appendChild(d); })();
 show("rmBoot", "Last time the app opened"); show("rmBootPrev", "The time before that");
 </script></body></html>
