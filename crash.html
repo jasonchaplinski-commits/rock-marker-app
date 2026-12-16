@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rock Marker crash check</title>
+<style>body{font-family:-apple-system,system-ui,sans-serif;margin:0;padding:16px;background:#f6f4ec;color:#222}h1{font-size:20px;margin:0 0 4px}p{margin:6px 0;font-size:14px}.box{background:#fff;border:1px solid #ddd;border-radius:12px;padding:12px;margin:12px 0}ol{padding-left:20px;margin:6px 0;font-size:13px;font-family:ui-monospace,Menlo,monospace}li{margin:2px 0}.b{font-weight:700}.ft{font-size:12px;color:#666}</style></head>
+<body><h1>Rock Marker crash check</h1><p>Screenshot this whole page and send it to Claude. Nothing here changes the app.</p>
+<div id="out"></div><p class="ft">Created by Jason Chaplinski</p>
+<script>
+function show(key, title){ var o = null; try{ o = JSON.parse(localStorage.getItem(key) || "null"); }catch(e){}
+ var d = document.createElement("div"); d.className = "box";
+ if(!o){ d.innerHTML = "<p class='b'>" + title + "</p><p>No record yet. Open the app once, then come back here.</p>"; document.getElementById("out").appendChild(d); return; }
+ var ev = o.ev || [], h = "<p class='b'>" + title + "</p><p>Version " + (o.v || "?") + " · ran " + Math.round((o.alive || 0) / 100) / 10 + " s · " + (o.nodes || 0) + " page parts · " + new Date(o.at).toLocaleString() + "</p><p class='ft'>" + String(o.ua || "").replace(/</g, "") + "</p><ol>";
+ ev.slice(-40).forEach(function(e){ h += "<li>" + (Math.round(e[0] / 100) / 10) + "s " + String(e[1]).replace(/</g, "") + "</li>"; });
+ d.innerHTML = h + "</ol>"; document.getElementById("out").appendChild(d); }
+show("rmBoot", "Last time the app opened"); show("rmBootPrev", "The time before that");
+</script></body></html>
