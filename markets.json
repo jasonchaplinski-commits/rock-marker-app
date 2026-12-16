@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15T13:45:00-05:00",
- "note": "Tuesday close",
+ "updated": "2026-12-16T07:00:00-05:00",
+ "note": "overnight trade",
  "futures": [
   {
    "name": "Spring wheat",
@@ -23,16 +23,16 @@
    "short": "Corn",
    "month": "Mar",
    "exch": "CBOT",
-   "last": 4.4375,
-   "chg": -0.0125
+   "last": 4.3975,
+   "chg": -0.04
   },
   {
    "name": "Chicago wheat",
    "short": "Chi wheat",
    "month": "Mar",
    "exch": "CBOT",
-   "last": 5.6275,
-   "chg": 0.0625
+   "last": 5.5475,
+   "chg": -0.08
   },
   {
    "name": "Canola (C$/tonne)",
@@ -70,8 +70,8 @@
  },
  "cropPriceNote": "Minneapolis terminal bids \u2014 your local elevator will be lower",
  "fx": {
-  "cadPerUsd": 1.4428,
-  "date": "2026-12-14",
+  "cadPerUsd": 1.4412,
+  "date": "2026-12-15",
   "source": "Bank of Canada"
  },
  "reports": [
@@ -84,33 +84,33 @@
    "when": "Mon Dec 21 \u00b7 10 am CT"
   }
  ],
- "outlook": "Grains were mixed at Tuesday's close, Dec 15. Wheat bounced from contract lows: March Minneapolis spring wheat gained 7\u00bd cents to $6.21\u00be and March Chicago wheat rose 6\u00bc cents to $5.62\u00be, even though European wheat slipped on Argentine competition in an Algerian import tender. March soybeans fell 15 cents to $12.35\u00bd, extending Monday's losses, with soymeal and soyoil also lower and the U.S. dollar index holding above 106. March corn slipped 1\u00bc cents to $4.43\u00be, just above its contract low. ICE March canola dropped C$13.00 to C$744.60 per tonne, following the weaker soy complex.",
+ "outlook": "Grains were mostly lower in overnight trade early Wednesday, Dec 16. As of 6 a.m. CT, March corn was down 4 cents near $4.39\u00be after setting a new contract low, and March Chicago wheat was down 8 cents near $5.54\u00be, drifting back toward Tuesday's 10-month low despite big purchases by Saudi Arabia and Algeria. The U.S. dollar index hit another 21-month high above 106, weighing on export demand. Soybeans steadied after Tuesday's 15-cent drop (January up about 1 cent), as the November NOPA crush came in at 226.3 million bushels, down 3.4% from October's record and slightly below expectations. Spring wheat and canola show Tuesday's closes because no overnight quotes were found.",
  "news": [
   {
-   "title": "Futures prices, December 15, 2026",
-   "source": "Farms.com (Barchart data)",
-   "url": "https://www.farms.com/markets"
+   "title": "First Thing Today: Corn hits new low overnight as dollar rally resumes",
+   "source": "Pro Farmer",
+   "url": "https://www.profarmer.com/news/first-thing-today/first-thing-today-corn-hits-new-low-overnight-dollar-rally-resumes"
   },
   {
-   "title": "EU wheat slips as Chicago low and Algeria tender weigh",
-   "source": "Reuters via MarketScreener",
-   "url": "https://marketscreener.com/news/eu-wheat-slips-as-chicago-low-and-algeria-tender-weigh-ce7850dfda88f220"
+   "title": "Wheat drifts back towards 10-month low amid plentiful supply",
+   "source": "Reuters via Business Recorder",
+   "url": "https://www.brecorder.com/news/40453900/wheat-drifts-back-towards-10-month-low-amid-plentiful-supply"
   },
   {
-   "title": "Wheat Getting a Midday Bounce on Tuesday",
-   "source": "Barchart via BizToc",
-   "url": "https://biztoc.com/x/b455f254a4f89df6"
+   "title": "TFM Daily Market Summary 12-15-2026",
+   "source": "Total Farm Marketing",
+   "url": "https://www.totalfarmmarketing.com/tfm-daily-market-summary-12-15-2026/"
   },
   {
-   "title": "AgMarket Early Morning Market Analysis 12/15/26",
-   "source": "American Ag Network",
-   "url": "https://www.americanagnetwork.com/2026/12/15/agmarket-early-morning-market-analysis-12-15-26"
+   "title": "USDA Daily Canola Bids and Grain Futures Settlements (Dec 15)",
+   "source": "IndexBox",
+   "url": "https://www.indexbox.io/blog/usda-reports-mixed-oilseed-bids-and-grain-futures-on-december-15-2026/"
   },
   {
-   "title": "Closing Grain and Livestock Futures: December 14, 2026",
-   "source": "Brownfield Ag News",
-   "url": "https://brownfieldagnews.com/news/closing-grain-and-livestock-futures-december-14-2026/"
+   "title": "Closing Markets for Tuesday, December 15",
+   "source": "CK News Today",
+   "url": "https://cknewstoday.ca/midwestern/agriculture/2026/12/15/closing-markets-for-tuesday-december-15"
   }
  ],
- "sources": "Futures: Tuesday Dec 15 settlements (1:19 pm CT) from the farms.com markets page (Barchart data), March 2027 contracts; each matches Monday's close plus the change. Canola now shows the March contract because no January quote was found for Tuesday. Cash bids: no newer USDA AMS Minneapolis report could be reached, so the Dec 10 bids are kept. Exchange rate: Bank of Canada daily rate, Dec 14 (latest posted). Report dates: USDA weekly schedule."
+ "sources": "Futures: March 2027 corn and Chicago wheat are 6 a.m. CT Wednesday Dec 16 overnight levels, computed from Tuesday's settlements (443.75 and 562.75, confirmed via IndexBox/USDA) plus the overnight changes in Pro Farmer's First Thing Today. Spring wheat, soybeans and canola show Tuesday Dec 15 settlements and changes (MGEX March 621.75 confirmed), because no Wednesday overnight quote was found for them. Cash bids: no current USDA AMS Minneapolis report could be reached (only an October copy), so the Dec 10 bids are kept. Exchange rate: Bank of Canada daily rate, Dec 15. Report dates: USDA weekly schedule."
 }
