@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-16T14:50:00-05:00",
- "note": "midday",
+ "updated": "2026-12-17T08:45:00-05:00",
+ "note": "Wed close",
  "futures": [
   {
    "name": "Spring wheat",
    "short": "Spr wheat",
    "month": "Mar",
    "exch": "MGEX",
-   "last": 6.2175,
-   "chg": 0.075
+   "last": 6.165,
+   "chg": -0.0525
   },
   {
    "name": "Soybeans",
@@ -23,16 +23,16 @@
    "short": "Corn",
    "month": "Mar",
    "exch": "CBOT",
-   "last": 4.3975,
-   "chg": -0.04
+   "last": 4.3775,
+   "chg": -0.06
   },
   {
    "name": "Chicago wheat",
    "short": "Chi wheat",
    "month": "Mar",
    "exch": "CBOT",
-   "last": 5.5425,
-   "chg": -0.085
+   "last": 5.4625,
+   "chg": -0.165
   },
   {
    "name": "Canola (C$/tonne)",
@@ -84,33 +84,33 @@
    "when": "Mon Dec 21 \u00b7 10 am CT"
   }
  ],
- "outlook": "Grains were mixed Wednesday, Dec 16. March corn set a fresh contract low overnight, though USDA announced a private sale of 500,000 tonnes of corn to Mexico. March Chicago wheat was down 8\u00bd cents at $5.54\u00bc by mid-morning, staying near its 10-month low on ample world supplies, while soybeans firmed after Tuesday's 13\u00bd-cent drop. Trade news was in focus: U.S. Trade Representative Greer signaled the U.S.-China trade truce, which expires early next month, is likely to be extended, and Sen. Hoeven said lawmakers are eyeing $20\u201325 billion in farm and disaster aid. Crude oil rose more than 2% on tanker attacks near the Strait of Hormuz and a surprise U.S. inventory draw.",
+ "outlook": "Grains closed lower Wednesday, Dec 16, as the U.S. dollar index climbed to 106.6, its highest since March 2025. March corn fell 6 cents to $4.37\u00be and March Chicago wheat lost 16\u00bd cents to $5.46\u00bc, both new contract lows, while March spring wheat slipped 5\u00bc cents to $6.16\u00bd; January soybeans edged up 1\u00bd cents to $12.42. USDA's flash sale of 500,000 tonnes of corn to Mexico and record weekly ethanol output (1.205 million barrels a day) did not change the weak tone, and there was no trade progress from the Trump\u2013Xi meetings. Early Thursday, corn was up 2\u20133 cents, soybeans up 5\u20136 cents and wheat up 3\u20134 cents, with crude oil back above $80 ahead of the 7:30 am CT weekly export sales report.",
  "news": [
   {
-   "title": "Ahead of the Open: Corn hits fresh contract low",
+   "title": "After the Bell: Firm U.S. dollar weighs on grains complex",
    "source": "Pro Farmer",
-   "url": "https://www.profarmer.com/news/ahead-open/ahead-open-corn-hits-fresh-contract-low"
+   "url": "https://www.profarmer.com/news/after-bell/after-bell-firm-u-s-dollar-weighs-grains-complex"
   },
   {
-   "title": "BC-Wheat Futures (Dec 16 morning quotes)",
-   "source": "AP via Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/commodities/articles/bc-wheat-futures-150318185.html"
+   "title": "Dollar Hits Highest Since March 2025, Sinks Wheat, Corn to Contract Lows",
+   "source": "News USA Today",
+   "url": "https://news-usa.today/dollar-hits-highest-since-march-2025-sinks-wheat-corn-to-contract-lows/"
   },
   {
-   "title": "Closing Grain and Livestock Futures: December 15, 2026",
-   "source": "Brownfield Ag News",
-   "url": "https://brownfieldagnews.com/news/closing-grain-and-livestock-futures-december-15-2026/"
+   "title": "AgMarket Early Morning Market Analysis 12/17/26",
+   "source": "AgMarket",
+   "url": "https://www.agmarket.net/agmarket-early-morning-market-analysis-12-17-26/"
   },
   {
-   "title": "Wheat drifts back towards 10-month low amid plentiful supply",
-   "source": "Reuters via Business Recorder",
-   "url": "https://www.brecorder.com/news/40453900/wheat-drifts-back-towards-10-month-low-amid-plentiful-supply"
+   "title": "Wheat Fund Hits 12-Month Low as Dollar Rises | Grains, Dec 16",
+   "source": "The Rio Times",
+   "url": "https://www.riotimesonline.com/grains-soy-corn-latam-wednesday-december-16-2026/"
   },
   {
-   "title": "Opening grain prices Wednesday, December 16",
-   "source": "620 CKRM",
-   "url": "https://620ckrm.com/2026/12/16/opening-grain-prices-wednesday-december-16"
+   "title": "Daily Market Wire 16 December 2026",
+   "source": "Grain Central",
+   "url": "https://www.graincentral.com/markets/daily-market-wire-16-december-2026/"
   }
  ],
- "sources": "Futures: March Chicago wheat is the 10 a.m. Wednesday Dec 16 quote from AP/Yahoo Finance. March corn is the 6 a.m. CT overnight level from this morning's update (no later quote found). Spring wheat, soybeans and canola show Tuesday Dec 15 settlements (Brownfield confirmed Tuesday's corn, soybean and wheat closes), because no Wednesday quotes could be reached. Cash bids: the USDA AMS Minneapolis report could not be reached, so the Dec 10 bids are kept. Exchange rate: Bank of Canada daily rate, Dec 15 (Dec 16 not yet published). Report dates: USDA weekly schedule."
+ "sources": "Futures: March corn, Chicago wheat and spring wheat are Wednesday Dec 16 settlements from Pro Farmer's After the Bell (corn and Chicago wheat confirmed by News USA Today). March soybeans and March canola show the Tuesday Dec 15 settlements because no Wednesday March quote could be found (January soybeans closed up 1\u00bd cents Wednesday). Early-Thursday direction: AgMarket. Cash bids: the USDA AMS Minneapolis report could not be reached, so the Dec 10 bids are kept. Exchange rate: Bank of Canada daily rate, Dec 15 (latest published found). Report dates: USDA weekly schedule."
 }
