@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T08:45:00-05:00",
+ "updated": "2026-12-17T14:55:00-05:00",
  "note": "Wed close",
  "futures": [
   {
@@ -76,41 +76,41 @@
  },
  "reports": [
   {
-   "name": "USDA Weekly Export Sales",
-   "when": "Thu Dec 17 \u00b7 7:30 am CT"
+   "name": "USDA Weekly Export Sales (delayed \u2014 USDA reporting system down)",
+   "when": "Was due Thu Dec 17 \u00b7 7:30 am CT; new time not announced"
   },
   {
    "name": "USDA Grain Export Inspections",
    "when": "Mon Dec 21 \u00b7 10 am CT"
   }
  ],
- "outlook": "Grains closed lower Wednesday, Dec 16, as the U.S. dollar index climbed to 106.6, its highest since March 2025. March corn fell 6 cents to $4.37\u00be and March Chicago wheat lost 16\u00bd cents to $5.46\u00bc, both new contract lows, while March spring wheat slipped 5\u00bc cents to $6.16\u00bd; January soybeans edged up 1\u00bd cents to $12.42. USDA's flash sale of 500,000 tonnes of corn to Mexico and record weekly ethanol output (1.205 million barrels a day) did not change the weak tone, and there was no trade progress from the Trump\u2013Xi meetings. Early Thursday, corn was up 2\u20133 cents, soybeans up 5\u20136 cents and wheat up 3\u20134 cents, with crude oil back above $80 ahead of the 7:30 am CT weekly export sales report.",
+ "outlook": "Grains bounced Thursday, Dec 17, after corn and Chicago wheat set contract lows Wednesday. In early trade January soybeans were up 6 cents at $12.48, March corn up 1\u00bc cents at $4.39 and March Chicago wheat up 1\u00bd cents at $5.47\u00bd, with soybean oil up more than 2%. China affirmed it will extend its trade truce with the U.S. (due to expire Jan. 10), though no new soybean purchases were confirmed; the dollar index eased to about 106.3 and crude oil rose above $80. USDA's weekly export sales report was delayed because its reporting system was down, and the House rejected a bill to end ethanol volume requirements, 117\u2013301. Futures prices shown are Wednesday settlements because Thursday's closing prices could not be confirmed from a free source.",
  "news": [
+  {
+   "title": "Soybeans Lead Grain Market Rebound as Soyoil Surges",
+   "source": "Ag Bull Trading",
+   "url": "https://www.agbull.com/soybeans-lead-grain-market-rebound-as-soyoil-surges/"
+  },
+  {
+   "title": "First Thing Today | China affirms trade truce extension",
+   "source": "Pro Farmer",
+   "url": "https://www.profarmer.com/news/first-thing-today/first-thing-today-grains-get-breathing-room-dollar-rally-pauses"
+  },
+  {
+   "title": "Ahead of the Open | Soybeans extend bounce",
+   "source": "Pro Farmer",
+   "url": "https://www.profarmer.com/news/ahead-open/ahead-open-soybeans-extend-bounce"
+  },
   {
    "title": "After the Bell: Firm U.S. dollar weighs on grains complex",
    "source": "Pro Farmer",
    "url": "https://www.profarmer.com/news/after-bell/after-bell-firm-u-s-dollar-weighs-grains-complex"
   },
   {
-   "title": "Dollar Hits Highest Since March 2025, Sinks Wheat, Corn to Contract Lows",
-   "source": "News USA Today",
-   "url": "https://news-usa.today/dollar-hits-highest-since-march-2025-sinks-wheat-corn-to-contract-lows/"
-  },
-  {
-   "title": "AgMarket Early Morning Market Analysis 12/17/26",
-   "source": "AgMarket",
-   "url": "https://www.agmarket.net/agmarket-early-morning-market-analysis-12-17-26/"
-  },
-  {
-   "title": "Wheat Fund Hits 12-Month Low as Dollar Rises | Grains, Dec 16",
-   "source": "The Rio Times",
-   "url": "https://www.riotimesonline.com/grains-soy-corn-latam-wednesday-december-16-2026/"
-  },
-  {
-   "title": "Daily Market Wire 16 December 2026",
+   "title": "Daily Market Wire 17 December 2026",
    "source": "Grain Central",
-   "url": "https://www.graincentral.com/markets/daily-market-wire-16-december-2026/"
+   "url": "https://www.graincentral.com/markets/daily-market-wire-17-december-2026/"
   }
  ],
- "sources": "Futures: March corn, Chicago wheat and spring wheat are Wednesday Dec 16 settlements from Pro Farmer's After the Bell (corn and Chicago wheat confirmed by News USA Today). March soybeans and March canola show the Tuesday Dec 15 settlements because no Wednesday March quote could be found (January soybeans closed up 1\u00bd cents Wednesday). Early-Thursday direction: AgMarket. Cash bids: the USDA AMS Minneapolis report could not be reached, so the Dec 10 bids are kept. Exchange rate: Bank of Canada daily rate, Dec 15 (latest published found). Report dates: USDA weekly schedule."
+ "sources": "Futures: Thursday Dec 17 closing prices could not be confirmed (Brownfield, AP, Price Futures Group and TFM pages were unreachable), so the previous values are kept: March corn, Chicago wheat and spring wheat are Wednesday Dec 16 settlements (Pro Farmer After the Bell); March soybeans and March canola are Tuesday Dec 15 settlements. Thursday early-trade quotes in the summary: Ag Bull Trading (8:21 am CT). News: Pro Farmer First Thing Today and Ahead of the Open. Cash bids: the USDA AMS Minneapolis report could not be reached, so the Dec 10 bids are kept. Exchange rate: Bank of Canada daily rate, Dec 15 (latest published). Report dates: USDA weekly schedule; export sales delay per Pro Farmer."
 }
