@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#2f4f2f">
+<title>Farm AI · Chaplinski Farms</title>
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:#f6f4ec;color:#1f2a1d;font:16px -apple-system,system-ui,sans-serif}
+.top{position:sticky;top:0;z-index:5;background:#2f4f2f;color:#fff;padding:calc(env(safe-area-inset-top) + 10px) 12px 10px;display:flex;align-items:center;gap:10px}
+.top button{background:rgba(255,255,255,.15);color:#fff;border:0;border-radius:10px;padding:8px 12px;font:600 15px inherit;font-family:inherit}
+.top b{font-size:17px}.top small{display:block;font-size:12px;opacity:.85;font-weight:600}
+#chat{padding:12px 12px 8px}
+.me{margin:8px 0 8px auto;max-width:85%;background:#2f4f2f;color:#fff;border-radius:16px 16px 4px 16px;padding:10px 12px;width:fit-content}
+.ai{margin:8px 0;max-width:94%;background:#fff;border:1px solid #ddd;border-radius:16px 16px 16px 4px;padding:10px 12px;line-height:1.4}
+.ai.err{border-color:#e8b000;background:#fff8e1}
+.ai .who{font-size:12px;font-weight:800;color:#4a7c2a;margin-bottom:4px;letter-spacing:.02em}
+.dots:after{content:"…";animation:d 1.2s steps(4) infinite}@keyframes d{0%{content:""}25%{content:"."}50%{content:".."}75%{content:"..."}}
+.bar{position:sticky;bottom:0;background:#f6f4ec;padding:8px 12px calc(env(safe-area-inset-bottom) + 10px);border-top:1px solid #ddd}
+.row{display:flex;gap:8px;align-items:flex-end}
+textarea{flex:1;font:16px inherit;font-family:inherit;border:1px solid #bbb;border-radius:14px;padding:10px 12px;resize:none;min-height:44px;max-height:120px;background:#fff;color:#222}
+.send{background:#2f4f2f;color:#fff;border:0;border-radius:50%;width:46px;height:46px;font-size:18px;flex:none}
+.send:disabled{opacity:.4}
+.note{font-size:12px;color:#666;margin-top:6px}
+.new{background:none;border:0;color:#2f4f2f;font:600 13px inherit;font-family:inherit;text-decoration:underline;padding:0;margin-left:6px}
+</style></head>
+<body>
+<div class="top"><button type="button" id="back">‹ App</button><div><b id="who">🤖 Farm AI</b><small id="role">Light chat for iPhone</small></div></div>
+<div id="chat"></div>
+<div class="bar"><div class="row"><textarea id="q" rows="1" placeholder="Ask…"></textarea><button type="button" class="send" id="go" aria-label="Send">➤</button></div>
+<div class="note">⚠️ AI can be wrong — check rates and big decisions with your agronomist. Not advice. <button type="button" class="new" id="clr">New chat</button><br>Created by Jason Chaplinski</div></div>
+<script>
+(function(){
+  var NL = String.fromCharCode(10);
+  var P = null; try{ P = JSON.parse(localStorage.getItem("rmFaLite") || "null"); }catch(e){}
+  var chatEl = document.getElementById("chat"), qEl = document.getElementById("q"), goEl = document.getElementById("go");
+  var busy = false, t0 = 0, tick = null;
+  function esc(s){ return String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); }
+  function fmt(t){ return esc(t).split(NL).map(function(l){ var x = l.replace(/^ *#+ */, ""); if(/^ *[-*] /.test(x)) x = "• " + x.replace(/^ *[-*] /, ""); return x.split("**").map(function(s, i){ return i % 2 ? "<b>" + s + "</b>" : s; }).join(""); }).join("<br>"); }
+  function crumb(st){ try{ var o = {}; try{ o = JSON.parse(localStorage.getItem("rmFaCrumb") || "{}") || {}; }catch(e){} if(st === "send") o = {s: []}; if(!o.s) o.s = []; o.s.push(st); o.at = Date.now(); localStorage.setItem("rmFaCrumb", JSON.stringify(o)); }catch(e){} }
+  function back(){ if(busy){ crumb("left early"); crumb("ok"); } location.href = "./"; }
+  document.getElementById("back").addEventListener("click", back);
+  if(!P || !P.url || !P.key){
+    chatEl.innerHTML = '<div class="ai err">Open Farm AI from the app first (☰ → 🤖 Farm AI), then pick a helper and ask.</div>';
+    goEl.disabled = true; return;
+  }
+  document.getElementById("who").textContent = P.title || "🤖 Farm AI";
+  document.getElementById("role").textContent = (P.role || "Farm AI") + " · light chat";
+  qEl.placeholder = P.ask || "Ask…";
+  function load(){ var l = []; try{ l = JSON.parse(localStorage.getItem(P.key) || "[]"); }catch(e){} return Array.isArray(l) ? l : []; }
+  function save(ch){ try{ localStorage.setItem(P.key, JSON.stringify(ch.slice(-30))); }catch(e){} }
+  var chat = load();
+  function render(){
+    var h = "";
+    if(!chat.length) h += '<div class="ai"><div class="who">' + esc((P.title || "FARM AI").toUpperCase()) + '</div>What can I help with?</div>';
+    chat.forEach(function(x){
+      if(x.note) return;
+      if(x.r === "u") h += '<div class="me">' + (x.ph ? "📷 " : "") + esc(x.t) + '</div>';
+      else h += '<div class="ai' + (x.err ? ' err' : '') + '"><div class="who">' + esc((P.title || "FARM AI").toUpperCase()) + '</div>' + fmt(x.t) + '</div>';
+    });
+    if(busy) h += '<div class="ai"><div class="who">' + esc((P.title || "FARM AI").toUpperCase()) + '</div><span class="dots">Writing</span> <span id="sec">' + Math.round((Date.now() - t0) / 1000) + 's</span></div>';
+    chatEl.innerHTML = h; goEl.disabled = busy;
+    setTimeout(function(){ window.scrollTo(0, document.body.scrollHeight); }, 30);
+  }
+  function send(q, img){
+    q = String(q || "").trim(); if(!q || busy) return;
+    crumb("send"); crumb("light page");
+    var hist = chat.filter(function(x){ return !x.err && !x.note; }).slice(-6).map(function(x){ return {r: x.r, t: String(x.t).slice(0, 1500)}; });
+    chat.push({r: "u", t: q, ph: img ? 1 : 0, at: Date.now()}); save(chat);
+    busy = true; t0 = Date.now(); render();
+    tick = setInterval(function(){ var e = document.getElementById("sec"); if(e) e.textContent = Math.round((Date.now() - t0) / 1000) + "s"; }, 1000);
+    var body = {q: q, sys: P.sys, hist: hist, long: true, meta: P.meta || {}};
+    if(img) body.img = {m: "image/jpeg", d: img};
+    var tries = 0;
+    function done(t, err){ clearInterval(tick); busy = false; crumb("got " + String(t || "").length + (err ? " err" : "")); chat.push({r: "a", t: t, err: !!err, at: Date.now()}); save(chat); render(); crumb("ok"); }
+    function go(){
+      crumb("asking");
+      var to = new Promise(function(res, rej){ setTimeout(function(){ rej(new Error("timeout")); }, 90000); });
+      Promise.race([fetch(P.url, {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify(body)}).then(function(r){ return r.json().then(function(j){ return {ok: r.ok, j: j}; }); }), to]).then(function(x){
+        if(x.ok && x.j && x.j.a){ done(String(x.j.a).trim()); return; }
+        var em = String((x.j && x.j.err) || ""), lim = !!(x.j && x.j.limit) || /quota|rate limit|exhausted|resource_exhausted/i.test(em), bz = !lim && /high demand|overload|unavailable|try again later|internal|deadline|503|500/i.test(em);
+        if(bz && tries < 3){ tries++; setTimeout(go, 2500 + tries * 2500); return; }
+        done(lim ? "The free AI limit is used up for now — it resets overnight. Try again later or tomorrow." : bz ? "Google’s free AI is overloaded right now. Give it a minute and ask again." : "Couldn’t get an answer" + (em ? " (" + em.slice(0, 140) + ")" : "") + ". Try again in a minute.", true);
+      }).catch(function(){ if(tries < 1){ tries++; setTimeout(go, 2500); return; } done("Couldn’t reach the AI — check your signal and try again.", true); });
+    }
+    go();
+  }
+  goEl.addEventListener("click", function(){ var q = qEl.value; qEl.value = ""; qEl.style.height = ""; try{ qEl.blur(); }catch(e){} setTimeout(function(){ send(q); }, 250); });
+  qEl.addEventListener("input", function(){ qEl.style.height = "auto"; qEl.style.height = Math.min(120, qEl.scrollHeight) + "px"; });
+  document.getElementById("clr").addEventListener("click", function(){ if(busy) return; chat = []; save(chat); render(); });
+  render();
+  if(P.pending){ var pq = P.pending, pi = P.img || null; P.pending = ""; P.img = null; try{ localStorage.setItem("rmFaLite", JSON.stringify(P)); }catch(e){} send(pq, pi); }
+})();
+</script>
+</body></html>
