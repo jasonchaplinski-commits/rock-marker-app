@@ -1,116 +1,33 @@
 {
- "updated": "2026-12-17T14:55:00-05:00",
- "note": "Wed close",
+ "updated": "2026-12-18T07:50:00-05:00",
+ "note": "Thu close + overnight",
  "futures": [
-  {
-   "name": "Spring wheat",
-   "short": "Spr wheat",
-   "month": "Mar",
-   "exch": "MGEX",
-   "last": 6.165,
-   "chg": -0.0525
-  },
-  {
-   "name": "Soybeans",
-   "short": "Soybeans",
-   "month": "Mar",
-   "exch": "CBOT",
-   "last": 12.355,
-   "chg": -0.15
-  },
-  {
-   "name": "Corn",
-   "short": "Corn",
-   "month": "Mar",
-   "exch": "CBOT",
-   "last": 4.3775,
-   "chg": -0.06
-  },
-  {
-   "name": "Chicago wheat",
-   "short": "Chi wheat",
-   "month": "Mar",
-   "exch": "CBOT",
-   "last": 5.4625,
-   "chg": -0.165
-  },
-  {
-   "name": "Canola (C$/tonne)",
-   "short": "Canola",
-   "month": "Mar",
-   "exch": "ICE",
-   "last": 744.6,
-   "chg": -13.0
-  }
+  {"name": "Spring wheat", "short": "Spr wheat", "month": "Mar", "exch": "MGEX", "last": 6.135, "chg": -0.03},
+  {"name": "Soybeans", "short": "Soybeans", "month": "Mar", "exch": "CBOT", "last": 12.5725, "chg": 0.225},
+  {"name": "Corn", "short": "Corn", "month": "Mar", "exch": "CBOT", "last": 4.415, "chg": 0.0375},
+  {"name": "Chicago wheat", "short": "Chi wheat", "month": "Mar", "exch": "CBOT", "last": 5.525, "chg": 0.0625},
+  {"name": "Canola (C$/tonne)", "short": "Canola", "month": "Mar", "exch": "ICE", "last": 744.6, "chg": -13.0}
  ],
  "cash": [
-  {
-   "crop": "Spring wheat 13%",
-   "where": "Minneapolis terminal \u00b7 Dec 10",
-   "price": 6.3075,
-   "basis": 0.0
-  },
-  {
-   "crop": "Soybeans",
-   "where": "Minneapolis terminal \u00b7 Dec 10",
-   "price": 12.17,
-   "basis": -0.55
-  },
-  {
-   "crop": "Corn",
-   "where": "Minneapolis terminal \u00b7 Dec 10 (Apr delivery)",
-   "price": 4.2,
-   "basis": -0.365
-  }
+  {"crop": "Spring wheat 13%", "where": "Minneapolis terminal · Dec 17", "price": 6.135, "basis": 0.0},
+  {"crop": "Soybeans", "where": "Minneapolis terminal · Dec 17", "price": 12.045, "basis": -0.55},
+  {"crop": "Corn", "where": "Minneapolis terminal · Dec 17 (Apr delivery)", "price": 4.17, "basis": -0.335}
  ],
- "cropPrice": {
-  "Wheat": 6.3075,
-  "Soybeans": 12.17,
-  "Corn": 4.2
- },
- "cropPriceNote": "Minneapolis terminal bids \u2014 your local elevator will be lower",
- "fx": {
-  "cadPerUsd": 1.4412,
-  "date": "2026-12-15",
-  "source": "Bank of Canada"
- },
+ "cropPrice": {"Wheat": 6.135, "Soybeans": 12.045, "Corn": 4.17},
+ "cropPriceNote": "Minneapolis terminal bids — your local elevator will be lower",
+ "fx": {"cadPerUsd": 1.4449, "date": "2026-12-17", "source": "Bank of Canada"},
  "reports": [
-  {
-   "name": "USDA Weekly Export Sales (delayed \u2014 USDA reporting system down)",
-   "when": "Was due Thu Dec 17 \u00b7 7:30 am CT; new time not announced"
-  },
-  {
-   "name": "USDA Grain Export Inspections",
-   "when": "Mon Dec 21 \u00b7 10 am CT"
-  }
+  {"name": "USDA Cattle on Feed", "when": "Fri Dec 18 · 2 pm CT"},
+  {"name": "USDA Grain Export Inspections", "when": "Mon Dec 21 · 10 am CT"},
+  {"name": "USDA Weekly Export Sales", "when": "Thu Dec 24 · 7:30 am CT (holiday week — time may shift)"},
+  {"name": "USDA Grain Export Inspections", "when": "Mon Dec 28 · 10 am CT"}
  ],
- "outlook": "Grains bounced Thursday, Dec 17, after corn and Chicago wheat set contract lows Wednesday. In early trade January soybeans were up 6 cents at $12.48, March corn up 1\u00bc cents at $4.39 and March Chicago wheat up 1\u00bd cents at $5.47\u00bd, with soybean oil up more than 2%. China affirmed it will extend its trade truce with the U.S. (due to expire Jan. 10), though no new soybean purchases were confirmed; the dollar index eased to about 106.3 and crude oil rose above $80. USDA's weekly export sales report was delayed because its reporting system was down, and the House rejected a bill to end ethanol volume requirements, 117\u2013301. Futures prices shown are Wednesday settlements because Thursday's closing prices could not be confirmed from a free source.",
+ "outlook": "Grains rallied Thursday, Dec 17, as the U.S. dollar pulled back from a 21-month high. March soybeans closed up 22½ cents at $12.57¼, snapping a four-day losing streak, with soybean oil up more than 3% and crude oil higher; March corn gained 3¾ cents to $4.41½ and March Chicago wheat 6¼ cents to $5.52½, while March Minneapolis spring wheat slipped 3 cents to $6.13½. USDA's delayed weekly export sales report came out Thursday, showing 1.02 million tonnes of new corn sales, within expectations. Early Friday January soybeans were up about 8 cents and corn up a penny, and the Senate is scheduled to hold a final vote on the five-year farm bill at 9 a.m. CT.",
  "news": [
-  {
-   "title": "Soybeans Lead Grain Market Rebound as Soyoil Surges",
-   "source": "Ag Bull Trading",
-   "url": "https://www.agbull.com/soybeans-lead-grain-market-rebound-as-soyoil-surges/"
-  },
-  {
-   "title": "First Thing Today | China affirms trade truce extension",
-   "source": "Pro Farmer",
-   "url": "https://www.profarmer.com/news/first-thing-today/first-thing-today-grains-get-breathing-room-dollar-rally-pauses"
-  },
-  {
-   "title": "Ahead of the Open | Soybeans extend bounce",
-   "source": "Pro Farmer",
-   "url": "https://www.profarmer.com/news/ahead-open/ahead-open-soybeans-extend-bounce"
-  },
-  {
-   "title": "After the Bell: Firm U.S. dollar weighs on grains complex",
-   "source": "Pro Farmer",
-   "url": "https://www.profarmer.com/news/after-bell/after-bell-firm-u-s-dollar-weighs-grains-complex"
-  },
-  {
-   "title": "Daily Market Wire 17 December 2026",
-   "source": "Grain Central",
-   "url": "https://www.graincentral.com/markets/daily-market-wire-17-december-2026/"
-  }
+  {"title": "TFM Daily Market Summary 12-17-2026", "source": "Total Farm Marketing", "url": "https://www.totalfarmmarketing.com/tfm-daily-market-summary-12-17-2026/"},
+  {"title": "Closing Grain and Livestock Futures: December 17, 2026", "source": "Brownfield Ag News", "url": "https://brownfieldagnews.com/news/closing-grain-and-livestock-futures-december-17-2026/"},
+  {"title": "First Thing Today | Farm bill poised for final passage", "source": "Pro Farmer", "url": "https://www.profarmer.com/news/first-thing-today/first-thing-today-farm-bill-poised-final-passage"},
+  {"title": "Ahead of the Open | Corn hits fresh contract low", "source": "Pro Farmer", "url": "https://www.profarmer.com/news/ahead-open/ahead-open-corn-hits-fresh-contract-low"}
  ],
- "sources": "Futures: Thursday Dec 17 closing prices could not be confirmed (Brownfield, AP, Price Futures Group and TFM pages were unreachable), so the previous values are kept: March corn, Chicago wheat and spring wheat are Wednesday Dec 16 settlements (Pro Farmer After the Bell); March soybeans and March canola are Tuesday Dec 15 settlements. Thursday early-trade quotes in the summary: Ag Bull Trading (8:21 am CT). News: Pro Farmer First Thing Today and Ahead of the Open. Cash bids: the USDA AMS Minneapolis report could not be reached, so the Dec 10 bids are kept. Exchange rate: Bank of Canada daily rate, Dec 15 (latest published). Report dates: USDA weekly schedule; export sales delay per Pro Farmer."
+ "sources": "Futures: Thursday Dec 17 settlements from the USDA AMS Minneapolis Daily Grain Report (Dec 17 final), cross-checked with Total Farm Marketing and Brownfield; changes vs. Wednesday settlements. Canola: Thursday's close could not be confirmed from a free source, so the previous (Dec 15) value is kept. Cash bids: USDA AMS Minneapolis Daily Grain Report, Dec 17 (soybeans = middle of current-delivery range, Jan basis; corn = middle of April range, May basis). Overnight moves: Pro Farmer First Thing Today, 6 a.m. ET Dec 18. Exchange rate: Bank of Canada daily rate, Dec 17. Reports: USDA weekly schedule and Pro Farmer."
 }
