@@ -38,7 +38,7 @@ textarea{flex:1;font:16px inherit;font-family:inherit;border:1px solid #bbb;bord
   function esc(s){ return String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); }
   function fmt(t){ return esc(t).split(NL).map(function(l){ var x = l.replace(/^ *#+ */, ""); if(/^ *[-*] /.test(x)) x = "• " + x.replace(/^ *[-*] /, ""); return x.split("**").map(function(s, i){ return i % 2 ? "<b>" + s + "</b>" : s; }).join(""); }).join("<br>"); }
   function crumb(st){ try{ var o = {}; try{ o = JSON.parse(localStorage.getItem("rmFaCrumb") || "{}") || {}; }catch(e){} if(st === "send") o = {s: []}; if(!o.s) o.s = []; o.s.push(st); o.at = Date.now(); localStorage.setItem("rmFaCrumb", JSON.stringify(o)); }catch(e){} }
-  function back(){ if(busy){ crumb("left early"); crumb("ok"); } location.href = "./"; }
+  var INF = window.parent && window.parent !== window; function back(){ if(busy){ crumb("left early"); crumb("ok"); } if(INF){ try{ window.parent.rmFaLiteClose(); return; }catch(e){} } location.href = "./"; }
   document.getElementById("back").addEventListener("click", back);
   if(!P || !P.url || !P.key){
     chatEl.innerHTML = '<div class="ai err">Open Farm AI from the app first (☰ → 🤖 Farm AI), then pick a helper and ask.</div>';
@@ -89,6 +89,7 @@ textarea{flex:1;font:16px inherit;font-family:inherit;border:1px solid #bbb;bord
   qEl.addEventListener("input", function(){ qEl.style.height = "auto"; qEl.style.height = Math.min(120, qEl.scrollHeight) + "px"; });
   document.getElementById("clr").addEventListener("click", function(){ if(busy) return; chat = []; save(chat); render(); });
   render();
+  if(INF){ document.getElementById("back").textContent = "‹ Back"; if(P.draft) qEl.value = P.draft; if(!P.pending){ setTimeout(function(){ try{ qEl.focus(); }catch(e){} }, 60); } }
   if(P.pending){ var pq = P.pending, pi = P.img || null; P.pending = ""; P.img = null; try{ localStorage.setItem("rmFaLite", JSON.stringify(P)); }catch(e){} send(pq, pi); }
 })();
 </script>
