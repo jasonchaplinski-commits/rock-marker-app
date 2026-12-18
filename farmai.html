@@ -18,7 +18,7 @@ html,body{margin:0;height:100%;background:#f6f4ec;color:#1f2a1d;font:16px -apple
 .dots:after{content:"…";animation:d 1.2s steps(4) infinite}@keyframes d{0%{content:""}25%{content:"."}50%{content:".."}75%{content:"..."}}
 .bar{position:sticky;bottom:0;background:#f6f4ec;padding:8px 12px calc(env(safe-area-inset-bottom) + 10px);border-top:1px solid #ddd}
 .row{display:flex;gap:8px;align-items:flex-end}
-textarea,#q{flex:1;font:16px inherit;font-family:inherit;border:1px solid #bbb;border-radius:14px;padding:10px 12px;resize:none;min-height:44px;max-height:120px;background:#fff;color:#222}
+textarea{flex:1;font:16px inherit;font-family:inherit;border:1px solid #bbb;border-radius:14px;padding:10px 12px;resize:none;min-height:44px;max-height:120px;background:#fff;color:#222}
 .send{background:#2f4f2f;color:#fff;border:0;border-radius:50%;width:46px;height:46px;font-size:18px;flex:none}
 .send:disabled{opacity:.4}
 .note{font-size:12px;color:#666;margin-top:6px}
@@ -33,8 +33,6 @@ textarea,#q{flex:1;font:16px inherit;font-family:inherit;border:1px solid #bbb;b
 (function(){
   var NL = String.fromCharCode(10);
   var P = null; try{ P = JSON.parse(localStorage.getItem("rmFaLite") || "null"); }catch(e){}
-  var IOS = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
-  if(!IOS){ var ta0 = document.getElementById("q"), in0 = document.createElement("input"); in0.type = "text"; in0.id = "q"; in0.setAttribute("enterkeyhint", "send"); in0.setAttribute("autocomplete", "off"); in0.placeholder = ta0.placeholder; ta0.parentNode.replaceChild(in0, ta0); }
   var chatEl = document.getElementById("chat"), qEl = document.getElementById("q"), goEl = document.getElementById("go");
   var busy = false, t0 = 0, tick = null;
   function esc(s){ return String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); }
@@ -87,9 +85,8 @@ textarea,#q{flex:1;font:16px inherit;font-family:inherit;border:1px solid #bbb;b
     }
     go();
   }
-  goEl.addEventListener("click", function(){ var q = qEl.value; qEl.value = ""; if(qEl.tagName === "TEXTAREA") qEl.style.height = ""; try{ qEl.blur(); }catch(e){} setTimeout(function(){ send(q); }, 250); });
-  qEl.addEventListener("input", function(){ if(qEl.tagName !== "TEXTAREA") return; if(qEl.scrollHeight > qEl.clientHeight + 2 || qEl.value.length < 2){ qEl.style.height = "auto"; qEl.style.height = Math.min(120, qEl.scrollHeight) + "px"; } });
-  qEl.addEventListener("keydown", function(ev){ if(ev.key === "Enter" && qEl.tagName !== "TEXTAREA"){ ev.preventDefault(); goEl.click(); } });
+  goEl.addEventListener("click", function(){ var q = qEl.value; qEl.value = ""; qEl.style.height = ""; try{ qEl.blur(); }catch(e){} setTimeout(function(){ send(q); }, 250); });
+  qEl.addEventListener("input", function(){ qEl.style.height = "auto"; qEl.style.height = Math.min(120, qEl.scrollHeight) + "px"; });
   document.getElementById("clr").addEventListener("click", function(){ if(busy) return; chat = []; save(chat); render(); });
   render();
   if(INF){ document.getElementById("back").textContent = "‹ Back"; if(P.draft) qEl.value = P.draft; if(!P.pending){ setTimeout(function(){ try{ qEl.focus(); }catch(e){} }, 60); } }
