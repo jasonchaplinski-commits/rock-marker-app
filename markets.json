@@ -1,22 +1,22 @@
 {
- "updated": "2026-12-21T07:00:00-05:00",
- "note": "overnight trade",
+ "updated": "2026-12-21T14:50:00-05:00",
+ "note": "closing prices",
  "futures": [
   {
    "name": "Spring wheat",
    "short": "Spr wheat",
    "month": "Mar",
    "exch": "MGEX",
-   "last": 6.1575,
-   "chg": 0.0225
+   "last": 6.2625,
+   "chg": 0.105
   },
   {
    "name": "Soybeans",
    "short": "Soybeans",
    "month": "Jan",
    "exch": "CBOT",
-   "last": 12.95,
-   "chg": 0.2375
+   "last": 12.9525,
+   "chg": 0.24
   },
   {
    "name": "Corn",
@@ -31,8 +31,8 @@
    "short": "Chi wheat",
    "month": "Mar",
    "exch": "CBOT",
-   "last": 5.5725,
-   "chg": 0.0675
+   "last": 5.575,
+   "chg": 0.07
   },
   {
    "name": "Canola (C$/tonne)",
@@ -46,27 +46,27 @@
  "cash": [
   {
    "crop": "Spring wheat 13%",
-   "where": "Minneapolis terminal · Dec 17",
-   "price": 6.135,
+   "where": "Minneapolis terminal · Dec 18",
+   "price": 6.1575,
    "basis": 0.0
   },
   {
    "crop": "Soybeans",
-   "where": "Minneapolis terminal · Dec 17",
-   "price": 12.045,
+   "where": "Minneapolis terminal · Dec 18",
+   "price": 12.1625,
    "basis": -0.55
   },
   {
    "crop": "Corn",
-   "where": "Minneapolis terminal · Dec 17 (Apr delivery)",
-   "price": 4.17,
+   "where": "Minneapolis terminal · Dec 18 (Apr delivery)",
+   "price": 4.1775,
    "basis": -0.335
   }
  ],
  "cropPrice": {
-  "Wheat": 6.135,
-  "Soybeans": 12.045,
-  "Corn": 4.17
+  "Wheat": 6.1575,
+  "Soybeans": 12.1625,
+  "Corn": 4.1775
  },
  "cropPriceNote": "Minneapolis terminal bids — your local elevator will be lower",
  "fx": {
@@ -76,10 +76,6 @@
  },
  "reports": [
   {
-   "name": "USDA Grain Export Inspections",
-   "when": "Mon Dec 21 · 10 am CT"
-  },
-  {
    "name": "USDA Quarterly Hogs and Pigs",
    "when": "Wed Dec 23 · afternoon CT"
   },
@@ -88,7 +84,7 @@
    "when": "Thu Dec 24 · 7:30 am CT (holiday week — time may shift)"
   },
   {
-   "name": "Grain markets close early Thu Dec 24, closed Fri Dec 25 (Christmas)",
+   "name": "January grain options expire; grain markets close early (12:05 pm CT) Thu Dec 24, closed Fri Dec 25 (Christmas)",
    "when": "Thu Dec 24 – Fri Dec 25"
   },
   {
@@ -96,33 +92,33 @@
    "when": "Mon Dec 28 · 10 am CT"
   }
  ],
- "outlook": "Soybeans jumped to a two-month high in overnight trade Monday, Dec 21: as of 6 a.m. CT January soybeans were up 23¾ cents at about $12.95, with March meal up $8.70 and soybean oil up 50 points, on warm, dry forecasts for parts of Brazil, private scouts trimming Brazil's crop, and firm U.S. export demand including a confirmed 232,000-tonne soymeal sale to the Philippines. March corn was up 7½ cents near $4.49 and March Chicago wheat up 6¾ cents near $5.57, with wheat helped by short-covering but held back by hopes of easing Russia-Ukraine tensions; year-round E15 in the farm bill passed by the Senate is seen as supportive for corn. Overnight spring wheat and canola quotes weren't available, so those show Friday's and Thursday's closes. It is a holiday-shortened week: grain markets close early Thursday and are closed Friday for Christmas.",
+ "outlook": "Soybeans led grains higher on Monday, Dec 21: January soybeans closed up 24 cents at about $12.95, a nine-week high, on hot, dry forecasts for central and northern Brazil, too-wet spots elsewhere in South America, and technical buying. March corn rose 7½ cents to about $4.49 and March Chicago wheat 7 cents to about $5.58 on short covering and spillover from soybeans; March Minneapolis spring wheat gained 10½ cents to about $6.26, helped by a reported South Korean purchase of U.S./Canadian wheat. Funds remain heavily net short corn and wheat, which can add fuel to short-covering rallies. It is a holiday-shortened week: January options expire and grain markets close early Thursday, and are closed Friday for Christmas.",
  "news": [
+  {
+   "title": "After the Bell | Soybean futures lifted by South American weather concerns",
+   "source": "Pro Farmer",
+   "url": "https://www.profarmer.com/news/after-bell/after-bell-soybean-futures-lifted-south-american-weather-concerns"
+  },
+  {
+   "title": "Higher to Sharply Higher Across The Ags",
+   "source": "ADM Investor Services",
+   "url": "https://www.admisi.com/higher-to-sharply-higher-across-the-ags/"
+  },
   {
    "title": "First Thing Today | Brazil weather worries send soybeans to 2-month high",
    "source": "Pro Farmer",
    "url": "https://www.profarmer.com/news/first-thing-today/first-thing-today-brazil-weather-worries-send-soybeans-2-month-high"
   },
   {
+   "title": "AgMarket Early Morning Market Analysis 12/21/26",
+   "source": "AgMarket",
+   "url": "https://www.agmarket.net/agmarket-early-morning-market-analysis-12-21-26/"
+  },
+  {
    "title": "Soybeans hit 2-month high on Brazilian weather and demand for US cargoes",
    "source": "Business Recorder (Reuters)",
    "url": "https://www.brecorder.com/news/40454603/soybeans-hit-2-month-high-on-brazilian-weather-and-demand-for-us-cargoes"
-  },
-  {
-   "title": "After the Bell | Corn, wheat fail to follow soybeans higher",
-   "source": "Pro Farmer",
-   "url": "https://www.profarmer.com/news/after-bell/after-bell-corn-wheat-fail-follow-soybeans-higher"
-  },
-  {
-   "title": "Canadian dollar heads for weekly decline as interest-rate divergence weighs",
-   "source": "Kitco (Reuters)",
-   "url": "https://www.kitco.com/news/off-the-wire/2026-12-18/canadian-dollar-heads-weekly-decline-interest-rate-divergence-weighs"
-  },
-  {
-   "title": "Senate Passes Farm Bill 88–9, Sending Five-Year Measure to Trump",
-   "source": "Ag Bull Trading",
-   "url": "https://www.agbull.com/senate-passes-farm-bill-88-9-sending-five-year-measure-to-trump/"
   }
  ],
- "sources": "Futures: soybeans (January), corn and Chicago wheat (March) are Monday Dec 21 overnight changes as of 6 a.m. CT from Pro Farmer First Thing Today, applied to Friday Dec 18 settlements (USDA settlements via IndexBox) and cross-checked with Reuters early-session quotes. Spring wheat: Friday Dec 18 March close and change (no free overnight quote found). Canola: Thursday Dec 17 March close kept (Friday's close not found from a free source). Cash bids: kept from the USDA AMS Minneapolis Daily Grain Report, Dec 17 (newer report not available). Exchange rate: Bank of Canada daily rate, Dec 18. Reports: USDA/NASS release calendars; Export Sales time assumed from the usual schedule."
+ "sources": "Futures: Monday Dec 21 closing prices and changes from Pro Farmer After the Bell, checked against Friday Dec 18 settlements in the USDA AMS Minneapolis Daily Grain Report. Canola: Thursday Dec 17 March close kept (no newer close found from a free source). Cash bids: USDA AMS Minneapolis Daily Grain Report, Dec 18 final (middle of bid ranges; corn is April delivery). Exchange rate: Bank of Canada daily rate, Dec 18 (Dec 21 rate not yet posted). Reports: USDA/NASS calendars and AgMarket holiday schedule."
 }
