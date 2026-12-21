@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18T15:20:00-05:00",
- "note": "Fri close",
+ "updated": "2026-12-21T07:00:00-05:00",
+ "note": "overnight trade",
  "futures": [
   {
    "name": "Spring wheat",
@@ -15,24 +15,24 @@
    "short": "Soybeans",
    "month": "Jan",
    "exch": "CBOT",
-   "last": 12.7125,
-   "chg": 0.1175
+   "last": 12.95,
+   "chg": 0.2375
   },
   {
    "name": "Corn",
    "short": "Corn",
    "month": "Mar",
    "exch": "CBOT",
-   "last": 4.4125,
-   "chg": -0.0025
+   "last": 4.4875,
+   "chg": 0.075
   },
   {
    "name": "Chicago wheat",
    "short": "Chi wheat",
    "month": "Mar",
    "exch": "CBOT",
-   "last": 5.505,
-   "chg": -0.02
+   "last": 5.5725,
+   "chg": 0.0675
   },
   {
    "name": "Canola (C$/tonne)",
@@ -70,8 +70,8 @@
  },
  "cropPriceNote": "Minneapolis terminal bids — your local elevator will be lower",
  "fx": {
-  "cadPerUsd": 1.4449,
-  "date": "2026-12-17",
+  "cadPerUsd": 1.4426,
+  "date": "2026-12-18",
   "source": "Bank of Canada"
  },
  "reports": [
@@ -80,41 +80,49 @@
    "when": "Mon Dec 21 · 10 am CT"
   },
   {
+   "name": "USDA Quarterly Hogs and Pigs",
+   "when": "Wed Dec 23 · afternoon CT"
+  },
+  {
    "name": "USDA Weekly Export Sales",
    "when": "Thu Dec 24 · 7:30 am CT (holiday week — time may shift)"
+  },
+  {
+   "name": "Grain markets close early Thu Dec 24, closed Fri Dec 25 (Christmas)",
+   "when": "Thu Dec 24 – Fri Dec 25"
   },
   {
    "name": "USDA Grain Export Inspections",
    "when": "Mon Dec 28 · 10 am CT"
   }
  ],
- "outlook": "Soybeans extended their rally Friday, Dec 18: January soybeans closed up 11¾ cents at $12.71¼, helped by better export demand, solid domestic demand and wet weather in South American growing areas, with soybean meal up $5.50 and soybean oil up 51 points. March corn slipped ¼ cent to $4.41¼ and March Chicago wheat lost 2 cents to $5.50½, both still in downtrends, while March spring wheat gained 2¼ cents to $6.15¾ (down 8¾ cents for the week). The U.S. dollar firmed after Thursday's drop, and USDA announced flash sales of 110,000 tonnes of corn and 232,000 tonnes of soymeal. The Senate passed the five-year farm bill 88–9, sending it to the President; it includes year-round E15 sales.",
+ "outlook": "Soybeans jumped to a two-month high in overnight trade Monday, Dec 21: as of 6 a.m. CT January soybeans were up 23¾ cents at about $12.95, with March meal up $8.70 and soybean oil up 50 points, on warm, dry forecasts for parts of Brazil, private scouts trimming Brazil's crop, and firm U.S. export demand including a confirmed 232,000-tonne soymeal sale to the Philippines. March corn was up 7½ cents near $4.49 and March Chicago wheat up 6¾ cents near $5.57, with wheat helped by short-covering but held back by hopes of easing Russia-Ukraine tensions; year-round E15 in the farm bill passed by the Senate is seen as supportive for corn. Overnight spring wheat and canola quotes weren't available, so those show Friday's and Thursday's closes. It is a holiday-shortened week: grain markets close early Thursday and are closed Friday for Christmas.",
  "news": [
+  {
+   "title": "First Thing Today | Brazil weather worries send soybeans to 2-month high",
+   "source": "Pro Farmer",
+   "url": "https://www.profarmer.com/news/first-thing-today/first-thing-today-brazil-weather-worries-send-soybeans-2-month-high"
+  },
+  {
+   "title": "Soybeans hit 2-month high on Brazilian weather and demand for US cargoes",
+   "source": "Business Recorder (Reuters)",
+   "url": "https://www.brecorder.com/news/40454603/soybeans-hit-2-month-high-on-brazilian-weather-and-demand-for-us-cargoes"
+  },
   {
    "title": "After the Bell | Corn, wheat fail to follow soybeans higher",
    "source": "Pro Farmer",
    "url": "https://www.profarmer.com/news/after-bell/after-bell-corn-wheat-fail-follow-soybeans-higher"
   },
   {
+   "title": "Canadian dollar heads for weekly decline as interest-rate divergence weighs",
+   "source": "Kitco (Reuters)",
+   "url": "https://www.kitco.com/news/off-the-wire/2026-12-18/canadian-dollar-heads-weekly-decline-interest-rate-divergence-weighs"
+  },
+  {
    "title": "Senate Passes Farm Bill 88–9, Sending Five-Year Measure to Trump",
    "source": "Ag Bull Trading",
    "url": "https://www.agbull.com/senate-passes-farm-bill-88-9-sending-five-year-measure-to-trump/"
-  },
-  {
-   "title": "Ahead of the Open | Soybeans continue surge higher",
-   "source": "Pro Farmer",
-   "url": "https://www.profarmer.com/news/ahead-open/ahead-open-soybeans-continue-surge-higher"
-  },
-  {
-   "title": "Daily Market Wire 18 December 2026",
-   "source": "Grain Central",
-   "url": "https://www.graincentral.com/markets/daily-market-wire-18-december-2026/"
-  },
-  {
-   "title": "Closing Grain and Livestock Futures: December 17, 2026",
-   "source": "Brownfield Ag News",
-   "url": "https://brownfieldagnews.com/news/closing-grain-and-livestock-futures-december-17-2026/"
   }
  ],
- "sources": "Futures: Friday Dec 18 closes from Pro Farmer After the Bell, checked against Thursday Dec 17 settlements in the USDA AMS Minneapolis Daily Grain Report; changes vs. Thursday. Soybeans shown as January (nearby) because a free March soybean close wasn't available. Canola: Thursday Dec 17 March close from Grain Central's Dec 18 wire; Friday's close not yet available from a free source. Cash bids: USDA AMS Minneapolis Daily Grain Report, Dec 17 final (Dec 18 not yet posted). Exchange rate: Bank of Canada daily rate, Dec 17 (Dec 18 not yet published). Reports: USDA weekly schedule."
+ "sources": "Futures: soybeans (January), corn and Chicago wheat (March) are Monday Dec 21 overnight changes as of 6 a.m. CT from Pro Farmer First Thing Today, applied to Friday Dec 18 settlements (USDA settlements via IndexBox) and cross-checked with Reuters early-session quotes. Spring wheat: Friday Dec 18 March close and change (no free overnight quote found). Canola: Thursday Dec 17 March close kept (Friday's close not found from a free source). Cash bids: kept from the USDA AMS Minneapolis Daily Grain Report, Dec 17 (newer report not available). Exchange rate: Bank of Canada daily rate, Dec 18. Reports: USDA/NASS release calendars; Export Sales time assumed from the usual schedule."
 }
