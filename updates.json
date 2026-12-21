@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-07",
+  "checked": "2026-12-21",
   "items": [
     {
       "id": "mn-weight-2026",
@@ -31,17 +31,20 @@
       "icon": "🔴",
       "title": "Red diesel on the road",
       "tag": "NOT ALLOWED IN MN YET",
-      "sub": "Federal penalty pause through Dec 31 · Minnesota law unchanged",
+      "sub": "Federal penalty pause extended through Mar 31, 2027 · Minnesota law unchanged",
       "start": "2026-10-05",
-      "end": "2026-12-31",
+      "end": "2027-03-31",
       "color": "r",
       "bullets": [
-        "The federal government paused its penalties for red (dyed) diesel in road vehicles through the end of 2026 — reports say the federal tax may still be owed later.",
+        "The federal government paused its penalties for red (dyed) diesel in road vehicles. On Dec 17 the IRS extended that pause through March 31, 2027 (IR-2026-152). It's a pause on penalties and paperwork — reports say the federal tax may still be owed later.",
+        "This is federal only. The IRS says to check your state's own rules.",
         "Minnesota says its law has NOT changed: no red diesel in road trucks, and the state diesel tax (about 33¢/gal) still applies.",
         "Iowa paused its penalties — rules differ by state.",
         "We'll update this card if Minnesota changes."
       ],
       "links": [
+        {"t": "IRS: pause extended to Mar 31, 2027 (irs.gov)", "u": "https://www.irs.gov/newsroom/irs-extends-penalty-relief-for-dyed-diesel-fuel-reporting"},
+        {"t": "MN Revenue: dyed fuel rules", "u": "https://www.revenue.state.mn.us/legal-and-illegal-use-dyed-fuel"},
         {"t": "MN position (KTTC)", "u": "https://www.kttc.com/2026/10/07/minnesota-diesel-taxes-unchanged-despite-trumps-red-dye-fuel-order/"},
         {"t": "Federal order", "u": "https://www.whitehouse.gov/releases/2026/10/president-trump-takes-decisive-action-to-lower-diesel-costs-for-american-truckers-farmers/"}
       ]
