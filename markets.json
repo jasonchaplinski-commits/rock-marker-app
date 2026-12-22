@@ -1,46 +1,46 @@
 {
- "updated": "2026-12-21T14:50:00-05:00",
- "note": "closing prices",
+ "updated": "2026-12-22T08:48:00-05:00",
+ "note": "overnight trade",
  "futures": [
   {
    "name": "Spring wheat",
    "short": "Spr wheat",
    "month": "Mar",
    "exch": "MGEX",
-   "last": 6.2625,
-   "chg": 0.105
+   "last": 6.255,
+   "chg": -0.0075
   },
   {
    "name": "Soybeans",
    "short": "Soybeans",
    "month": "Jan",
    "exch": "CBOT",
-   "last": 12.9525,
-   "chg": 0.24
+   "last": 12.8775,
+   "chg": -0.075
   },
   {
    "name": "Corn",
    "short": "Corn",
    "month": "Mar",
    "exch": "CBOT",
-   "last": 4.4875,
-   "chg": 0.075
+   "last": 4.4575,
+   "chg": -0.03
   },
   {
    "name": "Chicago wheat",
    "short": "Chi wheat",
    "month": "Mar",
    "exch": "CBOT",
-   "last": 5.575,
-   "chg": 0.07
+   "last": 5.57,
+   "chg": -0.005
   },
   {
    "name": "Canola (C$/tonne)",
    "short": "Canola",
    "month": "Mar",
    "exch": "ICE",
-   "last": 778.9,
-   "chg": 19.6
+   "last": 784.3,
+   "chg": -3.4
   }
  ],
  "cash": [
@@ -70,14 +70,14 @@
  },
  "cropPriceNote": "Minneapolis terminal bids — your local elevator will be lower",
  "fx": {
-  "cadPerUsd": 1.4426,
-  "date": "2026-12-18",
+  "cadPerUsd": 1.4394,
+  "date": "2026-12-21",
   "source": "Bank of Canada"
  },
  "reports": [
   {
    "name": "USDA Quarterly Hogs and Pigs",
-   "when": "Wed Dec 23 · afternoon CT"
+   "when": "Wed Dec 23 · 2 pm CT"
   },
   {
    "name": "USDA Weekly Export Sales",
@@ -90,35 +90,43 @@
   {
    "name": "USDA Grain Export Inspections",
    "when": "Mon Dec 28 · 10 am CT"
+  },
+  {
+   "name": "USDA Weekly Export Sales",
+   "when": "Thu Dec 31 · 7:30 am CT (holiday week — time may shift)"
+  },
+  {
+   "name": "Markets closed for New Year's Day",
+   "when": "Fri Jan 1"
   }
  ],
- "outlook": "Soybeans led grains higher on Monday, Dec 21: January soybeans closed up 24 cents at about $12.95, a nine-week high, on hot, dry forecasts for central and northern Brazil, too-wet spots elsewhere in South America, and technical buying. March corn rose 7½ cents to about $4.49 and March Chicago wheat 7 cents to about $5.58 on short covering and spillover from soybeans; March Minneapolis spring wheat gained 10½ cents to about $6.26, helped by a reported South Korean purchase of U.S./Canadian wheat. Funds remain heavily net short corn and wheat, which can add fuel to short-covering rallies. It is a holiday-shortened week: January options expire and grain markets close early Thursday, and are closed Friday for Christmas.",
+ "outlook": "Grains were mostly a little lower in overnight trade Tuesday, Dec 22, after Monday's broad rally. January soybeans eased about 7 cents to roughly $12.88 after closing Monday at $12.95, a more than two-month high, as traders weighed hot, dry forecasts for central and northeastern Brazil against profit-taking after four straight gains. March corn slipped 3 cents to about $4.46, while March Chicago wheat (about $5.57) and March Minneapolis spring wheat (about $6.26) were nearly unchanged. Strong U.S. soybean export inspections, China nearing its 25 million tonne U.S. soybean purchase commitment, and a large fund net-short position in soybeans have supported prices; trade is expected to be thin in this holiday-shortened week.",
  "news": [
+  {
+   "title": "Soybean prices ease after rally as Brazil weather risk persists",
+   "source": "CMB News",
+   "url": "https://commodity-board.com/soybean-prices-ease-after-rally-as-brazil-weather-risk-persists"
+  },
+  {
+   "title": "Soybeans hold firm near 2-month high on Brazil weather worries",
+   "source": "SquawkNews",
+   "url": "https://squawknews.com/news/1126430-soybeans-hold-firm-near-2-month-high-on-brazil-weather-worries"
+  },
+  {
+   "title": "Brazil's weather: Legit soybean threat or holiday hallucination?",
+   "source": "Farm Progress",
+   "url": "https://www.farmprogress.com/markets-and-quotes/morning-market-review"
+  },
+  {
+   "title": "TFM Midday Update",
+   "source": "Total Farm Marketing",
+   "url": "https://www.totalfarmmarketing.com/tfm-midday-update-12-22-2026/"
+  },
   {
    "title": "After the Bell | Soybean futures lifted by South American weather concerns",
    "source": "Pro Farmer",
    "url": "https://www.profarmer.com/news/after-bell/after-bell-soybean-futures-lifted-south-american-weather-concerns"
-  },
-  {
-   "title": "Higher to Sharply Higher Across The Ags",
-   "source": "ADM Investor Services",
-   "url": "https://www.admisi.com/higher-to-sharply-higher-across-the-ags/"
-  },
-  {
-   "title": "First Thing Today | Brazil weather worries send soybeans to 2-month high",
-   "source": "Pro Farmer",
-   "url": "https://www.profarmer.com/news/first-thing-today/first-thing-today-brazil-weather-worries-send-soybeans-2-month-high"
-  },
-  {
-   "title": "AgMarket Early Morning Market Analysis 12/21/26",
-   "source": "AgMarket",
-   "url": "https://www.agmarket.net/agmarket-early-morning-market-analysis-12-21-26/"
-  },
-  {
-   "title": "Soybeans hit 2-month high on Brazilian weather and demand for US cargoes",
-   "source": "Business Recorder (Reuters)",
-   "url": "https://www.brecorder.com/news/40454603/soybeans-hit-2-month-high-on-brazilian-weather-and-demand-for-us-cargoes"
   }
  ],
- "sources": "Futures: Monday Dec 21 closing prices and changes from Pro Farmer After the Bell, checked against Friday Dec 18 settlements in the USDA AMS Minneapolis Daily Grain Report. Canola: Thursday Dec 17 March close kept (no newer close found from a free source). Cash bids: USDA AMS Minneapolis Daily Grain Report, Dec 18 final (middle of bid ranges; corn is April delivery). Exchange rate: Bank of Canada daily rate, Dec 18 (Dec 21 rate not yet posted). Reports: USDA/NASS calendars and AgMarket holiday schedule."
+ "sources": "Futures: Farmbucks delayed quotes, Tuesday Dec 22 overnight trade (spring wheat 5:43 am CT, corn 6:36 am CT; soybeans and Chicago wheat from the Farmbucks grain overview; canola March from the ICE chain at 11:51 pm CT Monday). Changes are from Monday Dec 21 settlements, which match the USDA AMS settlement list. Cash bids: USDA AMS Minneapolis Daily Grain Report, Dec 18 final (kept — the newer report could not be retrieved this run; middle of bid ranges; corn is April delivery). Exchange rate: Bank of Canada daily rate, Dec 21. Reports: USDA/NASS calendars and exchange holiday schedule."
 }
