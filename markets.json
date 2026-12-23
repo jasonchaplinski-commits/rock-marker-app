@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22T14:50:00-05:00",
- "note": "midday",
+ "updated": "2026-12-23T08:47:00-05:00",
+ "note": "Dec 22 close",
  "futures": [
   {
    "name": "Spring wheat",
@@ -15,24 +15,24 @@
    "short": "Soybeans",
    "month": "Jan",
    "exch": "CBOT",
-   "last": 12.6975,
-   "chg": -0.255
+   "last": 12.66,
+   "chg": -0.2925
   },
   {
    "name": "Corn",
    "short": "Corn",
    "month": "Mar",
    "exch": "CBOT",
-   "last": 4.4075,
-   "chg": -0.08
+   "last": 4.4325,
+   "chg": -0.055
   },
   {
    "name": "Chicago wheat",
    "short": "Chi wheat",
    "month": "Mar",
    "exch": "CBOT",
-   "last": 5.4825,
-   "chg": -0.0925
+   "last": 5.4875,
+   "chg": -0.0875
   },
   {
    "name": "Canola (C$/tonne)",
@@ -70,8 +70,8 @@
  },
  "cropPriceNote": "Minneapolis terminal bids — your local elevator will be lower",
  "fx": {
-  "cadPerUsd": 1.4394,
-  "date": "2026-12-21",
+  "cadPerUsd": 1.4347,
+  "date": "2026-12-22",
   "source": "Bank of Canada"
  },
  "reports": [
@@ -100,33 +100,33 @@
    "when": "Fri Jan 1"
   }
  ],
- "outlook": "Grains gave back much of Monday's rally by midday Tuesday, Dec 22. January soybeans fell about 25 cents to roughly $12.70 on profit-taking and technical selling after Monday's run to a two-month high, with weaker soybean oil adding pressure. March corn dropped 8 cents to about $4.41 on light holiday volume and a warmer, wetter-looking outlook for South America, while March Chicago wheat lost about 9 cents to $5.48 and March Minneapolis spring wheat slipped 3 cents to $6.23 on a strong U.S. dollar and growing fund net-short positions. ICE canola was choppy and slightly higher in the morning, and Minneapolis cash bids on Monday rose with futures while basis held unchanged. Trade is expected to stay thin through the holiday-shortened week.",
+ "outlook": "Grains closed lower on Tuesday, Dec 22, giving back part of Monday's rally in light holiday trade. January soybeans settled about 29 cents lower at roughly $12.66 after their run to a two-month high, while March corn fell 5½ cents to about $4.43 and March Chicago wheat lost about 9 cents to near $5.49, close to a 12-month low. A strong U.S. dollar and profit-taking weighed on the complex, even as hot, dry weather in parts of Brazil keeps some weather risk in soybeans. Spring wheat and canola figures below are from Tuesday's midday trade, and Minneapolis cash bids are from Monday's report; trade is expected to stay thin through the holiday-shortened week.",
  "news": [
+  {
+   "title": "Soybean Fund Falls 2.2% as Wheat Nears 12-Month Low | Grains, Dec 22",
+   "source": "The Rio Times",
+   "url": "https://riotimesonline.com/grains-soy-corn-latam-tuesday-december-22-2026"
+  },
+  {
+   "title": "Grains Report 12/22/2026",
+   "source": "Price Futures Group",
+   "url": "https://blog.pricegroup.com/2026/12/22/grains-report-12-22-2026/"
+  },
+  {
+   "title": "ICE Canada Morning Comment: Choppy, mixed holiday trading",
+   "source": "The Western Producer",
+   "url": "https://www.producer.com/market-update/ice-canada-morning-comment-choppy-mixed-holiday-trading/"
+  },
   {
    "title": "TFM Midday Update 12-22-2026",
    "source": "Total Farm Marketing",
    "url": "https://www.totalfarmmarketing.com/tfm-midday-update-12-22-2026-2/"
   },
   {
-   "title": "Ahead of the Open: Soybeans pull back slightly in overnight trade",
-   "source": "Pro Farmer",
-   "url": "https://www.profarmer.com/news/ahead-open/ahead-open-soybeans-pull-back-slightly-overnight-trade"
-  },
-  {
    "title": "First Thing Today: Brazil crop weather to remain challenging into January",
    "source": "Pro Farmer",
    "url": "https://www.profarmer.com/news/first-thing-today/first-thing-today-brazil-crop-weather-remain-challenging-january"
-  },
-  {
-   "title": "ICE Canada Morning Comment: Choppy, mixed holiday trading",
-   "source": "SquawkNews",
-   "url": "https://squawknews.com/news/1134506-ice-canada-morning-comment-choppy-mixed-holiday-trading"
-  },
-  {
-   "title": "Soybean prices ease after rally as Brazil weather risk persists",
-   "source": "CMB News",
-   "url": "https://commodity-board.com/soybean-prices-ease-after-rally-as-brazil-weather-risk-persists"
   }
  ],
- "sources": "Futures: Total Farm Marketing midday update, Tuesday Dec 22, 10:30 am CT (changes match USDA AMS Dec 21 settlements: Jan soybeans 1295.25, Mar corn 448.75, Mar Chicago wheat 557.50, Mar MGEX spring wheat 626.25). Canola: Trading Economics benchmark quote, Dec 22 morning (previous close 787.70 matches the March contract). Cash bids: USDA AMS Minneapolis Daily Grain Report, Dec 21 final (middle of bid ranges; corn is April delivery). Exchange rate: Bank of Canada daily rate, Dec 21 (Dec 22 not yet published). Reports: USDA/NASS calendars, CME and ICE holiday schedules."
+ "sources": "Futures: Dec 22 settlements for Jan soybeans (1266), Mar corn (443.25) and Mar Chicago wheat (548.75) from The Rio Times Dec 22 grains market ticker; changes match USDA AMS Dec 21 settlements (1295.25, 448.75, 557.50). Mar spring wheat and Mar canola carried over from the Dec 22 midday update (no Dec 22 close found this run). Cash bids: USDA AMS Minneapolis Daily Grain Report, Dec 21 final (Dec 22 report not reachable this run). Exchange rate: Bank of Canada daily rate, Dec 22. Reports: USDA/NASS calendars, CME and ICE holiday schedules."
 }
