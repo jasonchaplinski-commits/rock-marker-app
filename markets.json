@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T08:47:00-05:00",
+ "updated": "2026-12-23T14:47:00-05:00",
  "note": "Dec 22 close",
  "futures": [
   {
@@ -7,16 +7,16 @@
    "short": "Spr wheat",
    "month": "Mar",
    "exch": "MGEX",
-   "last": 6.23,
-   "chg": -0.0325
+   "last": 6.22,
+   "chg": -0.0425
   },
   {
    "name": "Soybeans",
    "short": "Soybeans",
    "month": "Jan",
    "exch": "CBOT",
-   "last": 12.66,
-   "chg": -0.2925
+   "last": 12.675,
+   "chg": -0.2775
   },
   {
    "name": "Corn",
@@ -100,33 +100,33 @@
    "when": "Fri Jan 1"
   }
  ],
- "outlook": "Grains closed lower on Tuesday, Dec 22, giving back part of Monday's rally in light holiday trade. January soybeans settled about 29 cents lower at roughly $12.66 after their run to a two-month high, while March corn fell 5½ cents to about $4.43 and March Chicago wheat lost about 9 cents to near $5.49, close to a 12-month low. A strong U.S. dollar and profit-taking weighed on the complex, even as hot, dry weather in parts of Brazil keeps some weather risk in soybeans. Spring wheat and canola figures below are from Tuesday's midday trade, and Minneapolis cash bids are from Monday's report; trade is expected to stay thin through the holiday-shortened week.",
+ "outlook": "Grains settled lower on Tuesday, Dec 22: January soybeans fell 27¾ cents to about $12.67½ after their run to a two-month high, March corn lost 5½ cents to about $4.43, March Chicago wheat dropped about 9 cents to near $5.49 (close to a 12-month low) and March Minneapolis spring wheat slipped about 4 cents to $6.22. Tuesday's soybean selloff was tied to U.S.–China tension over chip exports, even as USDA announced a 204,000-tonne soybean sale to China; on Wednesday USDA reported another 120,000-tonne soybean sale to unknown destinations. Overnight and early Wednesday trade was mostly firmer, with soybeans up a few cents, while a stronger U.S. dollar and crude oil about $2.50 lower kept gains in check. ICE canola edged higher Wednesday morning after pulling back from recent highs; grain markets close early Thursday and are shut Friday for Christmas.",
  "news": [
+  {
+   "title": "Ahead of the Open | Corn trades in tight range overnight",
+   "source": "Pro Farmer",
+   "url": "https://www.profarmer.com/news/ahead-open/ahead-open-corn-trades-tight-range-overnight"
+  },
+  {
+   "title": "AgMarket Early Morning Market Analysis 12/23/26",
+   "source": "AgMarket",
+   "url": "https://www.agmarket.net/agmarket-early-morning-market-analysis-12-23-26/"
+  },
+  {
+   "title": "Wheat, corn and soybean prices fell in Chicago on Tuesday",
+   "source": "UkrAgroConsult",
+   "url": "https://ukragroconsult.com/en/news/wheat-corn-and-soybean-prices-fell-in-chicago-on-tuesday/"
+  },
+  {
+   "title": "Rapeseed Prices Ease in Canada as ICE Canola Rally Pauses",
+   "source": "CMB News",
+   "url": "https://commodity-board.com/rapeseed-prices-ease-in-canada-as-ice-canola-rally-pauses"
+  },
   {
    "title": "Soybean Fund Falls 2.2% as Wheat Nears 12-Month Low | Grains, Dec 22",
    "source": "The Rio Times",
    "url": "https://riotimesonline.com/grains-soy-corn-latam-tuesday-december-22-2026"
-  },
-  {
-   "title": "Grains Report 12/22/2026",
-   "source": "Price Futures Group",
-   "url": "https://blog.pricegroup.com/2026/12/22/grains-report-12-22-2026/"
-  },
-  {
-   "title": "ICE Canada Morning Comment: Choppy, mixed holiday trading",
-   "source": "The Western Producer",
-   "url": "https://www.producer.com/market-update/ice-canada-morning-comment-choppy-mixed-holiday-trading/"
-  },
-  {
-   "title": "TFM Midday Update 12-22-2026",
-   "source": "Total Farm Marketing",
-   "url": "https://www.totalfarmmarketing.com/tfm-midday-update-12-22-2026-2/"
-  },
-  {
-   "title": "First Thing Today: Brazil crop weather to remain challenging into January",
-   "source": "Pro Farmer",
-   "url": "https://www.profarmer.com/news/first-thing-today/first-thing-today-brazil-crop-weather-remain-challenging-january"
   }
  ],
- "sources": "Futures: Dec 22 settlements for Jan soybeans (1266), Mar corn (443.25) and Mar Chicago wheat (548.75) from The Rio Times Dec 22 grains market ticker; changes match USDA AMS Dec 21 settlements (1295.25, 448.75, 557.50). Mar spring wheat and Mar canola carried over from the Dec 22 midday update (no Dec 22 close found this run). Cash bids: USDA AMS Minneapolis Daily Grain Report, Dec 21 final (Dec 22 report not reachable this run). Exchange rate: Bank of Canada daily rate, Dec 22. Reports: USDA/NASS calendars, CME and ICE holiday schedules."
+ "sources": "Futures: Dec 22 settlements. Jan soybeans 1267.5 (−27.75, Kluis Commodity Advisors; matches UkrAgroConsult $465.72/t) and Mar spring wheat 622 (UkrAgroConsult $228.54/t; change vs Dec 21 close 626.25 from USDA AMS). Mar corn and Mar Chicago wheat unchanged from last run (confirmed by UkrAgroConsult $/t figures). Mar canola carried over from Dec 22 midday (no newer price found). Cash bids: USDA AMS Minneapolis Daily Grain Report, Dec 21 (newer report not reachable this run). Exchange rate: Bank of Canada daily rate, Dec 22 (latest published). Reports: USDA/NASS calendars, CME and ICE holiday schedules."
 }
