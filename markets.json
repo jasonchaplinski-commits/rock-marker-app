@@ -1,38 +1,38 @@
 {
- "updated": "2026-12-24T08:47:00-05:00",
- "note": "Dec 23 close",
+ "updated": "2026-12-24T14:46:00-05:00",
+ "note": "Dec 24 close (early holiday close)",
  "futures": [
   {
    "name": "Spring wheat",
    "short": "Spr wheat",
    "month": "Mar",
    "exch": "MGEX",
-   "last": 6.255,
-   "chg": 0.035
+   "last": 6.2,
+   "chg": -0.055
   },
   {
    "name": "Soybeans",
    "short": "Soybeans",
    "month": "Jan",
    "exch": "CBOT",
-   "last": 12.8475,
-   "chg": 0.1725
+   "last": 12.7825,
+   "chg": -0.065
   },
   {
    "name": "Corn",
    "short": "Corn",
    "month": "Mar",
    "exch": "CBOT",
-   "last": 4.47,
-   "chg": 0.0425
+   "last": 4.46,
+   "chg": -0.01
   },
   {
    "name": "Chicago wheat",
    "short": "Chi wheat",
    "month": "Mar",
    "exch": "CBOT",
-   "last": 5.5325,
-   "chg": 0.0575
+   "last": 5.4975,
+   "chg": -0.035
   },
   {
    "name": "Canola (C$/tonne)",
@@ -70,14 +70,14 @@
  },
  "cropPriceNote": "Minneapolis terminal bids — your local elevator will be lower",
  "fx": {
-  "cadPerUsd": 1.4377,
-  "date": "2026-12-23",
+  "cadPerUsd": 1.4339,
+  "date": "2026-12-24",
   "source": "Bank of Canada"
  },
  "reports": [
   {
-   "name": "CME grain markets close early today (12:15 pm CT); closed Fri Dec 25 for Christmas; ICE canola closed Dec 25–28",
-   "when": "Thu Dec 24 – Mon Dec 28"
+   "name": "Markets closed for Christmas (CME Fri Dec 25; ICE canola closed Dec 25–28)",
+   "when": "Fri Dec 25 – Mon Dec 28"
   },
   {
    "name": "USDA Grain Export Inspections",
@@ -96,33 +96,28 @@
    "when": "Mon Jan 4 · 10 am CT"
   }
  ],
- "outlook": "Grains bounced on Wednesday, Dec 23, recovering about half of Tuesday's losses on short covering and bargain buying: January soybeans gained 17¼ cents to $12.84¾, March corn rose 4¼ cents to $4.47, March Chicago wheat added about 6 cents to $5.53¼ and March spring wheat gained 3½ cents to $6.25½. USDA's weekly export sales, released a day early for the holiday, showed corn sales of about 2 million tonnes for the week ended Dec 17 (above expectations, Mexico the top buyer), soybean sales within expectations and wheat in line. A hot, dry forecast for central and northeast Brazil and talk of extending the U.S.–China trade truce (due to expire around Jan 10) supported soybeans, while crude oil fell about $3 to near $81. ICE March canola settled at C$789.10 on Dec 23, firming Wednesday despite lower crude; the Canadian dollar weakened slightly to 1.4377 per US dollar. Grain markets close early today and are shut Friday for Christmas.",
+ "outlook": "Grains slipped in a thin, holiday-shortened session on Thursday, Dec 24, closing near the day's lows before the early 12:05 pm CT close: January soybeans fell 6½ cents to $12.78¼, March corn eased 1 cent to $4.46, March Chicago wheat lost 3½ cents to $5.49¾ and March spring wheat dropped 5½ cents to $6.20. Soybeans saw light pre-holiday profit-taking, and losses deepened late on reports that President Trump was ready to sign legislation limiting China's access to advanced AI chips, which China has said it would answer with retaliation; Brazil's rain forecasts came in lighter than usual. Corn traded a narrow range with little news, and CFTC data showed funds added to their net short position. Wheat gave back gains despite a large Russian drone and missile attack on Ukraine. The Canadian dollar firmed slightly to 1.4339 per US dollar. Markets are closed Friday for Christmas.",
  "news": [
   {
-   "title": "After the Bell | Soybeans lead grains complex to the upside",
+   "title": "After the Bell | Grains tick lower in holiday-shortened session",
    "source": "Pro Farmer",
-   "url": "https://www.profarmer.com/news/after-bell/after-bell-soybeans-lead-grains-complex-upside"
+   "url": "https://www.profarmer.com/news/after-bell/after-bell-grains-tick-lower-holiday-shortened-session"
   },
   {
-   "title": "TFM Daily Market Summary 12-23-2026",
+   "title": "TFM Midday Update 12-24-2026",
    "source": "Total Farm Marketing",
-   "url": "https://www.totalfarmmarketing.com/tfm-daily-market-summary-12-23-2026/"
+   "url": "https://www.totalfarmmarketing.com/tfm-midday-update-12-24-2026/"
   },
   {
-   "title": "Wheat, corn and soybeans rose in Chicago on Wednesday",
-   "source": "UkrAgroConsult",
-   "url": "https://ukragroconsult.com/en/news/wheat-corn-and-soybeans-rose-in-chicago-on-wednesday/"
+   "title": "Ag Market View for Dec 24, 2026",
+   "source": "ADM Investor Services",
+   "url": "https://www.admis.com/ag-market-view-for-dec-24-2026/"
   },
   {
-   "title": "ICE canola weekly: Canola pulled in both directions",
-   "source": "AGCanada",
-   "url": "https://www.agcanada.com/daily/ice-canola-weekly-canola-pulled-in-both-directions"
-  },
-  {
-   "title": "Bennett: Demand key to '27 bull story in corn, soybeans",
-   "source": "Farm Progress",
-   "url": "https://www.farmprogress.com/markets-and-quotes/morning-market-review"
+   "title": "ICE Midday: Canola now lower",
+   "source": "Western Producer",
+   "url": "https://www.producer.com/market-update/ice-midday-canola-now-lower/"
   }
  ],
- "sources": "Futures: Dec 23 settlements from Pro Farmer After the Bell and TFM Daily Market Summary (Jan soybeans, Mar corn, Mar Chicago wheat, Mar spring wheat — now traded on MIAX Futures, formerly MGEX), cross-checked with UkrAgroConsult. Mar canola C$789.10 Dec 23 settlement from AGCanada; one-day change not published, so the change shown is carried over from the last run. No Dec 24 overnight prices were reachable. Cash bids: USDA AMS Minneapolis Daily Grain Report, Dec 21 (newer report not reachable this run). Exchange rate: Bank of Canada daily rate, Dec 23. Reports: CME/ICE holiday schedules and USDA calendar."
+ "sources": "Futures: Dec 24 preliminary closes from Pro Farmer After the Bell (Jan soybeans, Mar corn, Mar Chicago wheat, Mar spring wheat — now on MIAX Futures, formerly MGEX). Canola: no Dec 24 settlement found, so Mar canola C$789.10 (Dec 23 settle, AGCanada) and its change are carried over from the last run. Cash bids: USDA AMS Minneapolis Daily Grain Report, Dec 21 (newer report not reachable this run; carried over). Exchange rate: Bank of Canada daily rate, Dec 24. Reports: CME/ICE holiday schedules and USDA calendar."
 }
