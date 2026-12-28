@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28T07:55:00-05:00",
- "note": "Dec 24 settlements · overnight Dec 28: beans down ~21¢, corn ~4–5¢, wheat ~5–7¢",
+ "updated": "2026-12-28T14:45:00-05:00",
+ "note": "Dec 28 intraday: corn 9 am CT, soybeans & Chi wheat overnight; spring wheat & canola still Dec 24",
  "futures": [
   {
    "name": "Spring wheat",
@@ -15,24 +15,24 @@
    "short": "Soybeans",
    "month": "Jan",
    "exch": "CBOT",
-   "last": 12.79,
-   "chg": -0.0575
+   "last": 12.5625,
+   "chg": -0.2275
   },
   {
    "name": "Corn",
    "short": "Corn",
    "month": "Mar",
    "exch": "CBOT",
-   "last": 4.4575,
-   "chg": -0.0125
+   "last": 4.3725,
+   "chg": -0.085
   },
   {
    "name": "Chicago wheat",
    "short": "Chi wheat",
    "month": "Mar",
    "exch": "CBOT",
-   "last": 5.5025,
-   "chg": -0.03
+   "last": 5.42,
+   "chg": -0.0825
   },
   {
    "name": "Canola (C$/tonne)",
@@ -100,33 +100,33 @@
    "when": "Tue Jan 12 · 11 am CT"
   }
  ],
- "outlook": "Grain futures reopened after Christmas lower in overnight trade, with soybeans down about 21–22 cents, corn down 4–5 cents and wheat down 5–7 cents as of early Monday (exact quotes weren't available, so the prices shown are still Thursday's Dec 24 settlements). The soybean selloff followed a presidential remark about the Export Controls Modernization Act and a warning that further farm purchases by China could be in jeopardy, renewing US-China trade worries. Funds held a large and growing net short in corn as of Dec 21, while hot weather in Brazil during early-planted soybean fill had supported beans before the holiday. ICE canola and the Bank of Canada are closed today, so canola and the exchange rate are from Dec 24.",
+ "outlook": "Grains and soybeans fell sharply Monday as trade resumed after Christmas. January soybeans dropped about 23 cents to $12.56 overnight after President Trump said China's plans to expand US farm purchases were \"dead\" and let a China AI-chip export bill become law without his signature, warning it would hurt relations with Beijing; Beijing has not confirmed any change. March corn was down 8½ cents at $4.37 mid-morning, near its contract low, and March Chicago wheat fell about 8 cents to $5.42 overnight, a fresh contract low, with year-end fund liquidation and weak export demand adding pressure. Minneapolis spring wheat and ICE canola quotes for today weren't available, so those still show Thursday's Dec 24 settlements, as do cash bids (Dec 21) and the exchange rate (Dec 24). January soybean first notice day is Thursday and markets are closed Friday for New Year's Day.",
  "news": [
   {
-   "title": "AgMarket Early Morning Market Analysis 12/28/26",
-   "source": "AgMarket",
-   "url": "https://www.agmarket.net/agmarket-early-morning-market-analysis-12-28-26/"
+   "title": "Soybeans, Grains Tumble as US Chip Curbs Risk China Retaliation",
+   "source": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-28/soybeans-grains-tumble-as-us-chip-curbs-risk-china-retaliation"
   },
   {
-   "title": "Funds Doubled the Corn Short — Grain & Livestock COT Report, Dec 28, 2026",
-   "source": "Ag Optimus",
-   "url": "https://agoptimus.com/grain-livestock-cot-report-december-28-2026/"
+   "title": "Ahead of the Open: Chip bill frenzy",
+   "source": "Pro Farmer",
+   "url": "https://www.profarmer.com/news/ahead-open/ahead-open-chip-bill-frenzy"
   },
   {
-   "title": "TFM Morning Update 12-28-2026",
-   "source": "Total Farm Marketing",
-   "url": "https://www.totalfarmmarketing.com/tfm-morning-update-12-28-2026/"
+   "title": "Morning Grain Brief: Soybeans Tumble as Trump Says China Farm Purchase Plans Are Dead",
+   "source": "Ag Bull Trading",
+   "url": "https://www.agbull.com/morning-grain-brief-soybeans-tumble-as-trump-says-china-farm-purchase-plans-are-dead/"
   },
   {
-   "title": "Rally takes a preholiday breather",
-   "source": "Farm Progress",
-   "url": "https://www.farmprogress.com/markets-and-quotes/afternoon-market-recap"
+   "title": "BC-Corn Futures (Dec 28)",
+   "source": "AP via Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/commodities/articles/bc-corn-futures-150022028.html"
   },
   {
-   "title": "EUA e China voltam a elevar tensões comerciais, e mercado da soja teme retaliações de Pequim",
-   "source": "Notícias Agrícolas",
-   "url": "https://www.noticiasagricolas.com.br/noticia/433483"
+   "title": "A Somewhat Giving Mood. Ag Marketing Report 12/28/2026",
+   "source": "PRICE Futures Group",
+   "url": "https://blog.pricegroup.com/2026/12/28/a-somewhat-giving-mood-ag-marketing-report-12-28-2026/"
   }
  ],
- "sources": "Futures: Dec 24 final settlements carried over (no trustworthy exact overnight quotes reachable Dec 28); overnight direction from AgMarket Early Morning Analysis, Dec 28, and TFM Morning Update teaser. Fund positions and report calendar: Ag Optimus COT report, Dec 28. Cash bids: USDA AMS Minneapolis Daily Grain Report, Dec 21 (newer report not reachable this run; carried over). Exchange rate: Bank of Canada, Dec 24 (no rate published Dec 25–28 holidays)."
+ "sources": "Corn: AP corn futures table, Dec 28 as of 10:00 am ET. Soybeans (Jan): Ag Bull Trading Morning Grain Brief, Dec 28 overnight. Chicago wheat (Mar): Archyde citing Agriculture.com, Dec 28 overnight. Spring wheat and canola: Dec 24 settlements carried over (no trustworthy Dec 28 quote found). Cash bids: USDA AMS Minneapolis Daily Grain Report, Dec 21 (newer report not reachable this run; carried over). Exchange rate: Bank of Canada, Dec 24 (carried over). Report calendar: carried over from Dec 28 morning (Ag Optimus, PRICE Futures Group)."
 }
