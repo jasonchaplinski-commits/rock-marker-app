@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-25T07:55:00-05:00",
- "note": "Dec 24 final settlements · markets closed for Christmas",
+ "updated": "2026-12-28T07:55:00-05:00",
+ "note": "Dec 24 settlements · overnight Dec 28: beans down ~21¢, corn ~4–5¢, wheat ~5–7¢",
  "futures": [
   {
    "name": "Spring wheat",
@@ -76,16 +76,16 @@
  },
  "reports": [
   {
-   "name": "Markets closed for Christmas (CME Fri Dec 25; ICE canola closed Dec 25–28)",
-   "when": "Fri Dec 25 – Mon Dec 28"
-  },
-  {
    "name": "USDA Grain Export Inspections",
    "when": "Mon Dec 28 · 10 am CT"
   },
   {
+   "name": "January soybean first notice day",
+   "when": "Thu Dec 31"
+  },
+  {
    "name": "USDA Weekly Export Sales",
-   "when": "Thu Dec 31 · 7:30 am CT (holiday week — time may shift)"
+   "when": "Thu Dec 31 · 7:30 am CT"
   },
   {
    "name": "Markets closed for New Year's Day",
@@ -94,35 +94,39 @@
   {
    "name": "USDA Grain Export Inspections",
    "when": "Mon Jan 4 · 10 am CT"
+  },
+  {
+   "name": "USDA WASDE + Quarterly Grain Stocks (final 2026 yields)",
+   "when": "Tue Jan 12 · 11 am CT"
   }
  ],
- "outlook": "Markets are closed today for Christmas; prices shown are Thursday's (Dec 24) final settlements from a thin, holiday-shortened session. January soybeans settled 5¾ cents lower at $12.79, March corn fell 1¼ cents to $4.45¾, March Chicago wheat lost 3 cents to $5.50¼ and March spring wheat dropped 5½ cents to $6.20, while March canola edged up C$1.30 to C$790.40 per tonne. Soybeans saw light pre-holiday profit-taking and slipped further late on reports of new US limits on China's access to advanced AI chips, which China has said it would answer; corn had little news and funds remain net short, and wheat gave back gains despite a large Russian attack on Ukraine. CME grain futures reopen Monday, Dec 28 (ICE canola is closed through Dec 28), and the Canadian dollar was last at 1.4339 per US dollar.",
+ "outlook": "Grain futures reopened after Christmas lower in overnight trade, with soybeans down about 21–22 cents, corn down 4–5 cents and wheat down 5–7 cents as of early Monday (exact quotes weren't available, so the prices shown are still Thursday's Dec 24 settlements). The soybean selloff followed a presidential remark about the Export Controls Modernization Act and a warning that further farm purchases by China could be in jeopardy, renewing US-China trade worries. Funds held a large and growing net short in corn as of Dec 21, while hot weather in Brazil during early-planted soybean fill had supported beans before the holiday. ICE canola and the Bank of Canada are closed today, so canola and the exchange rate are from Dec 24.",
  "news": [
   {
-   "title": "Closing Commodities – Thurs. Dec. 24, 2026",
-   "source": "GX94 Radio",
-   "url": "https://www.gx94radio.com/2026/12/24/closing-commodities-thurs-dec-24-2026/"
+   "title": "AgMarket Early Morning Market Analysis 12/28/26",
+   "source": "AgMarket",
+   "url": "https://www.agmarket.net/agmarket-early-morning-market-analysis-12-28-26/"
   },
   {
-   "title": "After the Bell | Grains tick lower in holiday-shortened session",
-   "source": "Pro Farmer",
-   "url": "https://www.profarmer.com/news/after-bell/after-bell-grains-tick-lower-holiday-shortened-session"
+   "title": "Funds Doubled the Corn Short — Grain & Livestock COT Report, Dec 28, 2026",
+   "source": "Ag Optimus",
+   "url": "https://agoptimus.com/grain-livestock-cot-report-december-28-2026/"
   },
   {
-   "title": "ICE canola futures rise then fall in week of Dec. 23",
-   "source": "AGCanada",
-   "url": "https://www.agcanada.com/daily/ice-canola-weekly-canola-pulled-in-both-directions"
-  },
-  {
-   "title": "TFM Midday Update 12-24-2026",
+   "title": "TFM Morning Update 12-28-2026",
    "source": "Total Farm Marketing",
-   "url": "https://www.totalfarmmarketing.com/tfm-midday-update-12-24-2026/"
+   "url": "https://www.totalfarmmarketing.com/tfm-morning-update-12-28-2026/"
   },
   {
-   "title": "Ag Market View for Dec 24, 2026",
-   "source": "ADM Investor Services",
-   "url": "https://www.admis.com/ag-market-view-for-dec-24-2026/"
+   "title": "Rally takes a preholiday breather",
+   "source": "Farm Progress",
+   "url": "https://www.farmprogress.com/markets-and-quotes/afternoon-market-recap"
+  },
+  {
+   "title": "EUA e China voltam a elevar tensões comerciais, e mercado da soja teme retaliações de Pequim",
+   "source": "Notícias Agrícolas",
+   "url": "https://www.noticiasagricolas.com.br/noticia/433483"
   }
  ],
- "sources": "Futures: Dec 24 final settlements from GX94 Radio Closing Commodities (Jan soybeans, Mar corn, Mar Chicago wheat, Mar Minneapolis spring wheat, Mar ICE canola); canola checked against AGCanada's Dec 23 settle of C$789.10. Market commentary: Pro Farmer After the Bell, Dec 24. Cash bids: USDA AMS Minneapolis Daily Grain Report, Dec 21 (newer report not reachable this run; carried over). Exchange rate: Bank of Canada daily rate, Dec 24 (no rate published Dec 25). Reports: CME/ICE holiday schedules and USDA calendar."
+ "sources": "Futures: Dec 24 final settlements carried over (no trustworthy exact overnight quotes reachable Dec 28); overnight direction from AgMarket Early Morning Analysis, Dec 28, and TFM Morning Update teaser. Fund positions and report calendar: Ag Optimus COT report, Dec 28. Cash bids: USDA AMS Minneapolis Daily Grain Report, Dec 21 (newer report not reachable this run; carried over). Exchange rate: Bank of Canada, Dec 24 (no rate published Dec 25–28 holidays)."
 }
