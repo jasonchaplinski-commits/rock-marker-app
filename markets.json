@@ -1,21 +1,21 @@
 {
- "updated": "2026-12-28T14:45:00-05:00",
- "note": "Dec 28 intraday: corn 9 am CT, soybeans & Chi wheat overnight; spring wheat & canola still Dec 24",
+ "updated": "2026-12-29T08:47:00-05:00",
+ "note": "Dec 28 closes (canola still Dec 24 — closed for Boxing Day)",
  "futures": [
   {
    "name": "Spring wheat",
    "short": "Spr wheat",
    "month": "Mar",
    "exch": "MGEX",
-   "last": 6.2,
-   "chg": -0.055
+   "last": 6.1375,
+   "chg": -0.0625
   },
   {
    "name": "Soybeans",
    "short": "Soybeans",
-   "month": "Jan",
+   "month": "Mar",
    "exch": "CBOT",
-   "last": 12.5625,
+   "last": 12.5375,
    "chg": -0.2275
   },
   {
@@ -23,7 +23,7 @@
    "short": "Corn",
    "month": "Mar",
    "exch": "CBOT",
-   "last": 4.3725,
+   "last": 4.3775,
    "chg": -0.085
   },
   {
@@ -31,8 +31,8 @@
    "short": "Chi wheat",
    "month": "Mar",
    "exch": "CBOT",
-   "last": 5.42,
-   "chg": -0.0825
+   "last": 5.38,
+   "chg": -0.1225
   },
   {
    "name": "Canola (C$/tonne)",
@@ -76,10 +76,6 @@
  },
  "reports": [
   {
-   "name": "USDA Grain Export Inspections",
-   "when": "Mon Dec 28 · 10 am CT"
-  },
-  {
    "name": "January soybean first notice day",
    "when": "Thu Dec 31"
   },
@@ -96,37 +92,41 @@
    "when": "Mon Jan 4 · 10 am CT"
   },
   {
+   "name": "USDA Weekly Export Sales",
+   "when": "Thu Jan 7 · 7:30 am CT"
+  },
+  {
    "name": "USDA WASDE + Quarterly Grain Stocks (final 2026 yields)",
    "when": "Tue Jan 12 · 11 am CT"
   }
  ],
- "outlook": "Grains and soybeans fell sharply Monday as trade resumed after Christmas. January soybeans dropped about 23 cents to $12.56 overnight after President Trump said China's plans to expand US farm purchases were \"dead\" and let a China AI-chip export bill become law without his signature, warning it would hurt relations with Beijing; Beijing has not confirmed any change. March corn was down 8½ cents at $4.37 mid-morning, near its contract low, and March Chicago wheat fell about 8 cents to $5.42 overnight, a fresh contract low, with year-end fund liquidation and weak export demand adding pressure. Minneapolis spring wheat and ICE canola quotes for today weren't available, so those still show Thursday's Dec 24 settlements, as do cash bids (Dec 21) and the exchange rate (Dec 24). January soybean first notice day is Thursday and markets are closed Friday for New Year's Day.",
+ "outlook": "Grains and soybeans fell broadly Monday as trade resumed after Christmas. March soybeans closed down 22¾ cents at $12.53¾ on uncertainty over US-China trade and Chinese purchases, along with South American weather, while March corn lost 8½ cents to $4.37¾. March Chicago wheat dropped 12¼ cents to $5.38, a new contract low, and Minneapolis March spring wheat fell 6¼ cents to $6.13¾, with weak export demand, year-end fund liquidation and thin holiday trade adding pressure. Early Tuesday prices were bouncing, with Barchart reporting corn, soybeans and wheat a few cents higher overnight. ICE canola was closed Monday for Boxing Day, so canola still shows Thursday's Dec 24 settlement; cash bids (Dec 21) and the exchange rate (Dec 24) are also carried over.",
  "news": [
   {
-   "title": "Soybeans, Grains Tumble as US Chip Curbs Risk China Retaliation",
-   "source": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-28/soybeans-grains-tumble-as-us-chip-curbs-risk-china-retaliation"
+   "title": "Commodity markets daily recap (Dec 28)",
+   "source": "St. Joseph Post",
+   "url": "https://stjosephpost.com/posts/76250ae7-9d3c-41ff-8766-d2776ef01954"
   },
   {
-   "title": "Ahead of the Open: Chip bill frenzy",
+   "title": "After the Bell: Cotton sees limit-down day",
    "source": "Pro Farmer",
-   "url": "https://www.profarmer.com/news/ahead-open/ahead-open-chip-bill-frenzy"
+   "url": "https://www.profarmer.com/news/after-bell/after-bell-cotton-sees-limit-down-day"
   },
   {
-   "title": "Morning Grain Brief: Soybeans Tumble as Trump Says China Farm Purchase Plans Are Dead",
-   "source": "Ag Bull Trading",
-   "url": "https://www.agbull.com/morning-grain-brief-soybeans-tumble-as-trump-says-china-farm-purchase-plans-are-dead/"
+   "title": "Winter wheat sinks; biofuels buoy corn, soy",
+   "source": "Farm Progress",
+   "url": "https://www.farmprogress.com/markets-and-quotes/morning-market-review"
   },
   {
-   "title": "BC-Corn Futures (Dec 28)",
-   "source": "AP via Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/commodities/articles/bc-corn-futures-150022028.html"
+   "title": "Grain And Soybean Futures Drop Overnight To Start Last Trading Week Of 2026",
+   "source": "Archyde",
+   "url": "https://www.archyde.com/grain-soybean-futures-drop-overnight-start-last-trading-week/"
   },
   {
-   "title": "A Somewhat Giving Mood. Ag Marketing Report 12/28/2026",
-   "source": "PRICE Futures Group",
-   "url": "https://blog.pricegroup.com/2026/12/28/a-somewhat-giving-mood-ag-marketing-report-12-28-2026/"
+   "title": "ICE Canola Market Closed Dec. 25-28 for Christmas, Boxing Day",
+   "source": "SquawkNews",
+   "url": "https://squawknews.com/news/1136970-ice-canola-market-closed-dec-25-28-for-christmas-boxing-day"
   }
  ],
- "sources": "Corn: AP corn futures table, Dec 28 as of 10:00 am ET. Soybeans (Jan): Ag Bull Trading Morning Grain Brief, Dec 28 overnight. Chicago wheat (Mar): Archyde citing Agriculture.com, Dec 28 overnight. Spring wheat and canola: Dec 24 settlements carried over (no trustworthy Dec 28 quote found). Cash bids: USDA AMS Minneapolis Daily Grain Report, Dec 21 (newer report not reachable this run; carried over). Exchange rate: Bank of Canada, Dec 24 (carried over). Report calendar: carried over from Dec 28 morning (Ag Optimus, PRICE Futures Group)."
+ "sources": "Soybeans, corn, Chicago wheat (Mar): St. Joseph Post daily recap, Dec 28 close. Spring wheat (Mar): Pro Farmer After the Bell, Dec 28 close, confirmed by Farmbucks previous settlement. Canola: Dec 24 settlement carried over (ICE closed Dec 25–28). Cash bids: USDA AMS Minneapolis Daily Grain Report, Dec 21 (newer report not reachable this run; carried over). Exchange rate: Bank of Canada, Dec 24 (carried over). Overnight direction: Barchart headlines via Agricharts, Dec 29. Report calendar: carried over and rolled forward."
 }
