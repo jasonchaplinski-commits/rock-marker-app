@@ -1,38 +1,38 @@
 {
- "updated": "2026-12-29T08:47:00-05:00",
- "note": "Dec 28 closes (canola still Dec 24 — closed for Boxing Day)",
+ "updated": "2026-12-29T13:45:00-05:00",
+ "note": "Dec 29 closes (canola still Dec 24 settlement)",
  "futures": [
   {
    "name": "Spring wheat",
    "short": "Spr wheat",
    "month": "Mar",
    "exch": "MGEX",
-   "last": 6.1375,
-   "chg": -0.0625
+   "last": 6.155,
+   "chg": 0.0175
   },
   {
    "name": "Soybeans",
    "short": "Soybeans",
    "month": "Mar",
    "exch": "CBOT",
-   "last": 12.5375,
-   "chg": -0.2275
+   "last": 12.6125,
+   "chg": 0.075
   },
   {
    "name": "Corn",
    "short": "Corn",
    "month": "Mar",
    "exch": "CBOT",
-   "last": 4.3775,
-   "chg": -0.085
+   "last": 4.4575,
+   "chg": 0.0825
   },
   {
    "name": "Chicago wheat",
    "short": "Chi wheat",
    "month": "Mar",
    "exch": "CBOT",
-   "last": 5.38,
-   "chg": -0.1225
+   "last": 5.4825,
+   "chg": 0.1025
   },
   {
    "name": "Canola (C$/tonne)",
@@ -46,27 +46,27 @@
  "cash": [
   {
    "crop": "Spring wheat 13%",
-   "where": "Minneapolis terminal · Dec 21",
-   "price": 6.2625,
+   "where": "Minneapolis terminal · Dec 28",
+   "price": 6.1375,
    "basis": 0.0
   },
   {
    "crop": "Soybeans",
-   "where": "Minneapolis terminal · Dec 21",
-   "price": 12.4025,
+   "where": "Minneapolis terminal · Dec 28",
+   "price": 12.0175,
    "basis": -0.55
   },
   {
    "crop": "Corn",
-   "where": "Minneapolis terminal · Dec 21 (Apr delivery)",
-   "price": 4.2575,
+   "where": "Minneapolis terminal · Dec 28 (Apr delivery)",
+   "price": 4.14,
    "basis": -0.34
   }
  ],
  "cropPrice": {
-  "Wheat": 6.2625,
-  "Soybeans": 12.4025,
-  "Corn": 4.2575
+  "Wheat": 6.1375,
+  "Soybeans": 12.0175,
+  "Corn": 4.14
  },
  "cropPriceNote": "Minneapolis terminal bids — your local elevator will be lower",
  "fx": {
@@ -100,33 +100,33 @@
    "when": "Tue Jan 12 · 11 am CT"
   }
  ],
- "outlook": "Grains and soybeans fell broadly Monday as trade resumed after Christmas. March soybeans closed down 22¾ cents at $12.53¾ on uncertainty over US-China trade and Chinese purchases, along with South American weather, while March corn lost 8½ cents to $4.37¾. March Chicago wheat dropped 12¼ cents to $5.38, a new contract low, and Minneapolis March spring wheat fell 6¼ cents to $6.13¾, with weak export demand, year-end fund liquidation and thin holiday trade adding pressure. Early Tuesday prices were bouncing, with Barchart reporting corn, soybeans and wheat a few cents higher overnight. ICE canola was closed Monday for Boxing Day, so canola still shows Thursday's Dec 24 settlement; cash bids (Dec 21) and the exchange rate (Dec 24) are also carried over.",
+ "outlook": "Grains bounced Tuesday after Monday's sell-off. Reuters reported China bought more than 700,000 tonnes of US soybeans overnight (up to 11 cargoes for Jan–Apr shipment), bringing it near its 25-million-tonne purchase commitment, and March soybeans closed up 7½ cents at $12.61¼. March corn gained 8¼ cents to $4.45¾ and March Chicago wheat rose 10¼ cents to $5.48¼ off Monday's contract low, while Minneapolis March spring wheat added only 1¾ cents to $6.15½ in thin year-end trade. ICE canola settlement for Tuesday was not available this run, so canola still shows the Dec 24 settlement (March was quoted near C$796 early Tuesday). Cash bids are from the Dec 28 USDA Minneapolis report, which was before Tuesday's rally; the exchange rate is Bank of Canada's Dec 24 rate.",
  "news": [
   {
-   "title": "Commodity markets daily recap (Dec 28)",
-   "source": "St. Joseph Post",
-   "url": "https://stjosephpost.com/posts/76250ae7-9d3c-41ff-8766-d2776ef01954"
+   "title": "China buys more than 700,000 tonnes of US soybeans",
+   "source": "UkrAgroConsult (Reuters)",
+   "url": "https://ukragroconsult.com/en/news/china-buys-more-than-700000-tonnes-of-us-soybeans/"
   },
   {
-   "title": "After the Bell: Cotton sees limit-down day",
+   "title": "Ahead of the Open: China buys more beans",
    "source": "Pro Farmer",
-   "url": "https://www.profarmer.com/news/after-bell/after-bell-cotton-sees-limit-down-day"
+   "url": "https://www.profarmer.com/news/ahead-open/ahead-open-china-buys-more-beans-1"
   },
   {
-   "title": "Winter wheat sinks; biofuels buoy corn, soy",
-   "source": "Farm Progress",
-   "url": "https://www.farmprogress.com/markets-and-quotes/morning-market-review"
+   "title": "China reportedly scoops up U.S. soybeans, nears 25-million-ton purchase target",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/29/china-reportedly-scoops-up-us-soybeans-nears-25-million-ton-purchase-target.html"
   },
   {
-   "title": "Grain And Soybean Futures Drop Overnight To Start Last Trading Week Of 2026",
-   "source": "Archyde",
-   "url": "https://www.archyde.com/grain-soybean-futures-drop-overnight-start-last-trading-week/"
+   "title": "Grains Report 12/29/2026",
+   "source": "Price Futures Group",
+   "url": "https://blog.pricegroup.com/2026/12/29/grains-report-12-29-2026/"
   },
   {
-   "title": "ICE Canola Market Closed Dec. 25-28 for Christmas, Boxing Day",
-   "source": "SquawkNews",
-   "url": "https://squawknews.com/news/1136970-ice-canola-market-closed-dec-25-28-for-christmas-boxing-day"
+   "title": "Wheat, corn and soybean futures fell in Chicago on Monday",
+   "source": "UkrAgroConsult",
+   "url": "https://ukragroconsult.com/en/news/wheat-corn-and-soybean-futures-fell-in-chicago-on-monday/"
   }
  ],
- "sources": "Soybeans, corn, Chicago wheat (Mar): St. Joseph Post daily recap, Dec 28 close. Spring wheat (Mar): Pro Farmer After the Bell, Dec 28 close, confirmed by Farmbucks previous settlement. Canola: Dec 24 settlement carried over (ICE closed Dec 25–28). Cash bids: USDA AMS Minneapolis Daily Grain Report, Dec 21 (newer report not reachable this run; carried over). Exchange rate: Bank of Canada, Dec 24 (carried over). Overnight direction: Barchart headlines via Agricharts, Dec 29. Report calendar: carried over and rolled forward."
+ "sources": "Futures (Mar): Barchart/Agricharts settlement quotes, Dec 29 close (CBOT ~1:20 pm CT; MIAX spring wheat). Canola: Dec 24 ICE settlement carried over (no Dec 29 settlement found; Farmbucks early-Dec 29 quote C$796.30). Cash bids: USDA AMS Minneapolis Daily Grain Report, Dec 28 (middle of bid ranges). Exchange rate: Bank of Canada Valet, latest Dec 24 (checked Dec 29). News: Reuters via UkrAgroConsult, Pro Farmer, CNBC, Price Futures Group. Report calendar: carried over."
 }
