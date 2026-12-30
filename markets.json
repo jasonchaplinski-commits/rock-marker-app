@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29T13:45:00-05:00",
- "note": "Dec 29 closes (canola still Dec 24 settlement)",
+ "updated": "2026-12-30T07:55:00-05:00",
+ "note": "Dec 29 closes + early Dec 30 direction (canola still Dec 24 settlement)",
  "futures": [
   {
    "name": "Spring wheat",
@@ -70,8 +70,8 @@
  },
  "cropPriceNote": "Minneapolis terminal bids — your local elevator will be lower",
  "fx": {
-  "cadPerUsd": 1.4339,
-  "date": "2026-12-24",
+  "cadPerUsd": 1.4394,
+  "date": "2026-12-29",
   "source": "Bank of Canada"
  },
  "reports": [
@@ -100,33 +100,33 @@
    "when": "Tue Jan 12 · 11 am CT"
   }
  ],
- "outlook": "Grains bounced Tuesday after Monday's sell-off. Reuters reported China bought more than 700,000 tonnes of US soybeans overnight (up to 11 cargoes for Jan–Apr shipment), bringing it near its 25-million-tonne purchase commitment, and March soybeans closed up 7½ cents at $12.61¼. March corn gained 8¼ cents to $4.45¾ and March Chicago wheat rose 10¼ cents to $5.48¼ off Monday's contract low, while Minneapolis March spring wheat added only 1¾ cents to $6.15½ in thin year-end trade. ICE canola settlement for Tuesday was not available this run, so canola still shows the Dec 24 settlement (March was quoted near C$796 early Tuesday). Cash bids are from the Dec 28 USDA Minneapolis report, which was before Tuesday's rally; the exchange rate is Bank of Canada's Dec 24 rate.",
+ "outlook": "Grains bounced Tuesday after Monday's sell-off, helped by reports that China bought more than 700,000 tonnes of US soybeans and by fund short-covering after Chicago and KC wheat hit contract lows. March soybeans closed up 7½ cents at $12.61¼, March corn up 8¼ cents at $4.45¾, March Chicago wheat up 10¼ cents at $5.48¼, and Minneapolis March spring wheat up 1¾ cents at $6.15½. Early Wednesday, corn was 0–1 cent lower, soybeans 1–2 cents lower and wheat 1–2 cents higher, with crude oil down about $2; traders are watching hot, dry Brazil weather and talk of a smaller Russian wheat crop. Canola still shows the Dec 24 settlement because no Dec 29 settlement was found (front months were reported higher Tuesday), and cash bids are still from the Dec 28 USDA Minneapolis report.",
  "news": [
   {
-   "title": "China buys more than 700,000 tonnes of US soybeans",
-   "source": "UkrAgroConsult (Reuters)",
-   "url": "https://ukragroconsult.com/en/news/china-buys-more-than-700000-tonnes-of-us-soybeans/"
+   "title": "Corn, soybeans, wheat rise from recent lows",
+   "source": "Brownfield Ag News",
+   "url": "https://brownfieldagnews.com/news/corn-soybeans-wheat-rise-from-recent-lows/"
   },
   {
-   "title": "Ahead of the Open: China buys more beans",
+   "title": "After the Bell: Grains rebound despite dollar's push higher",
    "source": "Pro Farmer",
-   "url": "https://www.profarmer.com/news/ahead-open/ahead-open-china-buys-more-beans-1"
+   "url": "https://www.profarmer.com/news/after-bell/after-bell-grains-rebound-despite-dollars-push-higher"
   },
   {
-   "title": "China reportedly scoops up U.S. soybeans, nears 25-million-ton purchase target",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/29/china-reportedly-scoops-up-us-soybeans-nears-25-million-ton-purchase-target.html"
-  },
-  {
-   "title": "Grains Report 12/29/2026",
-   "source": "Price Futures Group",
-   "url": "https://blog.pricegroup.com/2026/12/29/grains-report-12-29-2026/"
-  },
-  {
-   "title": "Wheat, corn and soybean futures fell in Chicago on Monday",
+   "title": "Chicago wheat, corn and soybean futures rise on Tuesday",
    "source": "UkrAgroConsult",
-   "url": "https://ukragroconsult.com/en/news/wheat-corn-and-soybean-futures-fell-in-chicago-on-monday/"
+   "url": "https://ukragroconsult.com/en/news/chicago-wheat-corn-and-soybean-futures-rise-on-tuesday/"
+  },
+  {
+   "title": "AgMarket Early Morning Market Analysis 12/30/26",
+   "source": "AgMarket",
+   "url": "https://www.agmarket.net/agmarket-early-morning-market-analysis-12-30-26/"
+  },
+  {
+   "title": "The market overreacted. Again.",
+   "source": "Farm Progress",
+   "url": "https://www.farmprogress.com/markets-and-quotes/afternoon-market-recap"
   }
  ],
- "sources": "Futures (Mar): Barchart/Agricharts settlement quotes, Dec 29 close (CBOT ~1:20 pm CT; MIAX spring wheat). Canola: Dec 24 ICE settlement carried over (no Dec 29 settlement found; Farmbucks early-Dec 29 quote C$796.30). Cash bids: USDA AMS Minneapolis Daily Grain Report, Dec 28 (middle of bid ranges). Exchange rate: Bank of Canada Valet, latest Dec 24 (checked Dec 29). News: Reuters via UkrAgroConsult, Pro Farmer, CNBC, Price Futures Group. Report calendar: carried over."
+ "sources": "Futures (Mar): Dec 29 closes from Brownfield closing futures, Pro Farmer After the Bell and UkrAgroConsult (all agree). Early Dec 30 direction: AgMarket morning analysis. Canola: Dec 24 ICE settlement carried over (no Dec 29 settlement found). Cash bids: USDA AMS Minneapolis Daily Grain Report, Dec 28 (carried over; report not reachable this run). Exchange rate: Bank of Canada daily rate, Dec 29. Report calendar: carried over; Jan 12 WASDE confirmed by Brownfield."
 }
