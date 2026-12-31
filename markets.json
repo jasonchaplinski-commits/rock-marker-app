@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30T14:45:00-05:00",
- "note": "Dec 30 late session (near close); cash bids still Dec 28",
+ "updated": "2026-12-31T08:45:00-05:00",
+ "note": "overnight trade (Dec 31); spring wheat & canola are Dec 30 closes; cash bids still Dec 28",
  "futures": [
   {
    "name": "Spring wheat",
@@ -15,24 +15,24 @@
    "short": "Soybeans",
    "month": "Mar",
    "exch": "CBOT",
-   "last": 12.6025,
-   "chg": -0.01
+   "last": 12.64,
+   "chg": 0.0375
   },
   {
    "name": "Corn",
    "short": "Corn",
    "month": "Mar",
    "exch": "CBOT",
-   "last": 4.44,
-   "chg": -0.0175
+   "last": 4.4375,
+   "chg": -0.0025
   },
   {
    "name": "Chicago wheat",
    "short": "Chi wheat",
    "month": "Mar",
    "exch": "CBOT",
-   "last": 5.51,
-   "chg": 0.0275
+   "last": 5.52,
+   "chg": 0.01
   },
   {
    "name": "Canola (C$/tonne)",
@@ -70,8 +70,8 @@
  },
  "cropPriceNote": "Minneapolis terminal bids — your local elevator will be lower",
  "fx": {
-  "cadPerUsd": 1.4394,
-  "date": "2026-12-29",
+  "cadPerUsd": 1.4426,
+  "date": "2026-12-30",
   "source": "Bank of Canada"
  },
  "reports": [
@@ -100,33 +100,33 @@
    "when": "Tue Jan 12 · 11 am CT"
   }
  ],
- "outlook": "Grains were mixed in quiet pre-holiday trade Wednesday. March Chicago wheat gained about 2¾ cents to $5.51 and Minneapolis March spring wheat about 2½ cents to $6.18, while March soybeans slipped a penny to $12.60¼ and March corn eased 1¾ cents to $4.44. USDA confirmed daily export sales of 339,000 tonnes of US soybeans to China and 100,000 tonnes of corn to unknown destinations, but a strong US dollar near 21-month highs and lower crude oil weighed on prices; traders are also watching hot, dry weather in northern Brazil against forecasts for rain. ICE March canola fell C$8.80 to C$782.40 after gains on Tuesday. Cash bids are still from the Dec 28 USDA Minneapolis report because a newer report could not be reached this run, and markets close Friday for New Year's Day.",
+ "outlook": "Grains were mostly steady to firmer in thin overnight trade ahead of the New Year's Day closure, with all three Chicago markets on track for annual gains. Early Thursday, March soybeans were up about 3¾ cents at $12.64, March corn was down a quarter cent at $4.43¾ and March Chicago wheat was up a penny at $5.52; soybeans got support from crude oil jumping more than 2% after Houthi strikes on Riyadh, while bearish US ethanol data weighed on corn. On Wednesday, March spring wheat closed up 2½ cents at $6.18 and March soybeans slipped a penny as crude hit a two-week low, and ICE canola fell back. Traders are watching China's remaining purchases toward its 25 million tonne soybean pledge, Brazil rain forecasts, and this morning's USDA export sales; cash bids are still from the Dec 28 USDA Minneapolis report.",
  "news": [
   {
-   "title": "Ahead of the Open: Quiet overnight trade turns bullish",
+   "title": "Chicago soybeans, wheat and corn set for annual gains",
+   "source": "Reuters via Business Recorder",
+   "url": "https://www.brecorder.com/news/40456155/chicago-soybeans-wheat-and-corn-set-for-annual-gains"
+  },
+  {
+   "title": "After the Bell: Wheat holds, pressure moves lower in corn, soybeans",
    "source": "Pro Farmer",
-   "url": "https://www.profarmer.com/news/ahead-open/ahead-open-quiet-overnight-trade-turns-bullish"
+   "url": "https://www.profarmer.com/news/after-bell/after-bell-wheat-holds-pressure-moves-lower-corn-soybeans"
   },
   {
-   "title": "Soybean prices ease in Chicago while China buys dips",
-   "source": "CMB News",
-   "url": "https://commodity-board.com/soybean-prices-ease-in-chicago-while-china-buys-dips"
+   "title": "Closing Market Update: Canola pulls back, Chicago narrowly mixed",
+   "source": "AgCanada",
+   "url": "https://www.agcanada.com/video/closing-market-update-canola-pulls-back-chicago-narrowly-mixed-dec-30-2026"
   },
   {
-   "title": "Grains Report 12/30/2026",
-   "source": "Price Futures Group",
-   "url": "https://blog.pricegroup.com/2026/12/30/grains-report-12-30-2026/"
+   "title": "Closing Grain and Livestock Futures: December 30, 2026",
+   "source": "Brownfield Ag News",
+   "url": "https://brownfieldagnews.com/news/closing-grain-and-livestock-futures-december-30-2026/"
   },
   {
    "title": "China set to meet US soybean pledge in 2026 despite new curbs",
    "source": "Bloomberg",
    "url": "https://www.bloomberg.com/news/articles/2026-12-30/china-set-to-meet-us-soybean-pledge-in-2026-despite-new-curbs"
-  },
-  {
-   "title": "With harvest wrapped up, Minnesota farmers are looking ahead",
-   "source": "Farm Progress",
-   "url": "https://www.farmprogress.com/harvest/with-harvest-wrapped-up-minnesota-farmers-are-looking-ahead"
   }
  ],
- "sources": "Futures (Mar): Farmbucks late-session Dec 30 quotes (DTN/CME/ICE); each change matches the Dec 29 settlement; spring wheat cross-checked with Farmbucks MWH27 page (1:15 pm CT). Morning cross-check: AP futures tables on Yahoo Finance and Pro Farmer. Cash bids: USDA AMS Minneapolis Daily Grain Report, Dec 28 (carried over; report not reachable this run). Exchange rate: Bank of Canada daily rate, Dec 29 (latest published). Report calendar: carried over."
+ "sources": "Futures: soybeans, corn, Chicago wheat (most-traded/Mar) from Reuters overnight quotes at 0132 GMT Dec 31 (via Business Recorder), changes vs Dec 30 settles per Pro Farmer After the Bell; Mar spring wheat Dec 30 close per Pro Farmer and Farmbucks MWH27; Mar canola Dec 30 late-session value carried over (no fresh settlement found). Cash bids: USDA AMS Minneapolis Daily Grain Report, Dec 28 (carried over; newer report not reachable this run). Exchange rate: Bank of Canada daily digest, Dec 30. Report calendar: carried over."
 }
