@@ -1,13 +1,9 @@
 {
- "week": "Dec 14-18 2026",
- "dap": 942,
- "map": 1005,
- "potash": 508,
- "urea": 636,
- "p10340": 705,
- "anhydrous": 1010,
- "uan28": 429,
- "uan32": 487,
- "source": "https://www.dtnpf.com/agriculture/web/ag/crops/article/2026/12/23/fertilizer-prices-continue-mostly",
- "checked": "2026-12-24"
+ "week": "Dec 21-25 2026",
+ "dap": 701,
+ "map": 1003,
+ "potash": 429,
+ "urea": 486,
+ "source": "https://www.dtnpf.com/agriculture/web/ag/crops/article/2026/12/30/fertilizer-prices-mostly-lower-uan28",
+ "checked": "2026-12-31"
 }
