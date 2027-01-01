@@ -1,83 +1,83 @@
 {
- "updated": "2026-12-31T14:45:00-05:00",
- "note": "Dec 31 close (spring wheat from midday); canola Dec 30; cash bids still Dec 28",
+ "updated": "2027-01-01T08:00:00-05:00",
+ "note": "Dec 31 settlements — markets closed Jan 1",
  "futures": [
   {
    "name": "Spring wheat",
    "short": "Spr wheat",
    "month": "Mar",
    "exch": "MGEX",
-   "last": 6.12,
-   "chg": -0.06
+   "last": 6.1225,
+   "chg": -0.0575
   },
   {
    "name": "Soybeans",
    "short": "Soybeans",
    "month": "Mar",
    "exch": "CBOT",
-   "last": 12.7425,
-   "chg": 0.14
+   "last": 12.695,
+   "chg": 0.0925
   },
   {
    "name": "Corn",
    "short": "Corn",
    "month": "Mar",
    "exch": "CBOT",
-   "last": 4.415,
-   "chg": -0.025
+   "last": 4.42,
+   "chg": -0.02
   },
   {
    "name": "Chicago wheat",
    "short": "Chi wheat",
    "month": "Mar",
    "exch": "CBOT",
-   "last": 5.425,
-   "chg": -0.085
+   "last": 5.4775,
+   "chg": -0.0325
   },
   {
    "name": "Canola (C$/tonne)",
    "short": "Canola",
    "month": "Mar",
    "exch": "ICE",
-   "last": 782.4,
-   "chg": -8.8
+   "last": 787.5,
+   "chg": 5.1
   }
  ],
  "cash": [
   {
    "crop": "Spring wheat 13%",
-   "where": "Minneapolis terminal · Dec 28",
-   "price": 6.1375,
+   "where": "Minneapolis terminal · Dec 31",
+   "price": 6.1225,
    "basis": 0.0
   },
   {
    "crop": "Soybeans",
-   "where": "Minneapolis terminal · Dec 28",
-   "price": 12.0175,
+   "where": "Minneapolis terminal · Dec 31",
+   "price": 12.235,
    "basis": -0.55
   },
   {
    "crop": "Corn",
-   "where": "Minneapolis terminal · Dec 28 (Apr delivery)",
-   "price": 4.14,
+   "where": "Minneapolis terminal · Dec 31 (Apr delivery)",
+   "price": 4.185,
    "basis": -0.34
   }
  ],
  "cropPrice": {
-  "Wheat": 6.1375,
-  "Soybeans": 12.0175,
-  "Corn": 4.14
+  "Wheat": 6.1225,
+  "Soybeans": 12.235,
+  "Corn": 4.185
  },
  "cropPriceNote": "Minneapolis terminal bids — your local elevator will be lower",
  "fx": {
-  "cadPerUsd": 1.4426,
-  "date": "2026-12-30",
+  "cadPerUsd": 1.4434,
+  "date": "2026-12-31",
   "source": "Bank of Canada"
  },
  "reports": [
   {
    "name": "Markets closed for New Year's Day",
-   "when": "Fri Jan 1"
+   "when": "Fri Jan 1 (today)"
   },
   {
    "name": "USDA Grain Export Inspections",
@@ -92,28 +92,28 @@
    "when": "Tue Jan 12 · 11 am CT"
   }
  ],
- "outlook": "Grains finished 2026 mixed on the final trading day of the year. March soybeans closed up 14 cents at $12.74¼ after USDA weekly export sales jumped to 1.13 million tonnes, about 78% to China, and below-normal rain was forecast for parts of Brazil. March corn slipped 2½ cents to $4.41½ as weekly export sales fell 35% to 1.32 million tonnes and ethanol output hit a two-month low; March Chicago wheat fell 8½ cents to $5.42½ and March spring wheat was down 6 cents at midday as Argentina raised its wheat crop estimate, though Chicago wheat still posted its first annual gain since 2022. Markets are closed Friday for New Year's Day; the next big event is the Jan 12 WASDE and Grain Stocks report, and cash bids are still from the Dec 28 USDA Minneapolis report.",
+ "outlook": "Grains settled 2026 mixed on Thursday, and markets are closed today for New Year's Day. March soybeans settled up 9¼ cents at $12.69½, helped by strong weekly export sales and dry-weather concerns in parts of Brazil, while ICE March canola gained C$5.10 to C$787.50 as crude oil and vegetable oils rose after President Trump suggested renewed strikes on Iran. March corn eased 2 cents to $4.42, March Chicago wheat lost 3¼ cents to $5.47¾ and March Minneapolis spring wheat fell 5¾ cents to $6.12¼, with Argentina's larger wheat crop estimate weighing on wheat. Trade resumes Monday; the next big event is the Jan 12 WASDE and Grain Stocks report.",
  "news": [
+  {
+   "title": "ICE Closing Review: Canola rises with veg oils, crude oil",
+   "source": "Manitoba Co-operator (MarketsFarm)",
+   "url": "https://www.manitobacooperator.ca/market-update/ice-closing-review-canola-rises-with-veg-oils-crude-oil/"
+  },
+  {
+   "title": "Mixed Start For Last Trading Day of The Year",
+   "source": "ADM Investor Services",
+   "url": "https://www.admis.com/mixed-start-for-last-trading-day-of-the-year/"
+  },
   {
    "title": "Soybean futures post 6th annual gain in 10 years",
    "source": "CME Group via PiQ",
    "url": "https://piqmarkets.com/tv/cme-group/soybean-futures-post-6th-annual-gain-in-10-years-12-31-26-g--3WXReR4s"
   },
   {
-   "title": "TFM Midday Update 12-31-2026",
-   "source": "Total Farm Marketing",
-   "url": "https://www.totalfarmmarketing.com/tfm-midday-update-12-31-2026/"
-  },
-  {
-   "title": "Chicago soybeans, wheat and corn set for annual gains",
-   "source": "Reuters via Business Recorder",
-   "url": "https://www.brecorder.com/news/40456155/chicago-soybeans-wheat-and-corn-set-for-annual-gains"
-  },
-  {
-   "title": "Closing Market Update: Canola pulls back, Chicago narrowly mixed",
-   "source": "AgCanada",
-   "url": "https://www.agcanada.com/video/closing-market-update-canola-pulls-back-chicago-narrowly-mixed-dec-30-2026"
+   "title": "Minneapolis Daily Grain Report, Dec 31, 2026",
+   "source": "USDA AMS",
+   "url": "https://www.ams.usda.gov/mnreports/ams_3046.pdf"
   }
  ],
- "sources": "Futures: Mar soybeans, corn, Chicago wheat Dec 31 closes per CME Group recap (PiQ), changes consistent with Dec 30 settles; Mar spring wheat Dec 31 midday per Total Farm Marketing midday update; Mar canola Dec 30 value carried over (no Dec 31 settlement found). Cash bids: USDA AMS Minneapolis Daily Grain Report, Dec 28 (carried over; newer report not reachable this run). Exchange rate: Bank of Canada daily digest, Dec 30 (latest posted). Report calendar: carried over, past items removed."
+ "sources": "Futures: Dec 31 settlements for Mar spring wheat, soybeans, corn and Chicago wheat from the USDA AMS Minneapolis Daily Grain Report (Dec 31 final); changes vs Dec 30 settlements. Mar canola Dec 31 close per MarketsFarm via Manitoba Co-operator. Cash bids: USDA AMS Minneapolis Daily Grain Report, Dec 31 (soybeans = middle of bid range; corn = middle of Apr range). Exchange rate: Bank of Canada daily digest, Dec 31. Report calendar carried over."
 }
